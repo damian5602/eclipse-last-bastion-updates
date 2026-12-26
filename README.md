@@ -6,13 +6,15 @@ Your campfire has 100 HP. Every night at 20:00, monsters try to put it out. You 
 
 There is no final wave. Every fifth night brings the Eclipse Lord, and every victory over him makes the next waves tougher. **The run ends when the fire goes out.**
 
-[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.4/Eclipse-Last-Bastion-0.2.4-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
+[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.5/Eclipse-Last-Bastion-0.2.5-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
 
 | Public release | Platform | Players | Interface languages |
 | --- | --- | --- | --- |
-| 0.2.4 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
+| 0.2.5 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-New in **0.2.4** · [English and Polish menus](#language-and-navigation) · [Worker models](wiki/buildings.md#warehouses-and-workers) · [Seasonal and battle music](#saves-and-settings)
+New in **0.2.5** · [Waygates](wiki/buildings.md#waygates) · [Scouts and miners](wiki/buildings.md#scouts-and-miners) · [Five upgrade ranks](wiki/buildings.md#managing-buildings) · [Camera controls](wiki/world.md#camera-controls) · [Team chat](wiki/multiplayer.md#team-chat)
+
+Hold the middle mouse button and drag sideways to rotate the surface view smoothly. Leave one tile between new buildings, including diagonally. Walls, gates and spikes can touch. Choose [what each worker gathers](wiki/buildings.md#warehouses-and-workers) or press **Y** for [team chat](wiki/multiplayer.md#team-chat). Research Warehouse II to train scouts and miners, then link your warehouses to distant deposits with [waygates](wiki/buildings.md#waygates). Copper and sapphires pay for ranks four and five. These changes require the same build on all computers in co-op.
 
 ## Player wiki
 
@@ -23,7 +25,7 @@ Select a picture to open a chapter. Each chapter has an illustrated menu. Click 
 | [![Research and production](wiki/images/production.png)](wiki/industry.md)<br>**[Research and production](wiki/industry.md)** | [![Combat and abilities](wiki/images/skills.png)](wiki/combat.md)<br>**[Combat and abilities](wiki/combat.md)** | [![Equipment and runes](wiki/images/compare.png)](wiki/equipment.md)<br>**[Equipment and runes](wiki/equipment.md)** |
 | [![World and weather](wiki/images/ice.png)](wiki/world.md)<br>**[World and weather](wiki/world.md)** | [![Cottage and dungeons](wiki/images/depths.png)](wiki/dungeons.md)<br>**[Cottage and dungeons](wiki/dungeons.md)** | [![Multiplayer](wiki/images/marker.png)](wiki/multiplayer.md)<br>**[Multiplayer](wiki/multiplayer.md)** |
 
-**Quick reference** · [All 20 building plans](wiki/buildings.md#all-20-plans) · [Technology costs](wiki/industry.md#costs-and-prerequisites) · [18 abilities](wiki/combat.md#active-abilities) · [30 runes](wiki/equipment.md#runes) · [Boss portals](wiki/dungeons.md#boss-portals)
+**Quick reference** · [All 21 building plans](wiki/buildings.md#all-21-plans) · [Technology costs](wiki/industry.md#costs-and-prerequisites) · [18 abilities](wiki/combat.md#active-abilities) · [30 runes](wiki/equipment.md#runes) · [Boss portals](wiki/dungeons.md#boss-portals)
 
 ### Language and navigation
 
@@ -55,7 +57,7 @@ The menu can now start the updater when you launch the game from Windows Explore
 
 ## Updating the game
 
-**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.4/Eclipse-Last-Bastion-0.2.4-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
+**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.5/Eclipse-Last-Bastion-0.2.5-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
 
 **Already installed?** Use the in-game update menu or download the updater and its signed game package from the [latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest).
 
@@ -106,7 +108,10 @@ These are the default bindings during play. Open panels use the number keys for 
 | R / U / X / O | Rotate / upgrade / repair / operate a gate |
 | H / L | Approach cottage or mine, or find stairs or tunnel underground |
 | M / F7 / C | Surface map / minimap / copy seed |
-| Right-drag terrain / mouse wheel | Pan camera / zoom |
+| Right-drag / mouse wheel | Pan without opening building menus / zoom |
+| Middle-drag left or right | Rotate the surface view. Reverse direction in [Settings → Controls → Invert camera rotation](wiki/world.md#camera-controls) |
+| 4 in a staffed warehouse | Choose a resource or job. The roof icon shows the assignment, with `*` for all resources |
+| Y / Enter / Esc in multiplayer | Open chat / send / cancel |
 | Space / Home / G | Follow hero / reset camera and zoom / view campfire |
 | Enter / F8 | Toggle 8× time / toggle sound |
 | F5 / F9 | Quick save / quick load |
@@ -129,7 +134,7 @@ These are the default bindings during play. Open panels use the number keys for 
 
 **Save before quitting.** There is no autosave. Open **Esc → Save game** to choose one of six slots or the quick save. Solo and hosted worlds have separate slots. **F5** overwrites the current quick save and **F9** loads it. In multiplayer, the host saves the whole team, including disconnected characters.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.4 reads saves through v34 and keeps the v34 format introduced in 0.2.3. Back up your world before saving if you might return to an older build. Versions before 0.2.3 cannot open v34 saves.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.5 reads older saves and writes v36 for minerals, worker assignments, waygates and advanced training. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Back up your world before saving in v36 because 0.2.4 cannot load it.
 
 Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute everything.
 

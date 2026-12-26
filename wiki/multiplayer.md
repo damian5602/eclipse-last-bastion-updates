@@ -15,6 +15,14 @@ The team shares the world, XP, building materials, crystals, research, construct
 
 **Coordinate exploration.** Name a marker on the map with **M** and a right-click. Discoveries persist in the host's save. Only the host can speed up daylight with **Enter**. After a successful defense, everyone must use the cottage bed to advance to dawn.
 
+## Team chat
+
+Press **Y** during play, type up to 60 characters and press **Enter** to send. **Esc** cancels. Opening chat shows the last eight messages. They stay out of save files. The world keeps running while you type.
+
+Everyone in the session receives messages, including players in other areas. A speech bubble appears above each visible speaker in your area for a few seconds. The number after **P** identifies the player slot.
+
+[![Team chat and speech bubbles above the players](images/chat.png)](images/chat.png)
+
 ## LAN and direct IP
 
 [![Main menu with Multiplayer and the game version](images/menu.png)](images/menu.png)

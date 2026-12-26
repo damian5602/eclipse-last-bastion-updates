@@ -29,6 +29,14 @@ A day lasts 12 minutes at normal speed. Weather changes every three days at dawn
 
 **Winter changes your defenses.** You can wade across shallows and use bridges over deep water. During a worldwide freeze, players and ground enemies can walk across rivers and lakes. You cannot build on ice. Check the red approach lines again when the water freezes or thaws.
 
+## Camera controls
+
+Hold the middle mouse button and drag sideways to rotate the surface view. The minimap turns with you. Press **Home** to reset the angle and zoom. To swap left and right, enable **Settings → Controls → Invert camera rotation**. Clouds keep drifting over the same ground when you turn.
+
+| [![Camera rotation preference](images/camera-settings.png)](images/camera-settings.png) | [![The same midday shadows after rotating the camera](images/rotated-clouds.png)](images/rotated-clouds.png) |
+| :---: | :---: |
+| **Controls** | **Rotated view at noon** |
+
 ## Exploration
 
 [![Explored terrain around the hero bordered by fog](images/fog.png)](images/fog.png)

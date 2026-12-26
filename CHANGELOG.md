@@ -4,6 +4,16 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.5 — 2026-12-26
+
+- Hold the middle mouse button and drag sideways for smooth camera rotation. Reverse the direction in Controls. Cloud shadows stay aligned with the terrain, and dragging with the right mouse button no longer opens buildings.
+- Leave one tile between new buildings. The placement preview highlights conflicts. Walls, gates and spikes can touch. Existing bases keep their layout.
+- Set a gathering preference at each staffed warehouse with **4**. A resource icon or a gold `*` above the roof shows the assignment.
+- Press **Y** in co-op for team chat. Nearby players can see a speech bubble above the speaker.
+- Mine copper and sapphires for the last two of five improvement ranks. Train builders in walking speed and repair rate. Research Warehouse II to assign miners and scouts.
+- Build two waygates after wave 6. Workers use linked gates for free and scout or gather around the exit.
+- The new save format is v36. Keep a backup for 0.2.4 and use matching builds for multiplayer.
+
 ## 0.2.4 — 2026-12-26
 
 - The Windows x64 installer is now available directly from GitHub Releases.

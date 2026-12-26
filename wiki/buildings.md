@@ -11,6 +11,10 @@
 
 Open **J** at a workbench to learn plans between waves. Press **B** outside to build. Click any category in either menu or press **Tab** to cycle through them. A red resource count shows how much you still need. XP thresholds unlock lessons without spending your XP.
 
+**Leave one tile between buildings**, even diagonally. The preview outlines a nearby building in red if it blocks your plan. This also applies while construction is in progress. Palisades, stone walls, gates and spikes can touch. You can still repair and upgrade closely spaced buildings from older saves.
+
+[![A blocked tower placement and four warehouse resource icons](images/warehouse-spacing.png)](images/warehouse-spacing.png)
+
 | Tab | Plans | What they do |
 | --- | --- | --- |
 | Defense | Palisade, watchtower, rune obelisk, spikes, workbench | Shape attack routes, add ranged fire and traps, and unlock research and crafting. |
@@ -18,11 +22,11 @@ Open **J** at a workbench to learn plans between waves. Press **B** outside to b
 | Power | Generator, energy cannon, energy barrier | Supply power, deal splash damage and shield nearby structures. |
 | Alchemy | Herb farm, laboratory | Grow herbs and brew shared health, mana and stamina potions. |
 | Factory | Factory | Automatically replenish selected workshop supplies. |
-| Military | Barracks, archery range, ballista, builder’s house | Recruit defenders and speed up construction and repairs. |
+| Military | Barracks, archery range, ballista, builder’s house, waygate | Recruit defenders, speed up construction and repairs, or travel between outposts. |
 
 Construction jobs run in sequence. Work continues during a wave, but unfinished defenses cannot attack. Each plan has its own discovery, construction and upgrade effects. Learn a building's second tier at the workbench to upgrade older copies in place.
 
-### All 20 plans
+### All 21 plans
 
 Hover over a plan in **Research** to read its purpose and operating requirements below the list. You can inspect locked plans. The card initially shows the first plan in the selected tab.
 
@@ -50,6 +54,7 @@ The cost columns list **wood / stone / crystals**. Times are base values at norm
 | Archery range | 12 / 10 / 2 | 115 | 16 s | 90 | 18 s | 12 | Wave 8 and barracks plan |
 | Ballista | 16 / 12 / 3 | 130 | 18 s | 108 | 20 s | 15 | Wave 10 and archery range plan |
 | Builder’s house | 14 / 8 / 1 | 140 | 15 s | 60 | 15 s | 8 | Wave 5 · one per camp |
+| Waygate | 10 / 8 / 3 | 100 | 13 s | 84 | 18 s | 12 | Wave 6 and Warehouse II research · two per world |
 
 See [technologies](industry.md#technology-tree) for the research branches. One drill, herb farm, laboratory, factory and one of each garrison building are allowed per settlement.
 
@@ -59,24 +64,45 @@ See [technologies](industry.md#technology-tree) for the research branches. One d
 
 **Right-click a structure** to inspect its HP, tier, costs and available actions. When roofs overlap, aim at the base of the structure you want. Click an action or press its number. Right-click again or press Esc to close the panel.
 
-Each improvement has three ranks. The first costs **4 wood and 3 stone**, the second **8 wood, 6 stone and 1 crystal**, and the third **12 wood, 9 stone and 2 crystals**.
+Each improvement has **five ranks**. The first costs **4 wood and 3 stone**, the second **8 wood, 6 stone and 1 crystal**, and the third **12 wood, 9 stone and 2 crystals**. Upgrade the building to tier II for the last two ranks. Rank four costs **16 wood, 12 stone and 3 copper**. Rank five costs **20 wood, 15 stone and 2 sapphires**.
 
 - **Durability** adds 15 maximum HP per rank. Spikes gain one extra charge instead.
 - **Attack speed** shortens the interval between attacks by 0.1 seconds per rank for towers, obelisks, cannons, ballistas and garrison defenders.
 - **Attack strength** adds 4 damage per hit per rank on those buildings.
+- **Builder training** adds 0.5 tiles per second to walking speed or 1 HP per second to repairs per rank.
 - **Warehouse training** improves the assigned worker's movement speed and gathering strength independently.
 
 ### Warehouses and workers
 
 [![From left to right, the builder with a hammer and three gatherers](images/workers.png)](images/workers.png)
 
-Look for the builder’s yellow helmet and hammer. The gatherers wear a feathered cap, a mining lamp or a straw hat. Each keeps the same outfit when switching between an axe and a pickaxe. All three can collect wood and stone.
+Look for the builder’s yellow helmet and hammer. The gatherers wear a feathered cap, a mining lamp or a straw hat. Each keeps the same outfit when switching between an axe and a pickaxe. All three can collect wood, stone and surface crystals.
 
 A finished warehouse expands your building radius from 7 to 9 tiles, or 11 at tier II. Each warehouse supports **one worker**. Three warehouses can employ three workers.
 
-Stand within three tiles of a finished warehouse between waves. Right-click it and choose **Hire**, or point at it and press **N**. Hiring costs four wood and two stone. Workers gather wood and stone within 24 tiles, leave player targets alone and hide at night or during combat.
+Stand within three tiles of a finished warehouse between waves. Right-click it and choose **Hire**, or point at it and press **N**. Hiring costs four wood and two stone. Workers gather within 24 tiles, leave player targets alone and hide at night or during combat.
+
+**Choose a resource.** Between waves, right-click a staffed warehouse and click **Change resource** or press **4**. Each press cycles through **All → Wood → Stone → Crystals**. The worker keeps a matching job or drops it and searches for the new resource. If no matching target is reachable, the worker waits. Look above a staffed warehouse for a log, a rock or a crystal. A gold `*` means **All**.
 
 Each speed rank adds 0.5 tiles per second. Each strength rank cuts three seconds from gathering. A worker who loses a warehouse can move to a vacant one and keep their training.
+
+### Scouts and miners
+
+[![Warehouse II with a copper miner and advanced training costs](images/specialists.png)](images/specialists.png)
+
+Research **Warehouse II** after wave 2. At any staffed warehouse press **4** to cycle past Crystals to **Miner · Copper**, **Miner · Sapphire** or **Scout**. Changing jobs keeps the worker’s training. Each warehouse has one position, so use separate warehouses for simultaneous jobs.
+
+- Orange veins in rocks yield one copper alongside stone. Blue crystals give one sapphire alongside the normal crystal. You can mine them yourself or assign a miner. The **All** setting also collects these bonuses.
+- A scout carries a compass and reveals terrain for the team while walking. The base scouting radius is 16 tiles. Each strength rank adds two tiles, up to 26. Switch the scout to mining once the area is mapped.
+
+### Waygates
+
+[![Scout, miner and active waygate in a settlement](images/waygate.png)](images/waygate.png)
+
+1. Clear **wave 6**, reach **84 XP** and research **Warehouse II**. At the workbench select **J → Military → 5**.
+2. Select **B → Military → 5** and build a gate within seven tiles of a staffed warehouse. Walk to the destination and place the second gate there. Both sites must be within four tiles of your hero when placing them. The second gate can be outside the usual building radius.
+3. Between waves, stand by a finished gate and press **E** or use **right-click → 4**. Each trip costs one shared sapphire. Research tier II after wave 12 and upgrade the departure gate for free travel.
+4. Workers automatically search around the linked exit as well as their warehouse. They use the shortcut in either direction when it reduces travel distance. Worker trips are free. Check the warehouse panel for access and the map for gate locations.
 
 ## Garrison
 
