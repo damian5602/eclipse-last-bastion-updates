@@ -1,0 +1,36 @@
+# World and weather
+
+[Player wiki](../README.md#player-wiki) · [Controls](../README.md#controls) · [Save files](../README.md#saves-and-settings)
+
+| [![World creation](images/world-setup.png)](#world-creation)<br>**[World creation](#world-creation)** | [![Weather and ice](images/ice.png)](#weather-and-ice)<br>**[Weather and ice](#weather-and-ice)** | [![Exploration](images/fog.png)](#exploration)<br>**[Exploration](#exploration)** |
+| :---: | :---: | :---: |
+
+## World creation
+
+[![Map size, difficulty, seed and randomization controls](images/world-setup.png)](images/world-setup.png)
+
+Choose a seed and one of four map sizes, from **129 × 129** to **1025 × 1025** tiles. Press **C** to copy the seed. Difficulty changes incoming player damage by −25% on Easy and +25% on Hard compared with Normal.
+
+The ten biomes include plains, dense forest, swamps, autumn forest, mountains, snowfields, wastelands, magical forest, volcanic terrain and the Eclipse lands. Swamps slow movement. Snow makes sprinting more expensive. Magical forests restore mana, while the Eclipse lands halve health regeneration.
+
+## Weather and ice
+
+[![Crossing a frozen river in winter](images/ice.png)](images/ice.png)
+
+A day lasts 12 minutes at normal speed. Weather changes every three days at dawn. Wind moves trees, grass, smoke and lake surfaces. Currents follow river bends. Cloud shadows, mist and eight moon phases change how the landscape looks and how much you can see at night.
+
+**Winter changes your defenses.** You can wade across shallows and use bridges over deep water. During a worldwide freeze, players and ground enemies can walk across rivers and lakes. You cannot build on ice. Check the red approach lines again when the water freezes or thaws.
+
+## Exploration
+
+[![Explored terrain around the hero bordered by fog](images/fog.png)](images/fog.png)
+
+**Moving the camera leaves unexplored ground under fog.** Walk into a new area to reveal it on the surface, map and minimap. You cannot place structures or select hidden resources through the fog. Your party shares discoveries and the world save remembers them. Red approach lines and [enemy portals](waves.md#read-the-forecast) remain visible so you can prepare for the wave.
+
+Open the surface map with **M**. Drag with the left mouse button to pan. Click explored ground to travel there. Right-click a discovered location to add a marker, enter a name, select its icon with **Tab** and confirm with **Enter**. Click a marker to track it. **F7** toggles the minimap. Time keeps passing while you look at the map.
+
+Search herbalist clearings for healing herbs, anomalies for mana essence, coal pits for fuel and ruined watchtowers for parts. At a finished drill, press **E** to load coal. One unit produces two iron and three stone.
+
+---
+
+← [Equipment and runes](equipment.md) · [Wiki home](../README.md#player-wiki) · [Cottage and dungeons](dungeons.md) →
