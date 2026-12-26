@@ -31,9 +31,13 @@ Opening menus, typing in chat, switching away from the game or opening the Steam
 
 ### Speaker volume and reception
 
+**Everyone.** In 0.2.8, open **Esc → Settings → Audio → Voice Chat**. This 0–100% slider shares its saved value with **Settings → Voice → Voice Volume**, also available in 0.2.7. It changes what you hear from the team without changing microphone sensitivity.
+
+[![Audio tab showing Voice Chat below Music](images/audio-settings.png)](images/audio-settings.png)
+
 [![Team settings with different voice volumes and reception percentages](images/team-settings.png)](images/team-settings.png)
 
-In **Settings → Team**, drag a slider or use **Left / Right** to adjust one person from 0 to 200%. The white mark is 100%. Press **Enter** or click their name to mute them. Unmuting restores their previous level. These settings apply only to your current session.
+**One player.** During co-op, open **Esc → Settings → Team**. Drag a slider or use **Left / Right** to adjust one person from 0 to 200%. The white mark is 100%. Press **Enter** or click their name to mute them. Unmuting restores their previous level. These settings apply only to your current session.
 
 Voice follows the speaker’s position relative to your character as you rotate the camera. Inside a cottage or cave, stereo follows the interior view. Global speech from another area plays in the center.
 
@@ -74,9 +78,12 @@ Steam P2P uses your Steam profile name. The game displays up to 16 supported cha
 
 ### Test Steam outside the client
 
-The Windows package includes `steam_api64.dll`. If you start Eclipse outside Steam without an assigned App ID, open **Multiplayer → Steam P2P → Enable Steam test**. This creates `steam_appid.txt` next to `Eclipse.exe` and leaves any existing file intact.
+The Windows package includes `steam_api64.dll`. Start Steam and sign in before opening Eclipse.
 
-Restart Eclipse with Steam running. Check that both players see **App ID 480** in the Steam P2P menu. Steam may call the game *Spacewar*. Launch Eclipse on both computers before accepting an invitation. To end the test, close the game and remove only the file created by this option.
+- **0.2.8.** With no App ID configured, Eclipse creates `steam_appid.txt` next to `Eclipse.exe` with test ID **480** on startup. It preserves any existing ID. If you see **P1** while a profile loads, stay connected. The host checks Steam names once a second.
+- **0.2.6 and 0.2.7.** Without an assigned ID, choose **Multiplayer → Steam P2P → Enable Steam test**, then restart Eclipse.
+
+Check that both players see **App ID 480** in the Steam P2P menu. Steam may call the game *Spacewar*. Launch Eclipse on both computers before accepting an invitation.
 
 ### Connection checklist
 

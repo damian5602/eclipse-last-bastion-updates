@@ -4,6 +4,13 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.8 — 2026-12-26
+
+- Adjust all incoming voices in **Settings → Audio → Voice Chat**. The slider shares the level saved in **Settings → Voice**. Use **Settings → Team** for one player.
+- Start Steam P2P with test App ID 480 automatically when no ID is configured.
+- Refresh host and guest names when Steam profiles load late. A temporary lookup failure keeps the last known name.
+- Use matching versions in co-op. World saves remain at v36.
+
 ## 0.2.7 — 2026-12-26
 
 - Choose push to talk or voice activation for IP and Steam P2P. Check the microphone locally and adjust the threshold, input device and incoming volume.
