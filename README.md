@@ -6,13 +6,13 @@ Your campfire has 100 HP. Every night at 20:00, monsters try to put it out. You 
 
 There is no final wave. Every fifth night brings the Eclipse Lord, and every victory over him makes the next waves tougher. **The run ends when the fire goes out.**
 
-[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.9/Eclipse-Last-Bastion-0.2.9-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
+[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.10/Eclipse-Last-Bastion-0.2.10-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
 
 | Public release | Platform | Players | Interface languages |
 | --- | --- | --- | --- |
-| 0.2.9 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
+| 0.2.10 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-**What's new** · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
+**What's new** · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
 
 ## Player wiki
 
@@ -36,11 +36,19 @@ Select **Settings → General → Language** to switch between English and Polis
 
 ## What's new
 
+### New in 0.2.10
+
+Player names above characters now have a transparent background and a subtle text shadow. The name and microphone icon move clear of the progress bar when gathering, mining or drawing a bow. Use the same version on every computer for co-op. Your v36 saves still work.
+
+| [![Gathering on the surface](wiki/images/mining-label.png)](wiki/images/mining-label.png) | [![Mining iron underground](wiki/images/cave-mining-label.png)](wiki/images/cave-mining-label.png) |
+| :---: | :---: |
+| **Surface** | **Caves** |
+
 ### New in 0.2.9
 
 When hosting over **Steam P2P** or **IP**, choose **New world** to set up a map or **Load game** to resume a multiplayer save. Both modes use the host’s quick save and six manual slots. The session opens once the world is ready.
 
-Steam profile names can now include letters and symbols outside the pixel font. The game uses Windows fonts to display these names above players, in chat, in the speaker list and under **Settings → Team**. The limit is 16 Unicode characters. **Update everyone to 0.2.9 for co-op.** The network format has changed. Your v36 worlds still work.
+Steam profile names can now include letters and symbols outside the pixel font. The game uses Windows fonts to display these names above players, in chat, in the speaker list and under **Settings → Team**. The limit is 16 Unicode characters. Version 0.2.9 introduced a new network format. Your v36 worlds still work.
 
 | [![Choose New World or Load Game when hosting](wiki/images/host-world.png)](wiki/multiplayer.md#host-a-world) | [![Greek and Cyrillic player names above characters and in chat](wiki/images/steam-names.png)](wiki/multiplayer.md#steam-p2p) |
 | :---: | :---: |
@@ -120,7 +128,7 @@ The menu can now start the updater when you launch the game from Windows Explore
 
 ## Updating the game
 
-**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.9/Eclipse-Last-Bastion-0.2.9-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
+**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.10/Eclipse-Last-Bastion-0.2.10-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
 
 **Already installed?** Use the in-game update menu or download the updater and its signed game package from the [latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest).
 
@@ -200,7 +208,7 @@ These are the default bindings during play. Open panels use the number keys for 
 
 **Resume a multiplayer world.** Choose **Steam P2P → Create private lobby** or **IP → Host session**, then **Load game**. Select the host’s quick save or a numbered slot. Returning guests can [rejoin their saved character](wiki/multiplayer.md#resume-a-steam-world) by player number.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.9 reads older saves and writes v36 for minerals, worker assignments, waygates and advanced training. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Back up your world before saving in v36 because 0.2.4 cannot load it.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.10 reads older saves and writes v36 for minerals, worker assignments, waygates and advanced training. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Back up your world before saving in v36 because 0.2.4 cannot load it.
 
 Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. In 0.2.8, **Voice Chat** here and **Voice Volume** under **Settings → Voice** control the same saved level. For [individual volume](wiki/multiplayer.md#speaker-volume-and-reception), open **Settings → Team** during co-op. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute sound and pause microphone transmission.
 

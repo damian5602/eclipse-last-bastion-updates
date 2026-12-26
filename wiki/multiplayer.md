@@ -56,6 +56,8 @@ Voice follows the speaker’s position relative to your character as you rotate 
 
 ## Team chat
 
+From 0.2.10, player names appear without a background above each character. The name and microphone icon leave room for the progress bar [on the surface](images/mining-label.png) and [in caves](images/cave-mining-label.png).
+
 Press **Y** during play, type up to 60 characters and press **Enter** to send. **Esc** cancels. Opening chat shows the last eight messages. They stay out of save files. The world keeps running while you type.
 
 **Global** is selected each time chat opens. Press **Tab** to cycle through connected teammates and back to Global. A purple **Whisper** is shown only in the sender’s and recipient’s histories. The host relays messages. Whispers have no speech bubbles.
@@ -85,7 +87,7 @@ Use direct IP on trusted networks. This mode has no session password or transpor
 3. The host opens **Esc → Invite friends**. Guests accept the Steam invitation through the overlay with **Shift + Tab**.
 4. If the overlay is unavailable, the host can share their SteamID64 for manual joining.
 
-Steam P2P uses your Steam profile name. Version 0.2.9 supports up to 16 Unicode characters and uses Windows fonts for names outside the pixel font. Some symbols depend on the fonts installed on each computer. The IP name stays saved for your next LAN game.
+Steam P2P uses your Steam profile name. The game supports up to 16 Unicode characters and uses Windows fonts for names outside the pixel font. Some symbols depend on the fonts installed on each computer. The IP name stays saved for your next LAN game.
 
 [![Steam names using Greek and Cyrillic letters](images/steam-names.png)](images/steam-names.png)
 

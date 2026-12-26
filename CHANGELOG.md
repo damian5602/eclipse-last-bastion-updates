@@ -4,6 +4,10 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.10 — 2026-12-26
+
+- Removed the solid background behind player names. Names and microphone icons stay clear of gathering, mining and bow progress bars.
+
 ## 0.2.9 — 2026-12-26
 
 - Choose **New world** or **Load game** before opening a Steam lobby or IP session. Both use the same multiplayer saves. Empty or damaged slots leave the session closed.
