@@ -15,21 +15,49 @@ The team shares the world, XP, building materials, crystals, research, construct
 
 **Coordinate exploration.** Name a marker on the map with **M** and a right-click. Discoveries persist in the host's save. Only the host can speed up daylight with **Enter**. After a successful defense, everyone must use the cottage bed to advance to dawn.
 
+## Voice chat
+
+[![Voice settings with the microphone mode, input device, threshold, volume, test and channel](images/voice-settings.png)](images/voice-settings.png)
+
+Use the same game version on every computer. The microphone starts off. You can listen without enabling it.
+
+1. In **Settings → Voice**, choose an input device. Turn on **Mic Test** and speak. Only your local meter responds. The white mark shows the activation threshold.
+2. Select **Push to Talk** to hold **Z** or press and hold the left stick (**L3**). Select the key row to rebind it. With **Voice Activation**, set the threshold above the background noise and below your speaking level. Lower it if words get cut off.
+3. Choose who hears you. **Global** reaches everyone, including players in caves and cottages. **Local** stays in your area, fades beyond three tiles and stops at 18 tiles. Your choice controls outgoing voice.
+4. Return to play. A microphone icon marks visible speakers. The list shows names, level meters and Steam avatars when available. IP sessions use character portraits.
+5. Select a player in **Settings → Team** to mute or unmute their voice for yourself. **Voice Volume** sets the level of all incoming speech.
+
+Opening menus, typing in chat, switching away from the game or opening the Steam overlay pauses transmission. **F8** mutes game audio and stops sending voice. The game keeps audio in memory only. Use headphones to prevent speaker audio from triggering the microphone.
+
+### Speaker volume and reception
+
+[![Team settings with different voice volumes and reception percentages](images/team-settings.png)](images/team-settings.png)
+
+In **Settings → Team**, drag a slider or use **Left / Right** to adjust one person from 0 to 200%. The white mark is 100%. Press **Enter** or click their name to mute them. Unmuting restores their previous level. These settings apply only to your current session.
+
+Voice follows the speaker’s position relative to your character as you rotate the camera. Inside a cottage or cave, stereo follows the interior view. Global speech from another area plays in the center.
+
+**Received** shows the percentage of recent voice packets received in order, over up to 50 packets. Green means 96–100%, amber 85–95% and red below 85%. The readout appears after ten frames and clears after five seconds of silence. The moving bars show voice level. Silence and speech filtered out of local range do not count as lost packets.
+
 ## Team chat
 
 Press **Y** during play, type up to 60 characters and press **Enter** to send. **Esc** cancels. Opening chat shows the last eight messages. They stay out of save files. The world keeps running while you type.
 
-Everyone in the session receives messages, including players in other areas. A speech bubble appears above each visible speaker in your area for a few seconds. The same name appears above the character and in chat. If two people share a name, the game adds their player numbers. If no supported characters remain, you’ll see a label such as **P2**.
+**Global** is selected each time chat opens. Press **Tab** to cycle through connected teammates and back to Global. A purple **Whisper** is shown only in the sender’s and recipient’s histories. The host relays messages. Whispers have no speech bubbles.
 
-[![Team chat and speech bubbles above the players](images/chat.png)](images/chat.png)
+Everyone in the session receives global messages, including players in other areas. A speech bubble appears above each visible speaker in your area for a few seconds. The same name appears above the character and in chat. If two people share a name, the game adds their player numbers. If no supported characters remain, you’ll see a label such as **P2**.
+
+[![Team chat and speech bubbles above the players](images/voice-chat.png)](images/voice-chat.png)
 
 ## LAN and direct IP
 
 [![Main menu with Multiplayer and the game version](images/menu.png)](images/menu.png)
 
-1. Open **Multiplayer → IP → Your name** before hosting or joining. Type up to 16 characters and press **Enter** to save. Leave it blank to use your player number. The host selects a network address and port, then **Host session**. The default game port is TCP 27015.
+1. Open **Multiplayer → IP → Your name** before hosting or joining. Type up to 16 characters and press **Enter** to save. Leave it blank to use your player number. The host selects a network address and port, then **Host session**. The game uses TCP 27015 by default. Voice uses UDP on the same port number.
 2. Guests choose the **LAN hosts** tab or enter the host's address and port. Discovery uses UDP 27016.
 3. Choose **Auto** for a first connection. The host occupies slot 1 and guests occupy slots 2–8. Note your slot and select it when reconnecting to recover your character.
+
+If text works but you see **No voice link**, check that UDP can reach the host on the selected game port. UDP 27016 is reserved for LAN discovery.
 
 Use direct IP on trusted networks. This mode has no session password or transport encryption.
 

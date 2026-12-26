@@ -6,13 +6,13 @@ Your campfire has 100 HP. Every night at 20:00, monsters try to put it out. You 
 
 There is no final wave. Every fifth night brings the Eclipse Lord, and every victory over him makes the next waves tougher. **The run ends when the fire goes out.**
 
-[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.6/Eclipse-Last-Bastion-0.2.6-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
+[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.7/Eclipse-Last-Bastion-0.2.7-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
 
 | Public release | Platform | Players | Interface languages |
 | --- | --- | --- | --- |
-| 0.2.6 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
+| 0.2.7 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-**What's new** · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
+**What's new** · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
 
 ## Player wiki
 
@@ -35,6 +35,18 @@ Select **Settings → General → Language** to switch between English and Polis
 - Watch [cloud shadows](wiki/world.md#weather-and-ice) move across the terrain. Each of the 16 seasonal soundscapes has its own melody for dawn, day, dusk or night. Listen for spring birds at dawn, summer insects at dusk, autumn leaves and winter wind. During waves and close encounters in caves, *Hold the Eastern Gate* takes over. The game loads its sounds directly from the executable.
 
 ## What's new
+
+### New in 0.2.7
+
+**Talk to your team on Steam or IP.** Voice follows each speaker’s position as you rotate the camera. Everyone needs the same game version. Your existing v36 saves still work.
+
+| [![Voice and microphone settings](wiki/images/voice-settings.png)](wiki/multiplayer.md#voice-chat) | [![Individual volume controls and reception indicators](wiki/images/team-settings.png)](wiki/multiplayer.md#speaker-volume-and-reception) | [![Ash speaking while Rowan types a message](wiki/images/voice-chat.png)](wiki/multiplayer.md#team-chat) |
+| :---: | :---: | :---: |
+| **[Set up your microphone](wiki/multiplayer.md#voice-chat)** | **[Adjust each speaker](wiki/multiplayer.md#speaker-volume-and-reception)** | **[Team chat and whispers](wiki/multiplayer.md#team-chat)** |
+
+- In **Settings → Voice**, choose **Push to Talk** and hold **Z** or **L3**, or select **Voice Activation** and check the threshold with **Mic Test**. The microphone starts off.
+- **Global** reaches the whole session. **Local** fades with distance and stays within the same area. The speaker list shows a Steam avatar when available or a character portrait. In **Settings → Team**, adjust each player from 0 to 200% or press **Enter** to mute them. **Received** shows how many recent voice packets reached you.
+- Press **Y** to type a global message. Press **Tab** to select a whisper recipient. **Enter** sends and **Esc** cancels.
 
 ### New in 0.2.6
 
@@ -87,7 +99,7 @@ The menu can now start the updater when you launch the game from Windows Explore
 
 ## Updating the game
 
-**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.6/Eclipse-Last-Bastion-0.2.6-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
+**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.7/Eclipse-Last-Bastion-0.2.7-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
 
 **Already installed?** Use the in-game update menu or download the updater and its signed game package from the [latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest).
 
@@ -141,7 +153,8 @@ These are the default bindings during play. Open panels use the number keys for 
 | Right-drag / mouse wheel | Pan without opening building menus / zoom |
 | Middle-drag left or right | Rotate the surface view. Reverse direction in [Settings → Controls → Invert camera rotation](wiki/world.md#camera-controls) |
 | 4 in a staffed warehouse | Choose a resource or job. The roof icon shows the assignment, with `*` for all resources |
-| Y / Enter / Esc in multiplayer | Open chat / send / cancel |
+| Y / Tab in chat / Enter / Esc | Open global chat / cycle whisper recipients / send / cancel |
+| Hold Z or L3 | Transmit with Push to Talk enabled |
 | Space / Home / G | Follow hero / reset camera and zoom / view campfire |
 | Enter / F8 | Toggle 8× time / toggle sound |
 | F5 / F9 | Quick save / quick load |
@@ -164,9 +177,9 @@ These are the default bindings during play. Open panels use the number keys for 
 
 **Save before quitting.** There is no autosave. Open **Esc → Save game** to choose one of six slots or the quick save. Solo and hosted worlds have separate slots. **F5** overwrites the current quick save and **F9** loads it. In multiplayer, the host saves the whole team, including disconnected characters.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.6 reads older saves and writes v36 for minerals, worker assignments, waygates and advanced training. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Back up your world before saving in v36 because 0.2.4 cannot load it.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.7 reads older saves and writes v36 for minerals, worker assignments, waygates and advanced training. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Back up your world before saving in v36 because 0.2.4 cannot load it.
 
-Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute everything.
+Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute sound and pause microphone transmission.
 
 [![Audio settings with independent music volume](wiki/images/audio-settings.png)](wiki/images/audio-settings.png)
 

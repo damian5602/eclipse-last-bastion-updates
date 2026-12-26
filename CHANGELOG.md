@@ -4,6 +4,14 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.7 — 2026-12-26
+
+- Choose push to talk or voice activation for IP and Steam P2P. Check the microphone locally and adjust the threshold, input device and incoming volume.
+- Send voice globally or within 18 tiles in the same area. See active speakers, Steam avatars or character portraits, and mute players individually.
+- Hear voices in stereo as you rotate the camera. Adjust each teammate from 0 to 200% and check the percentage of voice packets received in order.
+- Press Y for timestamped global chat and Tab to whisper to one teammate.
+- Use matching builds in co-op. The world save format stays at v36.
+
 ## 0.2.6 — 2026-12-26
 
 - See player names above visible characters and in team chat. Matching names get a player number so you can tell them apart.
