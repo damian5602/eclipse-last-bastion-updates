@@ -18,11 +18,11 @@ Open **J** at a workbench to learn plans between waves. Press **B** outside to b
 | 3 | Generator, energy cannon, energy barrier | Supply power, deal splash damage and shield nearby structures. |
 | 4 | Herb farm, laboratory | Grow herbs and brew shared health, mana and stamina potions. |
 | 5 | Factory | Automatically replenish selected workshop supplies. |
-| 6 | Barracks, archery range, ballista | Station defenders and add long-range fire after clearing milestone waves. |
+| 6 | Barracks, archery range, ballista, builder’s house | Recruit defenders and speed up construction and repairs. |
 
 Construction jobs run in sequence. Work continues during a wave, but unfinished defenses cannot attack. Each plan has its own discovery, construction and upgrade effects. Learn a building's second tier at the workbench to upgrade older copies in place.
 
-### All 19 plans
+### All 20 plans
 
 Hover over a plan in **Nauka** to read its purpose and operating requirements below the list. You can inspect locked plans. The card initially shows the first plan on the page.
 
@@ -49,6 +49,7 @@ The cost columns list **wood / stone / crystals**. Times are base values at norm
 | Barracks · KOSZARY | 14 / 8 / 1 | 160 | 15 s | 60 | 15 s | 8 | Wave 5 |
 | Archery range · STRZELNICA | 12 / 10 / 2 | 115 | 16 s | 90 | 18 s | 12 | Wave 8 and barracks plan |
 | Ballista · BALISTA | 16 / 12 / 3 | 130 | 18 s | 108 | 20 s | 15 | Wave 10 and archery range plan |
+| Builder’s house · DOM BUDOWNICZEGO | 14 / 8 / 1 | 140 | 15 s | 60 | 15 s | 8 | Wave 5 · one per camp |
 
 See [technologies](industry.md#technology-tree) for the research branches. One drill, herb farm, laboratory, factory and one of each garrison building are allowed per settlement.
 
@@ -75,7 +76,7 @@ Each speed rank adds 0.5 tiles per second. Each strength rank cuts three seconds
 
 ## Garrison
 
-[![Barracks, archery range and ballista on page six](images/military-menu.png)](images/military-menu.png)
+[![Builder’s house and defenses on page six](images/military-menu.png)](images/military-menu.png)
 
 You can have one of each garrison building. The defenders fight from their posts. Each plan requires both the listed XP and the completed wave.
 
@@ -84,6 +85,19 @@ You can have one of each garrison building. The defenders fight from their posts
 | Barracks | Wave 5, 60 XP | One melee defender, 24 damage, range 3 | Wave 8, two defenders, range 4 |
 | Archery range | Wave 8, 90 XP, barracks plan | One archer, 15 damage, range 7 | Wave 12, two archers, range 8 |
 | Ballista | Wave 10, 108 XP, archery range plan | Heavy bolts, 38 damage, range 9 | Wave 15, 76 damage, range 10 |
+
+### Builder
+
+[![Builder at work by a damaged wall, with the crane on the right](images/garrison.png)](images/garrison.png)
+
+Clear **wave 5** and earn **60 XP**. At a workbench, press **J**, use **Tab** to reach page **6/6**, then select **4**. You can learn this plan independently of the barracks. Open **B** and select the same slot to build the house. The builder starts work automatically when construction finishes.
+
+| House tier | Work speed at the site | Free repair rate |
+| --- | --- | --- |
+| I | 2× | 2 HP per second |
+| II, after wave 8 | 3× | 4 HP per second |
+
+The builder walks to the first queued job. Construction, upgrades and manual repairs take priority. When the queue is empty, the builder restores one damaged structure at a time without spending materials. The campfire still needs **X**. The builder shelters during attacks while the regular work queue continues at normal speed. Right-click the house to check the current task.
 
 ---
 

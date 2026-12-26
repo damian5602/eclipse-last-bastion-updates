@@ -10,7 +10,7 @@ There is no final wave. Every fifth night brings the Eclipse Lord, and every vic
 
 | Current release | Platform | Players | In-game menus |
 | --- | --- | --- | --- |
-| 0.2.2 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | Polish |
+| 0.2.3 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | Polish |
 
 This guide uses English names and includes the Polish labels for key menu options.
 
@@ -23,11 +23,16 @@ Select a picture to open a chapter. Each chapter has an illustrated menu. Click 
 | [![Research and production](wiki/images/production.png)](wiki/industry.md)<br>**[Research and production](wiki/industry.md)** | [![Combat and abilities](wiki/images/skills.png)](wiki/combat.md)<br>**[Combat and abilities](wiki/combat.md)** | [![Equipment and runes](wiki/images/compare.png)](wiki/equipment.md)<br>**[Equipment and runes](wiki/equipment.md)** |
 | [![World and weather](wiki/images/ice.png)](wiki/world.md)<br>**[World and weather](wiki/world.md)** | [![Cottage and dungeons](wiki/images/depths.png)](wiki/dungeons.md)<br>**[Cottage and dungeons](wiki/dungeons.md)** | [![Multiplayer](wiki/images/marker.png)](wiki/multiplayer.md)<br>**[Multiplayer](wiki/multiplayer.md)** |
 
-**Quick reference** · [All 19 building plans](wiki/buildings.md#all-19-plans) · [Technology costs](wiki/industry.md#costs-and-prerequisites) · [18 abilities](wiki/combat.md#active-abilities) · [30 runes](wiki/equipment.md#runes) · [Boss portals](wiki/dungeons.md#boss-portals)
+**Quick reference** · [All 20 building plans](wiki/buildings.md#all-20-plans) · [Technology costs](wiki/industry.md#costs-and-prerequisites) · [18 abilities](wiki/combat.md#active-abilities) · [30 runes](wiki/equipment.md#runes) · [Boss portals](wiki/dungeons.md#boss-portals)
+
+### New in 0.2.3
+
+- After wave 5, use the fourth plan on page six to build a [builder’s house](wiki/buildings.md#builder). Your builder speeds up construction and restores damaged buildings between attacks.
+- The main menu checks for a newer release on startup. A notification in the bottom right lets you begin the update or dismiss it.
 
 ### New in 0.2.2
 
-The menu can now start the updater when you launch the game from Windows Explorer or a shortcut. Saves still use v33.
+The menu can now start the updater when you launch the game from Windows Explorer or a shortcut. Version 0.2.2 uses the same v33 saves as 0.2.1.
 
 ### New in 0.2.1
 
@@ -38,6 +43,14 @@ The menu can now start the updater when you launch the game from Windows Explore
 ## Updating the game
 
 This repository distributes updates for an **existing installation**. For a first installation, use the Windows setup package supplied separately. The two assets on the [Releases page](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) are the updater and its signed game package.
+
+### Update notification
+
+Starting with 0.2.3, the game checks GitHub for a newer version in the background when it starts at the main menu. The check only requests release information. Select **Aktualizuj** in the bottom right to download and verify the package. Choose **Zainstaluj i uruchom ponownie** to finish. Close the notice with **X** to keep playing. If you are offline, the menu still works.
+
+[![Example update notification with a simulated newer version](wiki/images/update-notice.png)](wiki/images/update-notice.png)
+
+*The version offered in this example is simulated. See [Releases](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) for the current download.*
 
 ### From version 0.2.0 or later
 
@@ -101,6 +114,6 @@ These are the default bindings during play. Open panels use the number keys for 
 
 **Save before quitting.** There is no autosave. Open **Esc → Zapisz grę** (Save game) to choose one of six slots or the quick save. Solo and hosted worlds have separate slots. **F5** overwrites the current quick save and **F9** loads it. In multiplayer, the host saves the whole team, including disconnected characters.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Versions 0.2.1 and 0.2.2 read earlier save formats through v32 and write v33, including monsters waiting at portals. Keep a backup before saving if you plan to return to an earlier build. Older versions cannot open v33 saves.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.3 reads earlier saves through v33 and writes v34, including the builder’s position. Back up your world before saving if you might return to an older build. Older versions cannot open v34 saves.
 
 The settings menu includes separate master, ambience and effects volume, fullscreen and automatic window sizing, frame limits, depth of field, keyboard bindings, controller dead zones and cursor sensitivity. The interface scales for high resolutions, including ultrawide displays and 4K.
