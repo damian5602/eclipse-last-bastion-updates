@@ -117,9 +117,15 @@ You can have one of each garrison building. The defenders fight from their posts
 
 | Building | Unlock | First tier | Second tier |
 | --- | --- | --- | --- |
-| Barracks | Wave 5, 60 XP | One melee defender, 24 damage, range 3 | Wave 8, two defenders, range 4 |
+| Barracks | Wave 5, 60 XP | 1–4 melee defenders, 24 damage each, range 5 | Wave 8, 2–7 defenders, range 6 |
 | Archery range | Wave 8, 90 XP, barracks plan | One archer, 15 damage, range 7 | Wave 12, two archers, range 8 |
 | Ballista | Wave 10, 108 XP, archery range plan | Heavy bolts, 38 damage, range 9 | Wave 15, 76 damage, range 10 |
+
+**Recruiting defenders.** Right-click a finished barracks between waves and press **4**. Each rank adds one melee defender. The panel shows the current squad, its limit and the next cost. The first three ranks use the [standard training costs](#managing-buildings). Learn tier II after wave 8 and upgrade the barracks to unlock the copper and sapphire ranks. Moving the building keeps the squad. Dismantling refunds the recruitment costs.
+
+[![Recruit a defender in the barracks panel](images/barracks-menu.png)](images/barracks-menu.png)
+
+[![Seven guards defending a tier II barracks](images/barracks-squad.png)](images/barracks-squad.png)
 
 ### Builder
 

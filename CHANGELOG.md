@@ -4,6 +4,12 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.13 — 2026-12-26
+
+- Barracks cover five tiles at tier I and six at tier II. Right-click a completed barracks and press **4** to train up to three additional defenders at tier I or five at tier II.
+- The barracks panel shows the current squad, unit cap, range and next recruitment cost. Moving the barracks keeps the recruits, and dismantling refunds their cost.
+- World saves now use v37 for barracks recruitment. Existing worlds retain their original squad size. Keep a backup for older versions and use matching builds for co-op.
+
 ## 0.2.12 — 2026-12-26
 
 - Double-click an enemy to sprint into range. Space targets the closest nearby enemy, then nearby resources if no enemy is present. Works above and below ground.
