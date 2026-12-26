@@ -11,7 +11,7 @@
 
 Use the same game version on every computer. The host runs the world and manages time, saves and restarts. Opening a menu in multiplayer leaves the world running.
 
-The team shares the world, combat XP, building materials, crystals, research, construction queue, workers, potions and campfire. Only the player who finishes gathering a resource or mining a vein earns the XP for that job. Returning players keep their XP when they load the same slot. A new slot starts at zero XP. **Each player keeps** their own health, stamina, mana, skill choices, equipment, runes, loot and crafting parts. Check with your group before spending shared crystals on personal upgrades.
+The team shares the world, combat XP, building materials, crystals, research, construction queue, workers, potions and campfire. Only the player who finishes gathering a resource or mining a vein earns the XP for that job. Returning players keep their XP when they rejoin the same character. A new slot starts at zero XP. **Each player keeps** their own health, stamina, mana, skill choices, equipment, runes, loot and crafting parts. Check with your group before spending shared crystals on personal upgrades.
 
 **Coordinate exploration.** Name a marker on the map with **M** and a right-click. Discoveries persist in the host's save. Only the host can speed up daylight with **Enter**. After a successful defense, everyone must use the cottage bed to advance to dawn.
 
@@ -22,9 +22,21 @@ The team shares the world, combat XP, building materials, crystals, research, co
 Open **Multiplayer → Steam P2P → Create private lobby** or **Multiplayer → IP → Host session**.
 
 - **New world** opens the seed, map size, terrain and difficulty settings. Choose **Start** to begin.
-- **Load game** shows the host’s quick save and six manual slots. IP and Steam P2P share these saves. Solo worlds stay separate. Select a slot to open the saved world with the team’s progress.
+- **Load game** shows the host’s live save, quick save and six manual slots. IP and Steam P2P share these saves. Solo worlds stay separate. Select a slot to open the saved world with the team’s progress.
 
 **Esc** goes back without starting a session. An empty or damaged save leaves the list open.
+
+### Returning players
+
+[![Choose a saved player by number, level and unspent points](images/returning-players.png)](images/returning-players.png)
+
+1. The host opens **Load game → Live Save** to continue the latest hosted world. For a checkpoint from before 0.2.14, open the original quick save or numbered slot instead.
+2. Guests leave **Player number** on **Auto**. If the save has unlinked characters, choose your old number using the level and free points as a guide. **New character** uses a free slot if one is available. If you are unsure, press **Esc** and check with the host before choosing.
+3. The host’s live save records the link as you play. Next time, load that live save or a newer manual checkpoint. Reopening the original, unchanged file will ask again.
+
+Steam identifies you by account. IP uses a random player ID stored in your own `options.cfg`. Keep that file when moving to another PC. Sharing it with another player would give both of you the same IP profile. Steam and IP profiles are separate, so use the same connection mode to return to a linked character.
+
+The host saves positions on the surface and inside cottages and caves, as well as levels, unspent points, talents, equipment and personal inventory. Live saves continue while the host browses a menu. To keep several worlds or a checkpoint before a difficult wave, use a numbered slot.
 
 ## Team list
 
@@ -40,7 +52,7 @@ Steam P2P compresses shared world updates. Underground, the client smooths the c
 
 Use the same game version on every computer. The microphone starts off. You can listen without enabling it.
 
-1. In **Settings → Voice**, choose an input device. Turn on **Mic Test** and speak. Only your local meter responds. The white mark shows the activation threshold.
+1. In **Settings → Voice**, choose an input device. Turn on **Mic Test** and speak. Only your local meter responds. **Mic Gain** sets the input level for both speaking modes, from 50% to 400%. Start at 200% and try 100% if the mic picks up too much background noise. The white mark shows the activation threshold.
 2. Select **Push to Talk** to hold **Z** or press and hold the left stick (**L3**). Select **Talk**, then press a letter or a mouse button. **Mouse4** and **Mouse5** are the side buttons. The left, middle and right buttons keep their gameplay actions too. Press **Esc** to cancel. With **Voice Activation**, set the threshold above the background noise and below your speaking level. Lower it if words get cut off.
 3. Choose who hears you. **Global** reaches everyone, including players in caves and cottages. **Local** stays in your area, fades beyond three tiles and stops at 18 tiles. Your choice controls outgoing voice.
 4. Return to play. A microphone icon marks visible speakers. The list shows names, level meters and Steam avatars when available. IP sessions use character portraits.
@@ -84,7 +96,7 @@ Everyone in the session receives global messages, including players in other are
 
 1. Open **Multiplayer → IP → Your name** before hosting or joining. Type up to 16 characters and press **Enter** to save. Leave it blank to use your player number. The host selects a network address and port, then **Host session** and [chooses a world](#host-a-world). The game uses TCP 27015 by default. Voice uses UDP on the same port number.
 2. Guests choose the **LAN hosts** tab or enter the host's address and port. Discovery uses UDP 27016.
-3. Choose **Auto** for a first connection. The host occupies slot 1 and guests occupy slots 2–8. Note your slot and select it when reconnecting to recover your character.
+3. Keep **Player number** on **Auto**. The host occupies slot 1 and guests occupy slots 2–8. See [Returning players](#returning-players) to recover a character from an older save.
 
 If text works but you see **No voice link**, check that UDP can reach the host on the selected game port. UDP 27016 is reserved for LAN discovery.
 
@@ -108,8 +120,8 @@ Steam P2P uses your Steam profile name. The game supports up to 16 Unicode chara
 ### Resume a Steam world
 
 1. The host chooses **Multiplayer → Steam P2P → Create private lobby → Load game**.
-2. Choose the quick save or a numbered slot. Once the lobby opens, guests can join. During play the host can still use **Esc → Load game** or **F9** for the quick save.
-3. To restore a guest’s character, enter the host’s SteamID64, set **Player number** to the previous slot (2–8) and choose **Join by ID**. Overlay invitations select **Auto**, which skips saved characters.
+2. Choose **Live Save**, the quick save or a numbered slot. Once the lobby opens, guests can join. During play the host can still use **Esc → Load game** or **F9** for the quick save.
+3. Accept the invitation or enter the host’s SteamID64 and choose **Join by ID** with **Player number** set to **Auto**. Follow [Returning players](#returning-players) if the host opened an older save.
 
 ### Test Steam outside the client
 
@@ -125,7 +137,7 @@ Check that both players see **App ID 480** in the Steam P2P menu. Steam may call
 1. Compare the version shown in the main menu. Everyone should [update](../README.md#updating-the-game) before joining.
 2. For LAN, check that you selected the network adapter shared by both PCs. If discovery fails, enter the host address and game port manually.
 3. For Steam, check that Steam was running before launch and that both accounts use the same AppID. Only a Steam host in a lobby sees the invitation option.
-4. To resume a hosted session, the host loads the multiplayer save. Guests should return to their previous slots.
+4. To resume a hosted session, the host loads the multiplayer save. Guests rejoin with **Auto**.
 
 ---
 

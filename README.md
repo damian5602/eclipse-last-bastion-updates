@@ -6,13 +6,13 @@ Your campfire has 100 HP. Every night at 20:00, monsters try to put it out. You 
 
 There is no final wave. Every fifth night brings the Eclipse Lord, and every victory over him makes the next waves tougher. **The run ends when the fire goes out.**
 
-[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.13/Eclipse-Last-Bastion-0.2.13-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
+[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.14/Eclipse-Last-Bastion-0.2.14-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
 
 | Public release | Platform | Players | Interface languages |
 | --- | --- | --- | --- |
-| 0.2.13 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
+| 0.2.14 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-**What's new** · [0.2.13 — Barracks recruitment](#new-in-0213) · [0.2.12 — Combat, workers and co-op](#new-in-0212) · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
+**What's new** · [0.2.14 — Live saves and returning players](#new-in-0214) · [0.2.13 — Barracks recruitment](#new-in-0213) · [0.2.12 — Combat, workers and co-op](#new-in-0212) · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
 
 ## Player wiki
 
@@ -35,6 +35,18 @@ Select **Settings → General → Language** to switch between English and Polis
 - Watch [cloud shadows](wiki/world.md#weather-and-ice) move across the terrain. Each of the 16 seasonal soundscapes has its own melody for dawn, day, dusk or night. Listen for spring birds at dawn, summer insects at dusk, autumn leaves and winter wind. During waves and close encounters in caves, *Hold the Eastern Gate* takes over. The game loads its sounds directly from the executable.
 
 ## What's new
+
+### New in 0.2.14
+
+**Live Save** keeps your latest solo run and your latest hosted world in two separate files. Open **Load game → Live Save** to continue. The host saves the whole team, including guests who have disconnected.
+
+| [![Returning players can identify a character by level and free points](wiki/images/returning-players.png)](wiki/multiplayer.md#returning-players) | [![Microphone gain and voice threshold](wiki/images/voice-settings.png)](wiki/multiplayer.md#voice-chat) |
+| :---: | :---: |
+| Choose your character once when opening an older world | Adjust Mic Gain from 50% to 400% |
+
+- **Rejoin with Auto.** Steam uses your account, including when you accept an invitation. IP uses a local player ID. Changing your name or joining in a different order keeps your level, points, gear and position.
+- **Quiet microphone?** Open **Settings → Voice → Mic Gain**. The new default is 200%. Set it to 100% for the previous input level. Test your voice before adjusting the threshold.
+- **Everyone needs 0.2.14 for co-op.** Older worlds can be loaded. Keep a copy of the original save if you plan to return to 0.2.13, which cannot open v38 saves.
 
 ### New in 0.2.13
 
@@ -87,7 +99,7 @@ Player names above characters now have a transparent background and a subtle tex
 
 ### New in 0.2.9
 
-When hosting over **Steam P2P** or **IP**, choose **New world** to set up a map or **Load game** to resume a multiplayer save. Both modes use the host’s quick save and six manual slots. The session opens once the world is ready.
+When hosting over **Steam P2P** or **IP**, choose **New world** to set up a map or **Load game** to resume a multiplayer save. Both modes share the host’s live save, quick save and six manual slots. The session opens once the world is ready.
 
 Steam profile names can now include letters and symbols outside the pixel font. The game uses Windows fonts to display these names above players, in chat, in the speaker list and under **Settings → Team**. The limit is 16 Unicode characters. Version 0.2.9 introduced a new network format. Your v36 worlds still work.
 
@@ -169,7 +181,7 @@ The menu can now start the updater when you launch the game from Windows Explore
 
 ## Updating the game
 
-**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.13/Eclipse-Last-Bastion-0.2.13-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
+**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.14/Eclipse-Last-Bastion-0.2.14-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
 
 **Already installed?** Use the in-game update menu or download the updater and its signed game package from the [latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest).
 
@@ -248,11 +260,13 @@ These are the default bindings during play. Open panels use the number keys for 
 
 ## Saves and settings
 
-**Save before quitting.** There is no autosave. Open **Esc → Save game** to choose one of six slots or the quick save. Solo and hosted worlds have separate slots. **F5** overwrites the current quick save and **F9** loads it. In multiplayer, the host saves the whole team, including disconnected characters.
+**Live Save** runs continuously after you choose a weapon. The game writes changed snapshots in the background. Normal exit finishes the last write. After a crash, resume from the last completed write. Starting or loading another world replaces the live save for that mode as you play.
 
-**Resume a multiplayer world.** Choose **Steam P2P → Create private lobby** or **IP → Host session**, then **Load game**. Select the host’s quick save or a numbered slot. Returning guests can [rejoin their saved character](wiki/multiplayer.md#resume-a-steam-world) by player number.
+**Keep a separate checkpoint.** Open **Esc → Save game** to choose one of six slots or the quick save. Solo and hosted worlds have separate slots. **F5** overwrites the current quick save and **F9** loads it. In multiplayer, the host saves the whole team, including disconnected characters.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.13 reads older saves and writes v37 to track barracks recruits. Existing barracks keep their original squad size when you load an older world. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Keep a backup in the original format if you plan to return to an older version.
+**Resume a multiplayer world.** Choose **Steam P2P → Create private lobby** or **IP → Host session**, then **Load game**. Select **Live Save**, the host’s quick save or a numbered slot. Guests can [rejoin with Auto](wiki/multiplayer.md#returning-players). For an older save, pick the right character by player number, level and free points.
+
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.14 reads older saves and writes v38. The live files are `live.ecl` for solo and `lan-live.ecl` for co-op. Keep your own `options.cfg` when moving an IP profile to a new PC. Existing barracks keep their original squad size when you load an older world. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Keep a backup in the original format if you plan to return to an older version.
 
 Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. In 0.2.8, **Voice Chat** here and **Voice Volume** under **Settings → Voice** control the same saved level. For [individual volume](wiki/multiplayer.md#speaker-volume-and-reception), open **Settings → Team** during co-op. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute sound and pause microphone transmission.
 

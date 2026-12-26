@@ -4,6 +4,14 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.14 — 2026-12-26
+
+- Live Save continuously records solo and hosted games separately. Quick saves and six manual slots remain independent.
+- Auto now restores a guest’s character using their Steam account or local IP profile. In older worlds, choose an unlinked character by number, level and free points.
+- Loading another world during a session matches connected guests to their saved characters even if the player numbers differ.
+- Mic Gain defaults to 200% and ranges from 50% to 400%. It affects the local meter, voice activation and push to talk.
+- Saves use v38. Keep original files to play on older versions. Update everyone in the session to 0.2.14.
+
 ## 0.2.13 — 2026-12-26
 
 - Barracks cover five tiles at tier I and six at tier II. Right-click a completed barracks and press **4** to train up to three additional defenders at tier I or five at tier II.
