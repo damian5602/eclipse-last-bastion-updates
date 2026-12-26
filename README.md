@@ -6,13 +6,13 @@ Your campfire has 100 HP. Every night at 20:00, monsters try to put it out. You 
 
 There is no final wave. Every fifth night brings the Eclipse Lord, and every victory over him makes the next waves tougher. **The run ends when the fire goes out.**
 
-[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.10/Eclipse-Last-Bastion-0.2.10-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
+[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.11/Eclipse-Last-Bastion-0.2.11-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
 
 | Public release | Platform | Players | Interface languages |
 | --- | --- | --- | --- |
-| 0.2.10 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
+| 0.2.11 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-**What's new** · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
+**What's new** · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
 
 ## Player wiki
 
@@ -35,6 +35,17 @@ Select **Settings → General → Language** to switch between English and Polis
 - Watch [cloud shadows](wiki/world.md#weather-and-ice) move across the terrain. Each of the 16 seasonal soundscapes has its own melody for dawn, day, dusk or night. Listen for spring birds at dawn, summer insects at dusk, autumn leaves and winter wind. During waves and close encounters in caves, *Hold the Eastern Gate* takes over. The game loads its sounds directly from the executable.
 
 ## What's new
+
+### New in 0.2.11
+
+- **Steam P2P** sends movement changes immediately. Between updates, the game briefly estimates where teammates are moving. Their names, effects and map markers follow them. The host still determines movement and collisions.
+- **[Building controls](wiki/buildings.md#managing-buildings)** let you move or dismantle finished structures between waves. Right-click a structure, press **8** and left-click a destination to move it for free. Press **9** twice to dismantle it and recover construction and upgrade materials.
+- **[Fog of war](wiki/world.md#exploration)** hides enemies and bosses in the world and on both maps. You can no longer target them through fog. Attack routes and portals remain visible.
+- **Ń** now displays correctly in menus, chat, map markers and player names.
+
+[![Warehouse panel with Move and Dismantle actions](wiki/images/warehouse-menu.png)](wiki/buildings.md#managing-buildings)
+
+Use the same version on every computer for co-op. Existing v36 saves still work.
 
 ### New in 0.2.10
 
@@ -122,13 +133,13 @@ The menu can now start the updater when you launch the game from Windows Explore
 
 ### New in 0.2.1
 
-- Explore on foot to clear the [fog of war](wiki/world.md#exploration). Follow the forecast lines to a [portal on each attacking side](wiki/waves.md#read-the-forecast).
+- Explore on foot to clear the [fog of war](wiki/world.md#exploration). Fog hides enemies and bosses in the world and on both maps. You can only target them on explored ground. Follow the forecast lines to a [portal on each attacking side](wiki/waves.md#read-the-forecast).
 - Hover over a plan in **Research** to read its purpose and requirements.
 - Press **I** and select an item. **C** opens a [side-by-side comparison](wiki/equipment.md#compare-gear). **Delete** previews [salvage](wiki/equipment.md#salvage-and-crafting).
 
 ## Updating the game
 
-**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.10/Eclipse-Last-Bastion-0.2.10-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
+**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.11/Eclipse-Last-Bastion-0.2.11-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
 
 **Already installed?** Use the in-game update menu or download the updater and its signed game package from the [latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest).
 
@@ -176,6 +187,7 @@ These are the default bindings during play. Open panels use the number keys for 
 | B / J / K / I | Build / research / character / backpack |
 | C / Delete in backpack | Compare equipment / preview salvage |
 | Right-click a building / N | Manage the building / hire at a warehouse |
+| 8 / 9 in the building panel | Between waves, move a finished building for free with 8 and left-click, or press 9 twice to dismantle it and recover materials |
 | R / U / X / O | Rotate / upgrade / repair / operate a gate |
 | H / L | Approach cottage or mine, or find stairs or tunnel underground |
 | M / F7 / C | Surface map / minimap / copy seed |
@@ -208,7 +220,7 @@ These are the default bindings during play. Open panels use the number keys for 
 
 **Resume a multiplayer world.** Choose **Steam P2P → Create private lobby** or **IP → Host session**, then **Load game**. Select the host’s quick save or a numbered slot. Returning guests can [rejoin their saved character](wiki/multiplayer.md#resume-a-steam-world) by player number.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.10 reads older saves and writes v36 for minerals, worker assignments, waygates and advanced training. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Back up your world before saving in v36 because 0.2.4 cannot load it.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.11 reads older saves and writes v36 for minerals, worker assignments, waygates and advanced training. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Back up your world before saving in v36 because 0.2.4 cannot load it.
 
 Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. In 0.2.8, **Voice Chat** here and **Voice Volume** under **Settings → Voice** control the same saved level. For [individual volume](wiki/multiplayer.md#speaker-volume-and-reception), open **Settings → Team** during co-op. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute sound and pause microphone transmission.
 

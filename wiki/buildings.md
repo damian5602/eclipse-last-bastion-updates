@@ -64,6 +64,11 @@ See [technologies](industry.md#technology-tree) for the research branches. One d
 
 **Right-click a structure** to inspect its HP, tier, costs and available actions. When roofs overlap, aim at the base of the structure you want. Click an action or press its number. Right-click again or press Esc to close the panel.
 
+Between waves, select a finished building and choose one of these actions. Right-click or press Esc to cancel.
+
+- **8 — Move**. Left-click a valid destination. Moving is free and preserves HP, tier, upgrades and orientation. Warehouse workers move with their warehouse.
+- **9 — Dismantle**. Press **9** again or click **Confirm** to recover all construction and building upgrade materials. Repairs and worker training are excluded. Workers keep their skills.
+
 Each improvement has **five ranks**. The first costs **4 wood and 3 stone**, the second **8 wood, 6 stone and 1 crystal**, and the third **12 wood, 9 stone and 2 crystals**. Upgrade the building to tier II for the last two ranks. Rank four costs **16 wood, 12 stone and 3 copper**. Rank five costs **20 wood, 15 stone and 2 sapphires**.
 
 - **Durability** adds 15 maximum HP per rank. Spikes gain one extra charge instead.

@@ -41,7 +41,7 @@ Hold the middle mouse button and drag sideways to rotate the surface view. The m
 
 [![Explored terrain around the hero bordered by fog](images/fog.png)](images/fog.png)
 
-**Moving the camera leaves unexplored ground under fog.** Walk into a new area to reveal it on the surface, map and minimap. You cannot place structures or select hidden resources through the fog. Your party shares discoveries and the world save remembers them. Red approach lines and [enemy portals](waves.md#read-the-forecast) remain visible so you can prepare for the wave.
+**Moving the camera leaves unexplored ground under fog.** Walk into a new area to reveal it on the surface, map and minimap. Fog hides enemies and bosses in the world and on both maps. You cannot target hidden enemies, place structures or select resources through the fog. Your party shares discoveries and the world save remembers them. Red approach lines and [enemy portals](waves.md#read-the-forecast) remain visible so you can prepare for the wave.
 
 Open the surface map with **M**. Drag with the left mouse button to pan. Click explored ground to travel there. Right-click a discovered location to add a marker, enter a name, select its icon with **Tab** and confirm with **Enter**. Click a marker to track it. **F7** toggles the minimap. Time keeps passing while you look at the map.
 

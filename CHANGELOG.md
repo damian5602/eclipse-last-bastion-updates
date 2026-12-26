@@ -4,6 +4,15 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.11 — 2026-12-26
+
+- Steam P2P sends changes in movement immediately and limits the queue of outgoing world updates. Teammates, names, effects and map markers move together between updates.
+- Right-click a finished building between waves to move it for free or dismantle it after confirmation. Dismantling returns construction and building upgrade materials.
+- Fog hides enemies and bosses in the world, on the map and on the minimap. Hidden enemies cannot be targeted.
+
+- Fixed **Ń** appearing as an underscore in the game's pixel font.
+- Use matching versions for co-op. World saves remain at v36.
+
 ## 0.2.10 — 2026-12-26
 
 - Removed the solid background behind player names. Names and microphone icons stay clear of gathering, mining and bow progress bars.

@@ -80,6 +80,8 @@ Use direct IP on trusted networks. This mode has no session password or transpor
 
 ## Steam P2P
 
+Movement changes go to the host immediately. Between updates, the game estimates teammates’ movement for up to 66 milliseconds. If the connection stalls, the estimate stops advancing until another update arrives. The host determines the actual positions and collisions.
+
 [![Session menu opened with Esc during solo play](images/pause.png)](images/pause.png)
 
 1. Each player signs into a separate Steam account with access to the same AppID and launches the same game version.
