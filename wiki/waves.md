@@ -9,7 +9,7 @@
 
 [![A red portal visible through unexplored terrain](images/wave-portal.png)](images/wave-portal.png)
 
-During daylight, red lines on the ground, map and minimap show predicted attack routes. Solid lines trace ground enemies to the fire or the first obstacle in their way. Dashed lines show flying routes. Closing a gate, adding a wall or freezing a river can change the forecast. On **Easy**, the indicators also show group sizes. Enemy and boss markers appear only on explored ground.
+During daylight, red lines on the ground, map and minimap show predicted attack routes. Solid lines follow the same open passages as ground enemies, even on a long detour. If the camp is sealed, the line ends at the predicted breach. Opening a gate can draw walkers away from a wall they are already attacking. Dashed lines show flying routes. On **Easy**, indicators also show group sizes. Enemy and boss markers appear only on explored ground.
 
 Look for **one red portal per attack direction** when the lines appear. You can see the warnings through [fog](world.md#exploration), even when the terrain beneath them is unknown. A solid path and a flying path on the same side share one entrance.
 

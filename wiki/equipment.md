@@ -7,6 +7,8 @@
 
 ## Compare gear
 
+Hover over your character stats, an item's traits or a comparison row to see the effect. Only the active weapon contributes its weapon bonuses. [Check how each weapon scales](combat.md#weapon-stats). Gear bonuses cap at 40% for attack speed, 20% for movement, 30% for cooldown reduction and life steal, and 50% for resistance.
+
 [![Spear and sword comparison showing damage, reach and lost bonuses](images/compare.png)](images/compare.png)
 
 Press **I** to open your 40-slot backpack. The **Pack**, **Basics** and **Runes** tabs share one header. Compare equipment, then double-click, press Enter or drag an item onto its slot to equip it. Armor, boots, helmets, gloves and amulets move with your character. Collect glowing drops with **E** and salvage spare gear for parts.

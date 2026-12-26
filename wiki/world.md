@@ -39,6 +39,15 @@ Hold the middle mouse button and drag sideways to rotate the surface view. The m
 
 ## Exploration
 
+When the campfire leaves the screen, follow the gold arrow back to camp. Blue arrows identify off-screen teammates in your area. Distances are measured from your character. The arrows turn with the camera and disappear when their targets come into view.
+
+[![Campfire on the left and two off-screen teammates on the right](images/directions.png)](images/directions.png)
+
+Look for blue names and markers on the **M** map and minimap. An arrow on the minimap edge points toward a distant teammate. Each cave minimap shows players in that cave. Hold **Tab** during play to [see everyone online](multiplayer.md#team-list).
+
+| [![Teammate on the world map](images/map.png)](images/map.png) | [![Teammate on the rotating minimap](images/minimap.png)](images/minimap.png) |
+| :---: | :---: |
+
 [![Explored terrain around the hero bordered by fog](images/fog.png)](images/fog.png)
 
 **Moving the camera leaves unexplored ground under fog.** Walk into a new area to reveal it on the surface, map and minimap. Fog hides enemies and bosses in the world and on both maps. You cannot target hidden enemies, place structures or select resources through the fog. Your party shares discoveries and the world save remembers them. Red approach lines and [enemy portals](waves.md#read-the-forecast) remain visible so you can prepare for the wave.

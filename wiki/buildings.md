@@ -85,9 +85,9 @@ Look for the builder’s yellow helmet and hammer. The gatherers wear a feathere
 
 A finished warehouse expands your building radius from 7 to 9 tiles, or 11 at tier II. Each warehouse supports **one worker**. Three warehouses can employ three workers.
 
-Stand within three tiles of a finished warehouse between waves. Right-click it and choose **Hire**, or point at it and press **N**. Hiring costs four wood and two stone. Workers gather within 24 tiles, leave player targets alone and hide at night or during combat.
+Stand within three tiles of a finished warehouse between waves. Right-click it and choose **Hire**, or point at it and press **N**. Hiring costs four wood and two stone. Gatherers and miners search outward across the whole map along routes they can walk, including detours around mountains and shortcuts through waygates. They leave player targets alone and hide at night or during combat.
 
-**Choose a resource.** Between waves, right-click a staffed warehouse and click **Change resource** or press **4**. Each press cycles through **All → Wood → Stone → Crystals**. The worker keeps a matching job or drops it and searches for the new resource. If no matching target is reachable, the worker waits. Look above a staffed warehouse for a log, a rock or a crystal. A gold `*` means **All**.
+**Choose a resource.** Between waves, right-click a staffed warehouse and click **Change resource** or press **4**. Each press cycles through **All → Wood → Stone → Crystals**. The worker keeps a matching job or drops it and searches for the new resource. If no unclaimed target is reachable, the worker keeps searching. Hover over the warehouse to see whether the worker is searching, travelling or gathering. Look above a staffed warehouse for a log, a rock or a crystal. A gold `*` means **All**.
 
 Each speed rank adds 0.5 tiles per second. Each strength rank cuts three seconds from gathering. A worker who loses a warehouse can move to a vacant one and keep their training.
 
@@ -107,7 +107,7 @@ Research **Warehouse II** after wave 2. At any staffed warehouse press **4** to 
 1. Clear **wave 6**, reach **84 XP** and research **Warehouse II**. At the workbench select **J → Military → 5**.
 2. Select **B → Military → 5** and build a gate within seven tiles of a staffed warehouse. Walk to the destination and place the second gate there. Both sites must be within four tiles of your hero when placing them. The second gate can be outside the usual building radius.
 3. Between waves, stand by a finished gate and press **E** or use **right-click → 4**. Each trip costs one shared sapphire. Research tier II after wave 12 and upgrade the departure gate for free travel.
-4. Workers automatically search around the linked exit as well as their warehouse. They use the shortcut in either direction when it reduces travel distance. Worker trips are free. Check the warehouse panel for access and the map for gate locations.
+4. Gatherers and miners can reach deposits far beyond either gate. Scouts search around both the warehouse and the linked exit. They use the shortcut in either direction when it reduces travel distance. Worker trips are free. Check the warehouse panel for access and the map for gate locations.
 
 ## Garrison
 

@@ -11,6 +11,10 @@
 
 *Hold the Eastern Gate* replaces the seasonal melody during a wave. Underground, the battle theme plays only when an enemy is within five tiles and in sight. Once the danger passes, you hear the cave water again.
 
+**Double-click an enemy** to run into weapon range. Your hero follows a moving target, stops and attacks. Use **WASD** to interrupt the approach. A single click selects a target without starting a chase.
+
+**Space** selects the nearest visible enemy within ten tiles or your weapon’s reach, whichever is greater. If there is no nearby enemy, Space selects a visible resource within ten tiles and equips the right tool. This works on the surface and in caves. On a controller, click the right stick.
+
 A red outline shows the reach of an incoming strike. The hit lands when the bright ring reaches the edge. Arrows, bolts and staff shots take time to reach their targets. A dodge costs 20 stamina. If sprinting exhausts you, release **Shift** or **LT** to start recovering.
 
 | Weapon family | Weapons and tactics | First weapon skill on Q |
@@ -29,6 +33,20 @@ A golden ring marks a level gain. Click the flashing **Free points** prompt or p
 - **Archery, swordsmanship and magic** unlock weapon skills and their upgrades.
 
 The tree has 12 branches with nine nodes each. The same pool of character points pays for passive talents and active abilities. When choosing a damage talent, check [your equipped weapon](equipment.md#compare-gear) first. Increasing Flash radius changes the staff's **Q** skill. Its basic shot still hits a single target.
+
+## Weapon stats
+
+Hover over a stat in **K**, the backpack or the comparison screen to see its effect at the bottom of the panel. The Strength branch previews melee and ranged damage together.
+
+[![Strength preview with sword and bow damage](images/strength.png)](images/strength.png)
+
+| Weapon | Basic damage scaling | Resource |
+| --- | --- | --- |
+| Sword, spear, club | +2 per strength point and +4 per forge level | Stamina |
+| Bow, crossbow | +1 per full 3 strength and +2 per forge level. War Bow adds another +1 per full 5 strength. | No cost for a basic shot |
+| Staff | +2 per intelligence point. Each Intelligence talent rank gives 4 intelligence and 25 maximum mana. | Mana |
+
+A character with 10 strength gains 20 melee damage or 3 bow damage from strength. War Bow brings the bow bonus to 5. Each Dexterity rank adds 4 percentage points to the critical chance of basic attacks with any weapon. Critical hits deal 50% extra damage before further talents.
 
 ## Active abilities
 

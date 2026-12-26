@@ -6,13 +6,13 @@ Your campfire has 100 HP. Every night at 20:00, monsters try to put it out. You 
 
 There is no final wave. Every fifth night brings the Eclipse Lord, and every victory over him makes the next waves tougher. **The run ends when the fire goes out.**
 
-[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.11/Eclipse-Last-Bastion-0.2.11-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
+[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.12/Eclipse-Last-Bastion-0.2.12-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
 
 | Public release | Platform | Players | Interface languages |
 | --- | --- | --- | --- |
-| 0.2.11 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
+| 0.2.12 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-**What's new** · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
+**What's new** · [0.2.12 — Combat, workers and co-op](#new-in-0212) · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
 
 ## Player wiki
 
@@ -35,6 +35,24 @@ Select **Settings → General → Language** to switch between English and Polis
 - Watch [cloud shadows](wiki/world.md#weather-and-ice) move across the terrain. Each of the 16 seasonal soundscapes has its own melody for dawn, day, dusk or night. Listen for spring birds at dawn, summer insects at dusk, autumn leaves and winter wind. During waves and close encounters in caves, *Hold the Eastern Gate* takes over. The game loads its sounds directly from the executable.
 
 ## What's new
+
+### New in 0.2.12
+
+All players need the same build to connect. Existing v36 world saves still work.
+
+| [![Player names, host ping and voice activity](wiki/images/roster.png)](wiki/multiplayer.md#team-list) | [![Strength and weapon damage preview](wiki/images/strength.png)](wiki/combat.md#weapon-stats) | [![Teammate names on the map](wiki/images/map.png)](wiki/world.md#exploration) |
+| :---: | :---: | :---: |
+| [Hold Tab for the team](wiki/multiplayer.md#team-list) | [Compare stats with K or I](wiki/combat.md#weapon-stats) | [Find teammates with M](wiki/world.md#exploration) |
+
+- **Double-click an enemy** to sprint into weapon range and start attacking. Press **Space** to target the nearest visible enemy within ten tiles or your weapon’s reach, whichever is greater. If there’s no enemy nearby, you’ll run to a nearby resource and start gathering. Both actions work in caves.
+- [Gatherers and miners](wiki/buildings.md#warehouses-and-workers) search the entire reachable map, work around mountains and use linked waygates. Scouts still gain range through training.
+- **Gathering XP** goes to the player who finishes the job. The team shares materials and combat XP.
+- [Push to Talk](wiki/images/voice-settings.png) accepts mouse buttons. Select the talk binding in **Settings → Voice** and press **Mouse4**, **Mouse5** or another button.
+- Steam compresses world updates. The cave camera and guards move smoothly between updates. The minimap shows teammates in your area and points toward distant players.
+- [Screen-edge arrows](wiki/images/directions.png) point to the campfire in gold and to off-screen teammates in blue. Each label shows distance from your character.
+- Voice Activation includes the quiet start of a phrase and stays open through short pauses. Nearby effects fade with distance. Only the player picking up personal loot hears it.
+- Talk or press **Y** while building, checking equipment or browsing talents. To speak while minimized, turn on [Settings → Voice → Background Mic](wiki/multiplayer.md#voice-chat). It starts off. With push to talk, pressing the assigned key or mouse button in another app can transmit your voice.
+- Ground enemies and daytime route lines follow open passages, even when the nearest wall would be quicker to break. A sealed base still forces a breach.
 
 ### New in 0.2.11
 
@@ -139,7 +157,7 @@ The menu can now start the updater when you launch the game from Windows Explore
 
 ## Updating the game
 
-**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.11/Eclipse-Last-Bastion-0.2.11-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
+**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.12/Eclipse-Last-Bastion-0.2.12-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
 
 **Already installed?** Use the in-game update menu or download the updater and its signed game package from the [latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest).
 
@@ -177,7 +195,7 @@ These are the default bindings during play. Open panels use the number keys for 
 | Keyboard or mouse | Action |
 | --- | --- |
 | WASD / left-click ground | Move manually / walk to a destination |
-| Shift / double-click | Sprint / run to a destination or resource |
+| Shift / double-click | Sprint / run to a destination, resource or enemy |
 | Left-click a resource or enemy | Gather automatically or keep attacking the selected target |
 | E | Interact, collect loot, enter, use a workbench or operate the bed |
 | 1 / 2 / 3 / 4 / 5 | Starting weapon / axe / pickaxe / two other weapon slots |
@@ -194,9 +212,11 @@ These are the default bindings during play. Open panels use the number keys for 
 | Right-drag / mouse wheel | Pan without opening building menus / zoom |
 | Middle-drag left or right | Rotate the surface view. Reverse direction in [Settings → Controls → Invert camera rotation](wiki/world.md#camera-controls) |
 | 4 in a staffed warehouse | Choose a resource or job. The roof icon shows the assignment, with `*` for all resources |
+| Hold Tab in co-op | Show connected players, ping to the host and voice activity |
 | Y / Tab in chat / Enter / Esc | Open global chat / cycle whisper recipients / send / cancel |
-| Hold Z or L3 | Transmit with Push to Talk enabled |
-| Space / Home / G | Follow hero / reset camera and zoom / view campfire |
+| Hold Z or L3 | Push to Talk. You can bind a mouse button in Settings → Voice |
+| Space | Follow your hero and approach the nearest enemy or resource nearby |
+| Home / G | Reset camera and zoom / view campfire |
 | Enter / F8 | Toggle 8× time / toggle sound |
 | F5 / F9 | Quick save / quick load |
 | Esc | Cancel a plan, close a panel or open the session menu |
@@ -211,7 +231,7 @@ These are the default bindings during play. Open panels use the number keys for 
 | D-pad up / down / left / right | Build / backpack / character / research |
 | LB + D-pad up / down / left / right | Cottage / mine / weapon slot 4 / weapon slot 5 |
 | LB + X / Y / RB | Upgrade / rotate or reroll / repair |
-| Right stick click / LB + right stick click | Follow hero / operate gate |
+| Right stick click / LB + right stick click | Same as Space / operate gate |
 | Back / Start | Toggle 8× time / session menu |
 
 ## Saves and settings
@@ -220,7 +240,7 @@ These are the default bindings during play. Open panels use the number keys for 
 
 **Resume a multiplayer world.** Choose **Steam P2P → Create private lobby** or **IP → Host session**, then **Load game**. Select the host’s quick save or a numbered slot. Returning guests can [rejoin their saved character](wiki/multiplayer.md#resume-a-steam-world) by player number.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.11 reads older saves and writes v36 for minerals, worker assignments, waygates and advanced training. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Back up your world before saving in v36 because 0.2.4 cannot load it.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.12 reads older saves and writes v36 for minerals, worker assignments, waygates and advanced training. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Back up your world before saving in v36 because 0.2.4 cannot load it.
 
 Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. In 0.2.8, **Voice Chat** here and **Voice Volume** under **Settings → Voice** control the same saved level. For [individual volume](wiki/multiplayer.md#speaker-volume-and-reception), open **Settings → Team** during co-op. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute sound and pause microphone transmission.
 

@@ -11,7 +11,7 @@
 
 Use the same game version on every computer. The host runs the world and manages time, saves and restarts. Opening a menu in multiplayer leaves the world running.
 
-The team shares the world, XP, building materials, crystals, research, construction queue, workers, potions and campfire. **Each player keeps** their own health, stamina, mana, skill choices, equipment, runes, loot and crafting parts. Check with your group before spending shared crystals on personal upgrades.
+The team shares the world, combat XP, building materials, crystals, research, construction queue, workers, potions and campfire. Only the player who finishes gathering a resource or mining a vein earns the XP for that job. Returning players keep their XP when they load the same slot. A new slot starts at zero XP. **Each player keeps** their own health, stamina, mana, skill choices, equipment, runes, loot and crafting parts. Check with your group before spending shared crystals on personal upgrades.
 
 **Coordinate exploration.** Name a marker on the map with **M** and a right-click. Discoveries persist in the host's save. Only the host can speed up daylight with **Enter**. After a successful defense, everyone must use the cottage bed to advance to dawn.
 
@@ -26,6 +26,14 @@ Open **Multiplayer → Steam P2P → Create private lobby** or **Multiplayer →
 
 **Esc** goes back without starting a session. An empty or damaged save leaves the list open.
 
+## Team list
+
+Hold **Tab** while playing to see everyone connected, including players in other areas. The host has 0 ms. Other rows show round-trip time to the host. Steam supplies a connection estimate. IP sessions measure a round trip using game messages. Dashes mean no measurement yet. The last column shows current speech, local mute or recent voice reception.
+
+[![Team list showing host ping and voice activity](images/roster.png)](images/roster.png)
+
+Steam P2P compresses shared world updates. Underground, the client smooths the camera and cave guards between updates. The host still determines movement, hits and pickups. All players need the same build.
+
 ## Voice chat
 
 [![Voice settings with the microphone mode, input device, threshold, volume, test and channel](images/voice-settings.png)](images/voice-settings.png)
@@ -33,12 +41,16 @@ Open **Multiplayer → Steam P2P → Create private lobby** or **Multiplayer →
 Use the same game version on every computer. The microphone starts off. You can listen without enabling it.
 
 1. In **Settings → Voice**, choose an input device. Turn on **Mic Test** and speak. Only your local meter responds. The white mark shows the activation threshold.
-2. Select **Push to Talk** to hold **Z** or press and hold the left stick (**L3**). Select the key row to rebind it. With **Voice Activation**, set the threshold above the background noise and below your speaking level. Lower it if words get cut off.
+2. Select **Push to Talk** to hold **Z** or press and hold the left stick (**L3**). Select **Talk**, then press a letter or a mouse button. **Mouse4** and **Mouse5** are the side buttons. The left, middle and right buttons keep their gameplay actions too. Press **Esc** to cancel. With **Voice Activation**, set the threshold above the background noise and below your speaking level. Lower it if words get cut off.
 3. Choose who hears you. **Global** reaches everyone, including players in caves and cottages. **Local** stays in your area, fades beyond three tiles and stops at 18 tiles. Your choice controls outgoing voice.
 4. Return to play. A microphone icon marks visible speakers. The list shows names, level meters and Steam avatars when available. IP sessions use character portraits.
 5. Select a player in **Settings → Team** to mute or unmute their voice for yourself. **Voice Volume** sets the level of all incoming speech.
 
-Opening menus, typing in chat, switching away from the game or opening the Steam overlay pauses transmission. **F8** mutes game audio and stops sending voice. The game keeps audio in memory only. Use headphones to prevent speaker audio from triggering the microphone.
+Voice Activation keeps up to 100 ms of recent sound in memory while waiting for speech. It sends this short lead-in when you start talking. Quieter syllables keep the microphone open, and short pauses of up to half a second stay in the same phrase.
+
+Voice works in the building menu, backpack, talent tree and pause menu. **Background Mic** starts off. Enable it under **Settings → Voice** to talk while minimized or using another app. Voice Activation can pick up nearby conversations. With Push to Talk, even pressing the assigned key or mouse button in another app can transmit your voice. **F8**, typing in chat and the Steam overlay pause transmission. Mic Test always stays local.
+
+Tools, building work and combat sounds fade from full volume at two tiles to silence at twelve. Cave walls block sound. Only the collector hears a personal pickup. These effects are independent of the Global and Local voice channels.
 
 ### Speaker volume and reception
 
@@ -58,7 +70,7 @@ Voice follows the speaker’s position relative to your character as you rotate 
 
 From 0.2.10, player names appear without a background above each character. The name and microphone icon leave room for the progress bar [on the surface](images/mining-label.png) and [in caves](images/cave-mining-label.png).
 
-Press **Y** during play, type up to 60 characters and press **Enter** to send. **Esc** cancels. Opening chat shows the last eight messages. They stay out of save files. The world keeps running while you type.
+Press **Y** during play or over an open panel, type up to 60 characters and press **Enter** to send. **Esc** cancels and leaves the panel open. Finish editing a map marker or assigning a key before chatting. Opening chat shows up to eight messages. They stay out of save files. The world keeps running while you type.
 
 **Global** is selected each time chat opens. Press **Tab** to cycle through connected teammates and back to Global. A purple **Whisper** is shown only in the sender’s and recipient’s histories. The host relays messages. Whispers have no speech bubbles.
 

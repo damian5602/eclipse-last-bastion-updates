@@ -4,6 +4,21 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.12 — 2026-12-26
+
+- Double-click an enemy to sprint into range. Space targets the closest nearby enemy, then nearby resources if no enemy is present. Works above and below ground.
+- Gatherers and miners search reachable terrain across the map, including routes around mountains and through waygates.
+- Gathering and mining XP belongs to the player who completes the job. Materials and combat XP stay shared. Returning characters keep their XP and new slots start at zero.
+- Bind Push to Talk to a mouse button, including Mouse4 or Mouse5, in Settings → Voice.
+- Hold Tab to see the team, ping to the host and voice status. Teammate names appear on the map and minimaps in the same area.
+- Screen-edge arrows track the campfire and off-screen teammates, with names and distances.
+- Steam P2P compresses world snapshots. The cave view interpolates player movement and guards between snapshots.
+- Voice Activation keeps the preceding 100 ms and bridges pauses up to 500 ms. Effects fade with distance and personal loot sounds are private.
+- Use voice and text chat over game panels. Background microphone transmission is optional and disabled by default.
+- Ground enemies and route previews prioritize open corridors over breaking walls.
+- Hover over character and equipment stats for weapon scaling, resource use and modifier limits.
+- Multiplayer requires matching builds. World saves remain at v36.
+
 ## 0.2.11 — 2026-12-26
 
 - Steam P2P sends changes in movement immediately and limits the queue of outgoing world updates. Teammates, names, effects and map markers move together between updates.

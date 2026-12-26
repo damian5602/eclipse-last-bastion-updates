@@ -23,11 +23,11 @@ You start at 09:00 with **5 minutes and 30 seconds** until the first attack at n
 
 [![Daylight at the campfire with the cottage, resources and approach line](images/day.png)](images/day.png)
 
-1. **Gather supplies.** Left-click a tree or boulder. Your hero picks the tool, walks over and starts working. Two trees and two boulders give you the four wood and two stone needed for a workbench. Double-click to run to a target.
+1. **Gather supplies.** Left-click a tree or boulder. Your hero picks the tool, walks over and starts working. Two trees and two boulders give you the four wood and two stone needed for a workbench. Double-click to run to a target. Press **Space** to gather the nearest visible resource within ten tiles when no enemy is nearby.
 2. **Build a workbench.** Press **B → 5** and click a clear spot near the fire. Alternatively, walk to the cottage with **H**, enter with **E** and use **B → 1** to add an indoor workbench.
 3. **Learn the palisade.** Stand by the finished bench, press **J → 1** and stay nearby until the four-second lesson finishes. **E** at the bench also opens research.
 4. **Cover the approach.** Check the red route leading to your camp. Gather two more wood per wall section. Choose **B → 1**, hold the left mouse button and drag a line. Check the total cost, then release to build. Press **Esc** to put the plan away.
-5. **Defend the fire.** Equip your starting weapon with **1**. Click an enemy to keep attacking it in range, or hold **F** to attack a nearby target. Move out of marked strike zones or dodge with **V**.
+5. **Defend the fire.** Equip your starting weapon with **1**. Click an enemy to attack it in range. Double-click to run into range first. **Space** targets the closest nearby enemy. Hold **F** to attack without chasing. Move out of marked strike zones or dodge with **V**.
 6. **Collect the reward.** Look for a chest near the last enemy you defeated. Walk up and press **E**. Repair the fire if necessary, then use the cottage bed to sleep until dawn.
 
 **Ready early?** Press **Enter** to run the whole simulation at 8× speed. Workers keep gathering, construction and production advance, and cooldowns tick down. Press Enter again to slow down. Normal speed returns automatically when the wave starts. Only the host controls time in co-op.
