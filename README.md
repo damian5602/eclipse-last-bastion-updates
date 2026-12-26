@@ -6,13 +6,13 @@ Your campfire has 100 HP. Every night at 20:00, monsters try to put it out. You 
 
 There is no final wave. Every fifth night brings the Eclipse Lord, and every victory over him makes the next waves tougher. **The run ends when the fire goes out.**
 
-[Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
+[Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
 
-| Current release | Platform | Players | In-game menus |
+| Public release | Platform | Players | Interface languages |
 | --- | --- | --- | --- |
-| 0.2.3 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | Polish |
+| 0.2.4 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-This guide uses English names and includes the Polish labels for key menu options.
+New in **0.2.4** · [English and Polish menus](#language-and-navigation) · [Worker models](wiki/buildings.md#warehouses-and-workers) · [Seasonal and battle music](#saves-and-settings)
 
 ## Player wiki
 
@@ -24,6 +24,19 @@ Select a picture to open a chapter. Each chapter has an illustrated menu. Click 
 | [![World and weather](wiki/images/ice.png)](wiki/world.md)<br>**[World and weather](wiki/world.md)** | [![Cottage and dungeons](wiki/images/depths.png)](wiki/dungeons.md)<br>**[Cottage and dungeons](wiki/dungeons.md)** | [![Multiplayer](wiki/images/marker.png)](wiki/multiplayer.md)<br>**[Multiplayer](wiki/multiplayer.md)** |
 
 **Quick reference** · [All 20 building plans](wiki/buildings.md#all-20-plans) · [Technology costs](wiki/industry.md#costs-and-prerequisites) · [18 abilities](wiki/combat.md#active-abilities) · [30 runes](wiki/equipment.md#runes) · [Boss portals](wiki/dungeons.md#boss-portals)
+
+### Language and navigation
+
+Select **Settings → General → Language** to switch between English and Polish. The change takes effect immediately. New profiles start in English. Existing settings keep Polish until you switch. Each co-op player chooses independently. Custom map markers keep the names their authors typed.
+
+| [![Language selection](wiki/images/options.png)](wiki/images/options.png) | [![Backpack and equipment tabs](wiki/images/backpack.png)](wiki/equipment.md) | [![The builder and three gatherers](wiki/images/workers.png)](wiki/buildings.md#warehouses-and-workers) |
+| :---: | :---: | :---: |
+| **General settings** | **Pack · Basics · Runes** | **Builder and gatherers** |
+
+- Click a tab to switch sections. In **Settings** and **Multiplayer**, use **Tab** to move forward or **Shift + Tab** to move back.
+- Press **I** for Pack, Basics and Runes. Press **K** for Talents and Abilities.
+- Press **B** for construction or **J** at a workbench for research. Both show the same six categories. Choose **Technologies** at the workbench to manage production.
+- Watch [cloud shadows](wiki/world.md#weather-and-ice) move across the terrain. Each of the 16 seasonal soundscapes has its own melody for dawn, day, dusk or night. Listen for spring birds at dawn, summer insects at dusk, autumn leaves and winter wind. During waves and close encounters in caves, *Hold the Eastern Gate* takes over. The game loads its sounds directly from the executable.
 
 ### New in 0.2.3
 
@@ -37,7 +50,7 @@ The menu can now start the updater when you launch the game from Windows Explore
 ### New in 0.2.1
 
 - Explore on foot to clear the [fog of war](wiki/world.md#exploration). Follow the forecast lines to a [portal on each attacking side](wiki/waves.md#read-the-forecast).
-- Hover over a plan in **Nauka** to read its purpose and requirements.
+- Hover over a plan in **Research** to read its purpose and requirements.
 - Press **I** and select an item. **C** opens a [side-by-side comparison](wiki/equipment.md#compare-gear). **Delete** previews [salvage](wiki/equipment.md#salvage-and-crafting).
 
 ## Updating the game
@@ -46,7 +59,7 @@ This repository distributes updates for an **existing installation**. For a firs
 
 ### Update notification
 
-Starting with 0.2.3, the game checks GitHub for a newer version in the background when it starts at the main menu. The check only requests release information. Select **Aktualizuj** in the bottom right to download and verify the package. Choose **Zainstaluj i uruchom ponownie** to finish. Close the notice with **X** to keep playing. If you are offline, the menu still works.
+Starting with 0.2.3, the game checks GitHub for a newer version in the background when it starts at the main menu. The check only requests release information. Select **Update** in the bottom right to download and verify the package. Choose **Install and restart** to finish. Close the notice with **X** to keep playing. If you are offline, the menu still works.
 
 [![Example update notification with a simulated newer version](wiki/images/update-notice.png)](wiki/images/update-notice.png)
 
@@ -57,9 +70,9 @@ Starting with 0.2.3, the game checks GitHub for a newer version in the backgroun
 **If 0.2.0 or 0.2.1 reports a missing EclipseUpdate.exe even though it is present**, save your world, close the game and run `EclipseUpdate.exe` directly from `%LOCALAPPDATA%\Programs\Eclipse Last Bastion`. Confirm the update. This one-time workaround gets you to the fixed version. If you have an older `Eclipse.eup` in that folder, move it out first or replace it with the latest signed package.
 
 1. Save your world and return to the main menu.
-2. Select **Aktualizacje** (Updates) → **Sprawdź aktualizacje** (Check for updates).
-3. When a newer package passes signature verification, select **Zainstaluj i uruchom ponownie** (Install and restart).
-4. The game restarts at the main menu. Choose **Wczytaj grę** (Load game) for a solo world, or load your group save as the host.
+2. Select **Updates** → **Check for updates**.
+3. When a newer package passes signature verification, select **Install and restart**.
+4. The game restarts at the main menu. Choose **Load game** for a solo world, or load your group save as the host.
 
 ### From version 0.1.0
 
@@ -67,7 +80,7 @@ Starting with 0.2.3, the game checks GitHub for a newer version in the backgroun
 2. Place it next to `Eclipse.exe`. The default installation folder is `%LOCALAPPDATA%\Programs\Eclipse Last Bastion`.
 3. Run `EclipseUpdate.exe` and confirm the update. It downloads the package, checks its signature and version, replaces the game files and starts the game.
 
-**Offline update.** Download [Eclipse.eup](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest/download/Eclipse.eup) on a connected device. On 0.2.0 or later, select **Aktualizacje → Wybierz plik z dysku** and choose the file. On 0.1.0, place both downloads beside `Eclipse.exe` before running the updater.
+**Offline update.** Download [Eclipse.eup](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest/download/Eclipse.eup) on a connected device. On 0.2.0 or later, select **Updates → Select local file** and choose the file. On 0.1.0, place both downloads beside `Eclipse.exe` before running the updater.
 
 Updates leave your saves and preferences in your Windows profile. Back up important worlds before saving them in a newer format. Everyone in a co-op session needs the same game version.
 
@@ -112,8 +125,12 @@ These are the default bindings during play. Open panels use the number keys for 
 
 ## Saves and settings
 
-**Save before quitting.** There is no autosave. Open **Esc → Zapisz grę** (Save game) to choose one of six slots or the quick save. Solo and hosted worlds have separate slots. **F5** overwrites the current quick save and **F9** loads it. In multiplayer, the host saves the whole team, including disconnected characters.
+**Save before quitting.** There is no autosave. Open **Esc → Save game** to choose one of six slots or the quick save. Solo and hosted worlds have separate slots. **F5** overwrites the current quick save and **F9** loads it. In multiplayer, the host saves the whole team, including disconnected characters.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.3 reads earlier saves through v33 and writes v34, including the builder’s position. Back up your world before saving if you might return to an older build. Older versions cannot open v34 saves.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.4 reads saves through v34 and keeps the v34 format introduced in 0.2.3. Back up your world before saving if you might return to an older build. Versions before 0.2.3 cannot open v34 saves.
 
-The settings menu includes separate master, ambience and effects volume, fullscreen and automatic window sizing, frame limits, depth of field, keyboard bindings, controller dead zones and cursor sensitivity. The interface scales for high resolutions, including ultrawide displays and 4K.
+Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute everything.
+
+[![Audio settings with independent music volume](wiki/images/audio-settings.png)](wiki/images/audio-settings.png)
+
+Other settings include fullscreen and automatic window sizing, frame limits, depth of field, keyboard bindings, controller dead zones and cursor sensitivity. The interface scales for high resolutions, including ultrawide displays and 4K.

@@ -15,6 +15,14 @@ The ten biomes include plains, dense forest, swamps, autumn forest, mountains, s
 
 ## Weather and ice
 
+| [![Moving shadows at noon](images/clouds.png)](images/clouds.png) | [![The same camp twelve seconds later](images/clouds-later.png)](images/clouds-later.png) |
+| :---: | :---: |
+| **Noon** | **Twelve seconds later** |
+
+Watch the grass near the flag and bridge. Passing clouds darken the ground and water even in clear weather. Unexplored terrain stays under fog until your team visits it.
+
+The outdoor sound changes at dawn, during the day, at dusk and at night. In the six days between freezes, the soundscape changes from spring to summer to autumn every two days. Snow country and frozen worlds use winter wind and ice sounds. Autumn woods use their own rustling leaves until the freeze. Each of the 16 combinations of season and time of day has a matching melody. Music gets quieter indoors. To hear the changing landscape on its own, turn **Music** down to zero in [Audio settings](../README.md#saves-and-settings).
+
 [![Crossing a frozen river in winter](images/ice.png)](images/ice.png)
 
 A day lasts 12 minutes at normal speed. Weather changes every three days at dawn. Wind moves trees, grass, smoke and lake surfaces. Currents follow river bends. Cloud shadows, mist and eight moon phases change how the landscape looks and how much you can see at night.

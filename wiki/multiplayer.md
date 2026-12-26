@@ -19,8 +19,8 @@ The team shares the world, XP, building materials, crystals, research, construct
 
 [![Main menu with Multiplayer and the game version](images/menu.png)](images/menu.png)
 
-1. Open **Multiplayer → Adres IP i sieć lokalna**. The host selects a network address and port, then **Utwórz sesję** (Create session). The default game port is TCP 27015.
-2. Guests choose **Szukaj hostów w LAN** (Find LAN hosts) or enter the host's address and port. Discovery uses UDP 27016.
+1. Open **Multiplayer → IP**. The host selects a network address and port, then **Host session**. The default game port is TCP 27015.
+2. Guests choose the **LAN hosts** tab or enter the host's address and port. Discovery uses UDP 27016.
 3. Choose **Auto** for a first connection. The host occupies slot 1 and guests occupy slots 2–8. Note your slot and select it when reconnecting to recover your character.
 
 Use direct IP on trusted networks. This mode has no session password or transport encryption.
@@ -30,8 +30,8 @@ Use direct IP on trusted networks. This mode has no session password or transpor
 [![Session menu opened with Esc during solo play](images/pause.png)](images/pause.png)
 
 1. Each player signs into a separate Steam account with access to the same AppID and launches the same game version.
-2. The host selects **Multiplayer → Steam P2P → Utwórz prywatne lobby** (Create private lobby) and starts a world.
-3. The host opens **Esc → Zaproś znajomych** (Invite friends). Guests accept the Steam invitation through the overlay with **Shift + Tab**.
+2. The host selects **Multiplayer → Steam P2P → Create private lobby** and starts a world.
+3. The host opens **Esc → Invite friends**. Guests accept the Steam invitation through the overlay with **Shift + Tab**.
 4. If the overlay is unavailable, the host can share their SteamID64 for manual joining.
 
 The Windows package includes `steam_api64.dll`. The development file `steam_appid.txt` is separate. For a local test outside Steam, place that file next to `Eclipse.exe` with the test AppID `480` on a single line. Steam may display *Spacewar* during this test.

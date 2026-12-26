@@ -9,9 +9,9 @@
 
 [![Spear and sword comparison showing damage, reach and lost bonuses](images/compare.png)](images/compare.png)
 
-Press **I** to open your 40-slot backpack. Compare equipment, then double-click, press Enter or drag an item onto its slot to equip it. Armor, boots, helmets, gloves and amulets move with your character. Collect glowing drops with **E** and salvage spare gear for parts.
+Press **I** to open your 40-slot backpack. The **Pack**, **Basics** and **Runes** tabs share one header. Compare equipment, then double-click, press Enter or drag an item onto its slot to equip it. Armor, boots, helmets, gloves and amulets move with your character. Collect glowing drops with **E** and salvage spare gear for parts.
 
-Select a backpack item and press **C** or choose **Porównaj z wyposażeniem**. The left card shows what you are using. The right card shows your selection. **Teraz** and **Po zmianie** show your character before and after the swap. **Różnica** gives the signed change. Green means a benefit, including a shorter attack time or lower resource cost. Red shows what you give up.
+Select a backpack item and press **C** or choose **Compare with equipped**. The left card shows what you are using. The right card shows your selection. **Now** and **After** show your character before and after the swap. **Change** gives the signed change. Green means a benefit, including a shorter attack time or lower resource cost. Red shows what you give up.
 
 In this example, the sword gains 12 damage over the spear but loses 1.25 tiles of reach and costs four more stamina per hit. Check the unique effects at the top before pressing **Enter** to equip or **Esc** to go back.
 
@@ -19,7 +19,7 @@ In this example, the sword gains 12 damage over the spear but loses 1.25 tiles o
 
 [![A backpack item awaiting confirmation before salvage](images/salvage.png)](images/salvage.png)
 
-Select unequipped gear, then press **Delete** or click **Rozłóż**. Check the item name and parts return. **Enter** or **Potwierdź** permanently dismantles it. **Esc** cancels. Salvage works away from the workbench. Unequip worn items first.
+Select unequipped gear, then press **Delete** or click **Salvage**. Check the item name and parts return. **Enter** or **Confirm** permanently dismantles it. **Esc** cancels. Salvage works away from the workbench. Unequip worn items first.
 
 Common and uncommon items return one part. Rare and epic return two. Legendary and mythic return three. Add one more part at +4 and another at +8. Crystals are not refunded.
 
@@ -60,20 +60,20 @@ Ordinary enemies have a 9% equipment drop chance, heavy enemies 25% and undergro
 
 [![Rune names and two sockets on the staff tab](images/runes.png)](images/runes.png)
 
-**I → Tab** opens runes. Each weapon family has ten runes and two sockets. A tier I workbench lets you fill the first socket. Tier II unlocks the second. Inserting a rune costs one crystal. Removing it is free and does not refund the crystal. Spears and clubs share the sword's runes and abilities. Crossbows share the bow's.
+Select **I → Runes** or press **I → Tab** to open runes. Each weapon family has ten runes and two sockets. A tier I workbench lets you fill the first socket. Tier II unlocks the second. Inserting a rune costs one crystal. Removing it is free and does not refund the crystal. Spears and clubs share the sword's runes and abilities. Crossbows share the bow's.
 
 | Melee | Ranged | Magic |
 | --- | --- | --- |
-| **WYPAD**<br>+0.5 reach | **HORYZONT**<br>+1 shot and Volley range | **LATARNIA**<br>+1 shot range |
-| **WYWAŻENIE**<br>−5 stamina per hit | **CIĘCIWA**<br>−0.1 s draw time | **OSZCZĘDNOŚĆ**<br>−4 mana per shot |
-| **SZYBKI SZTYCH**<br>−0.05 s wind-up | **Z BLISKA**<br>+8 damage within three tiles | **PULS**<br>−0.1 s cast time |
-| **KONTRA**<br>+14 damage during enemy wind-up | **SOKÓŁ**<br>+14 damage to flying enemies | **STUDNIA**<br>+25 maximum mana |
-| **EGZEKUCJA**<br>+18 damage at half target HP or lower | **DALEKI STRZAŁ**<br>+10 damage from at least five tiles | **ŹRÓDŁO**<br>+2 mana per second |
-| **ŁAMACZ**<br>+16 damage to heavy targets | **ZASADZKA**<br>+10 damage against full HP | **OSTATNIA ISKRA**<br>+12 damage at half mana or lower |
-| **WAMPIR**<br>+4 HP on basic hit | **W PUNKT**<br>+15 percentage points to critical chance | **CZYSTOŚĆ**<br>+8 damage at full HP |
-| **GARDA**<br>−3 damage taken | **GRAD STRZAŁ**<br>Q hits two extra targets | **AUREOLA**<br>Q radius +1 tile |
-| **SZEROKI ŁUK**<br>Q hits two extra targets | **RYTM**<br>Q cooldown −2 s | **ECHO**<br>Q costs 8 less mana |
-| **PŁYNNOŚĆ**<br>Q costs 10 less stamina | **GROT**<br>Q arrows deal +10 damage | **SUPERNOWA**<br>Q damage +16 |
+| **LUNGE**<br>+0.5 reach | **HORIZON**<br>+1 shot and Volley range | **BEACON**<br>+1 shot range |
+| **BALANCE**<br>−5 stamina per hit | **BOWSTRING**<br>−0.1 s draw time | **THRIFT**<br>−4 mana per shot |
+| **QUICK THRUST**<br>−0.05 s wind-up | **CLOSE RANGE**<br>+8 damage within three tiles | **PULSE**<br>−0.1 s cast time |
+| **COUNTER**<br>+14 damage during enemy wind-up | **FALCON**<br>+14 damage to flying enemies | **WELL**<br>+25 maximum mana |
+| **EXECUTION**<br>+18 damage at half target HP or lower | **LONG SHOT**<br>+10 damage from at least five tiles | **SOURCE**<br>+2 mana per second |
+| **BREAKER**<br>+16 damage to heavy targets | **AMBUSH**<br>+10 damage against full HP | **LAST SPARK**<br>+12 damage at half mana or lower |
+| **VAMPIRE**<br>+4 HP on basic hit | **BULLSEYE**<br>+15 percentage points to critical chance | **PURITY**<br>+8 damage at full HP |
+| **GUARD**<br>−3 damage taken | **HAIL OF ARROWS**<br>Q hits two extra targets | **HALO**<br>Q radius +1 tile |
+| **WIDE ARC**<br>Q hits two extra targets | **RHYTHM**<br>Q cooldown −2 s | **ECHO**<br>Q costs 8 less mana |
+| **FLOW**<br>Q costs 10 less stamina | **ARROWHEAD**<br>Q arrows deal +10 damage | **SUPERNOVA**<br>Q damage +16 |
 
 ---
 

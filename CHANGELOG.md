@@ -1,0 +1,40 @@
+# Eclipse: Last Bastion changelog
+
+[Player guide](README.md) · [Update instructions](README.md#updating-the-game) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest)
+
+Only the latest Windows update is available for download. This page keeps the changes and save compatibility information for earlier releases.
+
+## 0.2.4 — 2026-12-26
+
+- Choose English or Polish in **Settings → General**. Each co-op player can choose independently. Tabs group related actions in the inventory, character, construction, research, multiplayer and settings menus.
+- The builder and three gatherers have distinct appearances and work animations. Moving cloud shadows cross land and water.
+- Explore with 16 seasonal melodies and 16 nature soundscapes that change with the time of day. *Hold the Eastern Gate* plays during waves and nearby cave encounters. **Settings → Audio** has a separate music slider.
+- All 48 sounds are embedded in the game. Save files stay on v34. Use the same game version on every computer in co-op.
+
+## 0.2.3 — 2026-12-26
+
+- Unlock the builder’s house after wave 5 with 60 XP. Research the fourth plan on the sixth workbench page. Once the builder reaches a job, construction runs at double speed. When the queue is empty, the builder repairs structures for free and takes shelter during attacks.
+- Research tier II after wave 8 for triple construction speed and repairs of 4 HP per second.
+- The main menu checks for updates in the background. A notification in the bottom right lets you download and verify the package before restarting.
+- Save format v34 records the builder’s position. Versions through 0.2.2 cannot read v34.
+
+## 0.2.2 — 2026-12-26
+
+- Fixed the false `BRAK ECLIPSEUPDATE.EXE` error when starting the updater from a game launched through Explorer or a Windows shortcut. The menu distinguishes a missing file from a launch failure.
+- Kept the v33 save format from 0.2.1.
+
+## 0.2.1 — 2026-12-26
+
+- Explore on foot to clear fog of war. Panning leaves unexplored terrain hidden. The whole team shares discoveries.
+- Daytime approach lines reveal one portal per attack direction. Enemies emerge in sequence at night. Saving during a wave preserves the spawn queue.
+- Hover over any of the 19 research plans available in this version to see its purpose.
+- Open the backpack with **I** and press **C** to compare gear side by side. **Delete** previews salvage, **Enter** confirms and **Esc** cancels. Unequip worn items first.
+- Save format v33 requires version 0.2.1 or later.
+
+## 0.2.0 — 2026-12-26
+
+- Right-click a building to improve its stats. Each warehouse can hire its own gatherer and improve their speed and strength.
+- Unlock barracks after wave 5, the archery range after wave 8 and the ballista after wave 10 on the sixth workbench page. Improve the garrison and its attacks.
+- **Enter** toggles 8× speed until the attack. **E** opens a nearby workbench.
+- Equipment moves with the character. Buildings have distinct construction and research effects.
+- Added updates from the main menu. Save format v32 requires version 0.2.0 or later.

@@ -9,7 +9,7 @@
 
 [![Starting weapon selection with sword, bow and staff](images/start.png)](images/start.png)
 
-Choose **Nowa gra** (New game), pick a map size and difficulty, then roll a seed or enter one you want to revisit. Select **Rozpocznij** (Start) and pick a weapon.
+Choose **New game**, pick a map size and difficulty, then roll a seed or enter one you want to revisit. Select **Start** and pick a weapon.
 
 | Starting weapon | Starting bonus | How it plays |
 | --- | --- | --- |

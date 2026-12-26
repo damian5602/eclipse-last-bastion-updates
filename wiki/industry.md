@@ -9,7 +9,7 @@
 
 [![Eight workshop technologies with a recipe and the production queue](images/production.png)](images/production.png)
 
-Press **J → G** at a workbench between waves. Your team starts with one research point and earns another for each wave cleared and dungeon boss defeated. Select a technology to see its prerequisites and material cost. Press **Enter** to research it. For the first six branches, press Enter again to order a batch. **Backspace** cancels the last manual order.
+Select **J → Technologies** or press **J → G** at a workbench between waves. Your team starts with one research point and earns another for each wave cleared and dungeon boss defeated. Select a technology to see its prerequisites and material cost. Press **Enter** to research it. For the first six branches, press Enter again to order a batch. **Backspace** cancels the last manual order.
 
 | Branch | Product | When it helps |
 | --- | --- | --- |
@@ -41,9 +41,9 @@ Materials are listed as **wood / stone / iron / crystals**. The first material p
 
 [![Power supply and demand on the third page of the workshop](images/grid-study.png)](images/grid-study.png)
 
-The workbench can queue four manual jobs. A powered factory runs one automatic line, or two at tier II. Select a researched product and press **Tab** in the production menu to toggle a line. Each generator powers two devices, or four at tier II. Cannons, barriers and factories each use one connection. If you see an orange cross, check the power balance on page 3.
+The workbench can queue four manual jobs. A powered factory runs one automatic line, or two at tier II. Select a researched product and press **Tab** in the production menu to toggle a line. Each generator powers two devices, or four at tier II. Cannons, barriers and factories each use one connection. If you see an orange cross, check the power balance under **Power**.
 
-For potions, build a herb farm and laboratory. On research page 4, choose **3**, **4** or **5** to brew health, mana or stamina potions. Each dose takes two herbs. The team can store three doses of each kind. Drink them with **8**, **9** and **0** respectively.
+For potions, build a herb farm and laboratory. Under **Research → Alchemy**, choose **3**, **4** or **5** to brew health, mana or stamina potions. Each dose takes two herbs. The team can store three doses of each kind. Drink them with **8**, **9** and **0** respectively.
 
 Older devices get power first. For example, a tier I generator can power a cannon and a barrier. Adding a third device requires another generator or a tier II upgrade. A powered tier I barrier reduces damage to structures within three tiles by 35%. Tier II extends its radius to four tiles and reduces damage by 55%.
 
