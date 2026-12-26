@@ -4,6 +4,12 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.9 — 2026-12-26
+
+- Choose **New world** or **Load game** before opening a Steam lobby or IP session. Both use the same multiplayer saves. Empty or damaged slots leave the session closed.
+- Fix Steam names appearing as P1 or P2 when the game font had none of the profile’s characters. Nameplates, chat, voice indicators and Team settings now support Unicode names.
+- Use matching game versions for co-op. The network format changed to carry up to 16 Unicode characters. World saves remain at v36.
+
 ## 0.2.8 — 2026-12-26
 
 - Adjust all incoming voices in **Settings → Audio → Voice Chat**. The slider shares the level saved in **Settings → Voice**. Use **Settings → Team** for one player.

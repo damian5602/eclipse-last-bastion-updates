@@ -15,6 +15,17 @@ The team shares the world, XP, building materials, crystals, research, construct
 
 **Coordinate exploration.** Name a marker on the map with **M** and a right-click. Discoveries persist in the host's save. Only the host can speed up daylight with **Enter**. After a successful defense, everyone must use the cottage bed to advance to dawn.
 
+### Host a world
+
+[![Host menu with New World and Load Game](images/host-world.png)](images/host-world.png)
+
+Open **Multiplayer → Steam P2P → Create private lobby** or **Multiplayer → IP → Host session**.
+
+- **New world** opens the seed, map size, terrain and difficulty settings. Choose **Start** to begin.
+- **Load game** shows the host’s quick save and six manual slots. IP and Steam P2P share these saves. Solo worlds stay separate. Select a slot to open the saved world with the team’s progress.
+
+**Esc** goes back without starting a session. An empty or damaged save leaves the list open.
+
 ## Voice chat
 
 [![Voice settings with the microphone mode, input device, threshold, volume, test and channel](images/voice-settings.png)](images/voice-settings.png)
@@ -57,7 +68,7 @@ Everyone in the session receives global messages, including players in other are
 
 [![Main menu with Multiplayer and the game version](images/menu.png)](images/menu.png)
 
-1. Open **Multiplayer → IP → Your name** before hosting or joining. Type up to 16 characters and press **Enter** to save. Leave it blank to use your player number. The host selects a network address and port, then **Host session**. The game uses TCP 27015 by default. Voice uses UDP on the same port number.
+1. Open **Multiplayer → IP → Your name** before hosting or joining. Type up to 16 characters and press **Enter** to save. Leave it blank to use your player number. The host selects a network address and port, then **Host session** and [chooses a world](#host-a-world). The game uses TCP 27015 by default. Voice uses UDP on the same port number.
 2. Guests choose the **LAN hosts** tab or enter the host's address and port. Discovery uses UDP 27016.
 3. Choose **Auto** for a first connection. The host occupies slot 1 and guests occupy slots 2–8. Note your slot and select it when reconnecting to recover your character.
 
@@ -70,17 +81,25 @@ Use direct IP on trusted networks. This mode has no session password or transpor
 [![Session menu opened with Esc during solo play](images/pause.png)](images/pause.png)
 
 1. Each player signs into a separate Steam account with access to the same AppID and launches the same game version.
-2. The host selects **Multiplayer → Steam P2P → Create private lobby** and starts a world.
+2. The host selects **Multiplayer → Steam P2P → Create private lobby** and [chooses a world](#host-a-world).
 3. The host opens **Esc → Invite friends**. Guests accept the Steam invitation through the overlay with **Shift + Tab**.
 4. If the overlay is unavailable, the host can share their SteamID64 for manual joining.
 
-Steam P2P uses your Steam profile name. The game displays up to 16 supported characters in uppercase. The IP name stays saved for your next LAN game.
+Steam P2P uses your Steam profile name. Version 0.2.9 supports up to 16 Unicode characters and uses Windows fonts for names outside the pixel font. Some symbols depend on the fonts installed on each computer. The IP name stays saved for your next LAN game.
+
+[![Steam names using Greek and Cyrillic letters](images/steam-names.png)](images/steam-names.png)
+
+### Resume a Steam world
+
+1. The host chooses **Multiplayer → Steam P2P → Create private lobby → Load game**.
+2. Choose the quick save or a numbered slot. Once the lobby opens, guests can join. During play the host can still use **Esc → Load game** or **F9** for the quick save.
+3. To restore a guest’s character, enter the host’s SteamID64, set **Player number** to the previous slot (2–8) and choose **Join by ID**. Overlay invitations select **Auto**, which skips saved characters.
 
 ### Test Steam outside the client
 
 The Windows package includes `steam_api64.dll`. Start Steam and sign in before opening Eclipse.
 
-- **0.2.8.** With no App ID configured, Eclipse creates `steam_appid.txt` next to `Eclipse.exe` with test ID **480** on startup. It preserves any existing ID. If you see **P1** while a profile loads, stay connected. The host checks Steam names once a second.
+- **0.2.8 and later.** With no App ID configured, Eclipse creates `steam_appid.txt` next to `Eclipse.exe` with test ID **480** on startup. It preserves any existing ID. The host checks Steam names once a second.
 - **0.2.6 and 0.2.7.** Without an assigned ID, choose **Multiplayer → Steam P2P → Enable Steam test**, then restart Eclipse.
 
 Check that both players see **App ID 480** in the Steam P2P menu. Steam may call the game *Spacewar*. Launch Eclipse on both computers before accepting an invitation.
