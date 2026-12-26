@@ -10,7 +10,7 @@ There is no final wave. Every fifth night brings the Eclipse Lord, and every vic
 
 | Current release | Platform | Players | In-game menus |
 | --- | --- | --- | --- |
-| 0.2.1 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | Polish |
+| 0.2.2 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | Polish |
 
 This guide uses English names and includes the Polish labels for key menu options.
 
@@ -25,6 +25,10 @@ Select a picture to open a chapter. Each chapter has an illustrated menu. Click 
 
 **Quick reference** · [All 19 building plans](wiki/buildings.md#all-19-plans) · [Technology costs](wiki/industry.md#costs-and-prerequisites) · [18 abilities](wiki/combat.md#active-abilities) · [30 runes](wiki/equipment.md#runes) · [Boss portals](wiki/dungeons.md#boss-portals)
 
+### New in 0.2.2
+
+The menu can now start the updater when you launch the game from Windows Explorer or a shortcut. Saves still use v33.
+
 ### New in 0.2.1
 
 - Explore on foot to clear the [fog of war](wiki/world.md#exploration). Follow the forecast lines to a [portal on each attacking side](wiki/waves.md#read-the-forecast).
@@ -36,6 +40,8 @@ Select a picture to open a chapter. Each chapter has an illustrated menu. Click 
 This repository distributes updates for an **existing installation**. For a first installation, use the Windows setup package supplied separately. The two assets on the [Releases page](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) are the updater and its signed game package.
 
 ### From version 0.2.0 or later
+
+**If 0.2.0 or 0.2.1 reports a missing EclipseUpdate.exe even though it is present**, save your world, close the game and run `EclipseUpdate.exe` directly from `%LOCALAPPDATA%\Programs\Eclipse Last Bastion`. Confirm the update. This one-time workaround gets you to the fixed version. If you have an older `Eclipse.eup` in that folder, move it out first or replace it with the latest signed package.
 
 1. Save your world and return to the main menu.
 2. Select **Aktualizacje** (Updates) → **Sprawdź aktualizacje** (Check for updates).
@@ -95,6 +101,6 @@ These are the default bindings during play. Open panels use the number keys for 
 
 **Save before quitting.** There is no autosave. Open **Esc → Zapisz grę** (Save game) to choose one of six slots or the quick save. Solo and hosted worlds have separate slots. **F5** overwrites the current quick save and **F9** loads it. In multiplayer, the host saves the whole team, including disconnected characters.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.1 reads earlier save formats through v32 and writes v33, including monsters waiting at portals. Keep a backup before saving if you plan to return to an earlier build. Older versions cannot open v33 saves.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Versions 0.2.1 and 0.2.2 read earlier save formats through v32 and write v33, including monsters waiting at portals. Keep a backup before saving if you plan to return to an earlier build. Older versions cannot open v33 saves.
 
 The settings menu includes separate master, ambience and effects volume, fullscreen and automatic window sizing, frame limits, depth of field, keyboard bindings, controller dead zones and cursor sensitivity. The interface scales for high resolutions, including ultrawide displays and 4K.
