@@ -12,9 +12,7 @@ There is no final wave. Every fifth night brings the Eclipse Lord, and every vic
 | --- | --- | --- | --- |
 | 0.2.5 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-New in **0.2.5** · [Waygates](wiki/buildings.md#waygates) · [Scouts and miners](wiki/buildings.md#scouts-and-miners) · [Five upgrade ranks](wiki/buildings.md#managing-buildings) · [Camera controls](wiki/world.md#camera-controls) · [Team chat](wiki/multiplayer.md#team-chat)
-
-Hold the middle mouse button and drag sideways to rotate the surface view smoothly. Leave one tile between new buildings, including diagonally. Walls, gates and spikes can touch. Choose [what each worker gathers](wiki/buildings.md#warehouses-and-workers) or press **Y** for [team chat](wiki/multiplayer.md#team-chat). Research Warehouse II to train scouts and miners, then link your warehouses to distant deposits with [waygates](wiki/buildings.md#waygates). Copper and sapphires pay for ranks four and five. These changes require the same build on all computers in co-op.
+**What's new** · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
 
 ## Player wiki
 
@@ -31,14 +29,37 @@ Select a picture to open a chapter. Each chapter has an illustrated menu. Click 
 
 Select **Settings → General → Language** to switch between English and Polish. The change takes effect immediately. New profiles start in English. Existing settings keep Polish until you switch. Each co-op player chooses independently. Custom map markers keep the names their authors typed.
 
-| [![Language selection](wiki/images/options.png)](wiki/images/options.png) | [![Backpack and equipment tabs](wiki/images/backpack.png)](wiki/equipment.md) | [![The builder and three gatherers](wiki/images/workers.png)](wiki/buildings.md#warehouses-and-workers) |
-| :---: | :---: | :---: |
-| **General settings** | **Pack · Basics · Runes** | **Builder and gatherers** |
-
 - Click a tab to switch sections. In **Settings** and **Multiplayer**, use **Tab** to move forward or **Shift + Tab** to move back.
-- Press **I** for Pack, Basics and Runes. Press **K** for Talents and Abilities.
+- Press **I** for [Pack, Basics and Runes](wiki/images/backpack.png). Press **K** for Talents and Abilities.
 - Press **B** for construction or **J** at a workbench for research. Both show the same six categories. Choose **Technologies** at the workbench to manage production.
 - Watch [cloud shadows](wiki/world.md#weather-and-ice) move across the terrain. Each of the 16 seasonal soundscapes has its own melody for dawn, day, dusk or night. Listen for spring birds at dawn, summer insects at dusk, autumn leaves and winter wind. During waves and close encounters in caves, *Hold the Eastern Gate* takes over. The game loads its sounds directly from the executable.
+
+## What's new
+
+### New in 0.2.5
+
+| [![A scout and a miner beside an active waygate](wiki/images/waygate.png)](wiki/buildings.md#waygates) | [![Warehouse training with copper and sapphire costs](wiki/images/specialists.png)](wiki/buildings.md#scouts-and-miners) | [![A team chat message above a player](wiki/images/chat.png)](wiki/multiplayer.md#team-chat) |
+| :---: | :---: | :---: |
+| **Waygates** | **Worker training** | **Team chat** |
+
+- **Send workers on expeditions.** Right-click a staffed warehouse and press **4** to choose a resource. A gold `*` above the roof means all resources. Research **Warehouse II** to assign scouts who reveal the map or miners who seek copper and sapphires.
+- **Link two locations.** After wave 6, with Warehouse II and 84 XP, learn [Waygate](wiki/buildings.md#waygates). Build one within seven tiles of a warehouse and the other near a deposit. Workers travel for free. Press **E** to travel for one sapphire, or upgrade the departure gate for free trips.
+- **Improve your base.** Tier II buildings unlock [ranks four and five](wiki/buildings.md#managing-buildings). Train builders to walk faster and repair more HP per second. Leave one tile between new buildings, including diagonally. Walls, gates and spikes can touch. Older bases keep their layout.
+- **Rotate the view** by dragging with the middle mouse button. Reverse the direction in [Settings → Controls](wiki/world.md#camera-controls). Cloud shadows stay aligned with the ground, and right-dragging no longer opens buildings.
+- **Chat with your team.** Press **Y** to type and **Enter** to send. Speech bubbles appear above visible teammates.
+
+Use the same build for co-op. **Back up your world before saving in v36.** Version 0.2.4 cannot load the new format.
+
+### New in 0.2.4
+
+| [![Language selection in General settings](wiki/images/options.png)](#language-and-navigation) | [![Builder and gatherers wearing distinct outfits](wiki/images/workers.png)](wiki/buildings.md#warehouses-and-workers) | [![Separate music and ambience controls](wiki/images/audio-settings.png)](wiki/images/audio-settings.png) |
+| :---: | :---: | :---: |
+| **English and Polish** | **Worker models** | **Sound and music** |
+
+- **Choose your language** in **Settings → General**. Each player can switch independently. Tabs organize equipment, talents, construction, research, multiplayer and settings.
+- **Recognize workers at a glance.** The builder and three gatherers have distinct outfits, tools and work animations. Moving cloud shadows cross land and water.
+- **Hear the seasons change.** Sixteen melodies and sixteen nature soundscapes follow the season and time of day. Battle music starts during waves and nearby cave encounters. Adjust the music separately in **Settings → Audio**.
+- **Install from GitHub Releases.** The Windows x64 installer includes Steam support and the updater. All 48 sounds are embedded in the game. This release keeps the v34 save format.
 
 ### New in 0.2.3
 
