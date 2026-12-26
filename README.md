@@ -6,13 +6,13 @@ Your campfire has 100 HP. Every night at 20:00, monsters try to put it out. You 
 
 There is no final wave. Every fifth night brings the Eclipse Lord, and every victory over him makes the next waves tougher. **The run ends when the fire goes out.**
 
-[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.5/Eclipse-Last-Bastion-0.2.5-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
+[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.6/Eclipse-Last-Bastion-0.2.6-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
 
 | Public release | Platform | Players | Interface languages |
 | --- | --- | --- | --- |
-| 0.2.5 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
+| 0.2.6 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-**What's new** · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
+**What's new** · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
 
 ## Player wiki
 
@@ -35,6 +35,15 @@ Select **Settings → General → Language** to switch between English and Polis
 - Watch [cloud shadows](wiki/world.md#weather-and-ice) move across the terrain. Each of the 16 seasonal soundscapes has its own melody for dawn, day, dusk or night. Listen for spring birds at dawn, summer insects at dusk, autumn leaves and winter wind. During waves and close encounters in caves, *Hold the Eastern Gate* takes over. The game loads its sounds directly from the executable.
 
 ## What's new
+
+### New in 0.2.6
+
+[![Rowan and Ash coordinating a defense with names above their characters and in team chat](wiki/images/chat.png)](wiki/multiplayer.md#team-chat)
+
+- **Recognize your teammates.** Names appear above visible players and in [team chat](wiki/multiplayer.md#team-chat). Steam sessions use profile names. For LAN or direct IP, set **Multiplayer → IP → Your name** before hosting or joining. The game remembers up to 16 characters.
+- **Test Steam co-op.** If the game starts outside Steam without an App ID, choose **Multiplayer → Steam P2P → Enable Steam test**, then restart the game with Steam running. Check for **App ID 480** on both computers. See [Steam setup](wiki/multiplayer.md#steam-p2p) for invitations and how to end the test.
+
+Everyone in the session needs the same game version. Your 0.2.5 worlds still use save format v36.
 
 ### New in 0.2.5
 
@@ -78,7 +87,7 @@ The menu can now start the updater when you launch the game from Windows Explore
 
 ## Updating the game
 
-**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.5/Eclipse-Last-Bastion-0.2.5-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
+**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.6/Eclipse-Last-Bastion-0.2.6-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
 
 **Already installed?** Use the in-game update menu or download the updater and its signed game package from the [latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest).
 
@@ -155,7 +164,7 @@ These are the default bindings during play. Open panels use the number keys for 
 
 **Save before quitting.** There is no autosave. Open **Esc → Save game** to choose one of six slots or the quick save. Solo and hosted worlds have separate slots. **F5** overwrites the current quick save and **F9** loads it. In multiplayer, the host saves the whole team, including disconnected characters.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.5 reads older saves and writes v36 for minerals, worker assignments, waygates and advanced training. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Back up your world before saving in v36 because 0.2.4 cannot load it.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.6 reads older saves and writes v36 for minerals, worker assignments, waygates and advanced training. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Back up your world before saving in v36 because 0.2.4 cannot load it.
 
 Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute everything.
 

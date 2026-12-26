@@ -19,7 +19,7 @@ The team shares the world, XP, building materials, crystals, research, construct
 
 Press **Y** during play, type up to 60 characters and press **Enter** to send. **Esc** cancels. Opening chat shows the last eight messages. They stay out of save files. The world keeps running while you type.
 
-Everyone in the session receives messages, including players in other areas. A speech bubble appears above each visible speaker in your area for a few seconds. The number after **P** identifies the player slot.
+Everyone in the session receives messages, including players in other areas. A speech bubble appears above each visible speaker in your area for a few seconds. The same name appears above the character and in chat. If two people share a name, the game adds their player numbers. If no supported characters remain, you’ll see a label such as **P2**.
 
 [![Team chat and speech bubbles above the players](images/chat.png)](images/chat.png)
 
@@ -27,7 +27,7 @@ Everyone in the session receives messages, including players in other areas. A s
 
 [![Main menu with Multiplayer and the game version](images/menu.png)](images/menu.png)
 
-1. Open **Multiplayer → IP**. The host selects a network address and port, then **Host session**. The default game port is TCP 27015.
+1. Open **Multiplayer → IP → Your name** before hosting or joining. Type up to 16 characters and press **Enter** to save. Leave it blank to use your player number. The host selects a network address and port, then **Host session**. The default game port is TCP 27015.
 2. Guests choose the **LAN hosts** tab or enter the host's address and port. Discovery uses UDP 27016.
 3. Choose **Auto** for a first connection. The host occupies slot 1 and guests occupy slots 2–8. Note your slot and select it when reconnecting to recover your character.
 
@@ -42,7 +42,13 @@ Use direct IP on trusted networks. This mode has no session password or transpor
 3. The host opens **Esc → Invite friends**. Guests accept the Steam invitation through the overlay with **Shift + Tab**.
 4. If the overlay is unavailable, the host can share their SteamID64 for manual joining.
 
-The Windows package includes `steam_api64.dll`. The development file `steam_appid.txt` is separate. For a local test outside Steam, place that file next to `Eclipse.exe` with the test AppID `480` on a single line. Steam may display *Spacewar* during this test.
+Steam P2P uses your Steam profile name. The game displays up to 16 supported characters in uppercase. The IP name stays saved for your next LAN game.
+
+### Test Steam outside the client
+
+The Windows package includes `steam_api64.dll`. If you start Eclipse outside Steam without an assigned App ID, open **Multiplayer → Steam P2P → Enable Steam test**. This creates `steam_appid.txt` next to `Eclipse.exe` and leaves any existing file intact.
+
+Restart Eclipse with Steam running. Check that both players see **App ID 480** in the Steam P2P menu. Steam may call the game *Spacewar*. Launch Eclipse on both computers before accepting an invitation. To end the test, close the game and remove only the file created by this option.
 
 ### Connection checklist
 

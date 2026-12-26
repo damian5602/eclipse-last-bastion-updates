@@ -4,6 +4,13 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.6 — 2026-12-26
+
+- See player names above visible characters and in team chat. Matching names get a player number so you can tell them apart.
+- Set a saved name of up to 16 characters for LAN and direct IP. Steam P2P uses Steam profile names automatically.
+- Enable the optional Spacewar test from the Steam P2P menu when launching outside Steam without an App ID. Restart to use App ID 480. The game preserves any existing `steam_appid.txt`.
+- Co-op requires matching game versions. World saves remain at v36.
+
 ## 0.2.5 — 2026-12-26
 
 - Hold the middle mouse button and drag sideways for smooth camera rotation. Reverse the direction in Controls. Cloud shadows stay aligned with the terrain, and dragging with the right mouse button no longer opens buildings.
