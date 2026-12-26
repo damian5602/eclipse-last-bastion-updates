@@ -2,10 +2,11 @@
 
 [Player guide](README.md) · [Update instructions](README.md#updating-the-game) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest)
 
-Only the latest Windows update is available for download. This page keeps the changes and save compatibility information for earlier releases.
+The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
 ## 0.2.4 — 2026-12-26
 
+- The Windows x64 installer is now available directly from GitHub Releases.
 - Choose English or Polish in **Settings → General**. Each co-op player can choose independently. Tabs group related actions in the inventory, character, construction, research, multiplayer and settings menus.
 - The builder and three gatherers have distinct appearances and work animations. Moving cloud shadows cross land and water.
 - Explore with 16 seasonal melodies and 16 nature soundscapes that change with the time of day. *Hold the Eastern Gate* plays during waves and nearby cave encounters. **Settings → Audio** has a separate music slider.
