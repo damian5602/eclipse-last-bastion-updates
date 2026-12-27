@@ -4,6 +4,14 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.15 — 2026-12-27
+
+- Discover [Void Rifts](wiki/void.md) from day two. Fight six new creatures, recover a shared chest or contain a rift for a supply of Shadow Essence.
+- Learn five Void plans, equip relics, hire a hunter and send a barracks escort. Gatherers avoid corrupted ground.
+- Read the illustrated English **What's New** window on the first launch of each version or reopen it from the main menu.
+- Saves use v39. Back up older worlds before loading them and use the same build for co-op.
+- Start an update from the main menu in 0.2.15. When the updater verifies a newer package, the game installs it and restarts automatically. This works for downloads and local files.
+
 ## 0.2.14 — 2026-12-26
 
 - Live Save continuously records solo and hosted games separately. Quick saves and six manual slots remain independent.

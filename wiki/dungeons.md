@@ -19,7 +19,7 @@ After clearing a night wave, use the bed before 05:00 to sleep until dawn. Every
 
 Use **L** on the surface to approach the Iron Mine. A second entrance leads to the Amethyst Depths. Underground, follow the tracks or press **L** to approach the connecting tunnel. Press **E** to cross. Click veins to approach and mine them. Each area contains six deposits, and monsters can attack even in daylight.
 
-Follow the rails through lit sections and check the underground minimap before crossing a tunnel. If you need a drill, prioritize the Iron Guardian and a forge. Check the [plan catalogue](buildings.md#all-21-plans) before heading back to the bench.
+Follow the rails through lit sections and check the underground minimap before crossing a tunnel. If you need a drill, prioritize the Iron Guardian and a forge. Check the [plan catalogue](buildings.md#all-26-plans) before heading back to the bench.
 
 ## Boss portals
 

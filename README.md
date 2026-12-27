@@ -6,13 +6,13 @@ Your campfire has 100 HP. Every night at 20:00, monsters try to put it out. You 
 
 There is no final wave. Every fifth night brings the Eclipse Lord, and every victory over him makes the next waves tougher. **The run ends when the fire goes out.**
 
-[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.14/Eclipse-Last-Bastion-0.2.14-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
+[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.15/Eclipse-Last-Bastion-0.2.15-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
 
 | Public release | Platform | Players | Interface languages |
 | --- | --- | --- | --- |
-| 0.2.14 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
+| 0.2.15 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-**What's new** · [0.2.14 — Live saves and returning players](#new-in-0214) · [0.2.13 — Barracks recruitment](#new-in-0213) · [0.2.12 — Combat, workers and co-op](#new-in-0212) · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
+**What's new** · [0.2.15 — Rifts of the Void](#new-in-0215) · [0.2.14 — Live saves and returning players](#new-in-0214) · [0.2.13 — Barracks recruitment](#new-in-0213) · [0.2.12 — Combat, workers and co-op](#new-in-0212) · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
 
 ## Player wiki
 
@@ -23,7 +23,7 @@ Select a picture to open a chapter. Each chapter has an illustrated menu. Click 
 | [![Research and production](wiki/images/production.png)](wiki/industry.md)<br>**[Research and production](wiki/industry.md)** | [![Combat and abilities](wiki/images/skills.png)](wiki/combat.md)<br>**[Combat and abilities](wiki/combat.md)** | [![Equipment and runes](wiki/images/compare.png)](wiki/equipment.md)<br>**[Equipment and runes](wiki/equipment.md)** |
 | [![World and weather](wiki/images/ice.png)](wiki/world.md)<br>**[World and weather](wiki/world.md)** | [![Cottage and dungeons](wiki/images/depths.png)](wiki/dungeons.md)<br>**[Cottage and dungeons](wiki/dungeons.md)** | [![Multiplayer](wiki/images/marker.png)](wiki/multiplayer.md)<br>**[Multiplayer](wiki/multiplayer.md)** |
 
-**Quick reference** · [All 21 building plans](wiki/buildings.md#all-21-plans) · [Technology costs](wiki/industry.md#costs-and-prerequisites) · [18 abilities](wiki/combat.md#active-abilities) · [30 runes](wiki/equipment.md#runes) · [Boss portals](wiki/dungeons.md#boss-portals)
+**Quick reference** · [All 26 building plans](wiki/buildings.md#all-26-plans) · [Technology costs](wiki/industry.md#costs-and-prerequisites) · [18 abilities](wiki/combat.md#active-abilities) · [30 runes](wiki/equipment.md#runes) · [Boss portals](wiki/dungeons.md#boss-portals)
 
 ### Language and navigation
 
@@ -31,10 +31,22 @@ Select **Settings → General → Language** to switch between English and Polis
 
 - Click a tab to switch sections. In **Settings** and **Multiplayer**, use **Tab** to move forward or **Shift + Tab** to move back.
 - Press **I** for [Pack, Basics and Runes](wiki/images/backpack.png). Press **K** for Talents and Abilities.
-- Press **B** for construction or **J** at a workbench for research. Both show the same six categories. Choose **Technologies** at the workbench to manage production.
+- Press **B** for construction or **J** at a workbench for research. Both show the same seven categories, including **Void**. Choose **Technologies** at the workbench to manage production.
 - Watch [cloud shadows](wiki/world.md#weather-and-ice) move across the terrain. Each of the 16 seasonal soundscapes has its own melody for dawn, day, dusk or night. Listen for spring birds at dawn, summer insects at dusk, autumn leaves and winter wind. During waves and close encounters in caves, *Hold the Eastern Gate* takes over. The game loads its sounds directly from the executable.
 
 ## What's new
+
+### New in 0.2.15
+
+**Rifts of the Void** brings [daytime rifts](wiki/void.md) to the surface starting on day two. Explore wooded areas, marshes and mountains. Destroy a portal for a shared chest or contain it with an Extractor. Learn five plans in the **Void** tab, send a hunter after patrols and forge relics at the altar.
+
+| [![What's New](wiki/images/news.png)](wiki/void.md#whats-new) | [![Rift patrol](wiki/images/rift.png)](wiki/void.md#daylight-hunts) | [![Void research](wiki/images/void-study.png)](wiki/void.md#workbench-plans) |
+| :---: | :---: | :---: |
+| [What's New](wiki/void.md#whats-new) | [Daylight hunts](wiki/void.md#daylight-hunts) | [Void research](wiki/void.md#workbench-plans) |
+
+**What's New** opens once per version with animated scenes and English text. You can reopen it from the main menu. Starting with 0.2.15, [verified updates](#updating-the-game) install and restart the game automatically after you start the download.
+
+**Use 0.2.15 for everyone in co-op.** The game reads older worlds and writes v39 saves. Back up your original saves before loading them if you plan to return to 0.2.14.
 
 ### New in 0.2.14
 
@@ -46,7 +58,7 @@ Select **Settings → General → Language** to switch between English and Polis
 
 - **Rejoin with Auto.** Steam uses your account, including when you accept an invitation. IP uses a local player ID. Changing your name or joining in a different order keeps your level, points, gear and position.
 - **Quiet microphone?** Open **Settings → Voice → Mic Gain**. The new default is 200%. Set it to 100% for the previous input level. Test your voice before adjusting the threshold.
-- **Everyone needs 0.2.14 for co-op.** Older worlds can be loaded. Keep a copy of the original save if you plan to return to 0.2.13, which cannot open v38 saves.
+- Version 0.2.14 introduced v38 saves. Version 0.2.13 and earlier cannot open them.
 
 ### New in 0.2.13
 
@@ -181,13 +193,15 @@ The menu can now start the updater when you launch the game from Windows Explore
 
 ## Updating the game
 
-**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.14/Eclipse-Last-Bastion-0.2.14-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
+**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.15/Eclipse-Last-Bastion-0.2.15-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
 
 **Already installed?** Use the in-game update menu or download the updater and its signed game package from the [latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest).
 
 ### Update notification
 
-Starting with 0.2.3, the game checks GitHub for a newer version in the background when it starts at the main menu. The check only requests release information. Select **Update** in the bottom right to download and verify the package. Choose **Install and restart** to finish. Close the notice with **X** to keep playing. If you are offline, the menu still works.
+Starting with 0.2.3, the game checks GitHub for a newer version in the background when it starts at the main menu. The check only requests release information. Close the notice with **X** to keep playing. If you are offline, the menu still works.
+
+**From 0.2.15**, select **Update and restart** in the bottom right. The game downloads the package, checks its signature and version, then automatically installs the newer version and restarts. You can press **Esc** to cancel during the download. If verification fails or the package is already installed, the game stays open. The same rules apply to local packages.
 
 [![Example update notification with a simulated newer version](wiki/images/update-notice.png)](wiki/images/update-notice.png)
 
@@ -198,8 +212,8 @@ Starting with 0.2.3, the game checks GitHub for a newer version in the backgroun
 **If 0.2.0 or 0.2.1 reports a missing EclipseUpdate.exe even though it is present**, save your world, close the game and run `EclipseUpdate.exe` directly from `%LOCALAPPDATA%\Programs\Eclipse Last Bastion`. Confirm the update. This one-time workaround gets you to the fixed version. If you have an older `Eclipse.eup` in that folder, move it out first or replace it with the latest signed package.
 
 1. Save your world and return to the main menu.
-2. Select **Updates** → **Check for updates**.
-3. When a newer package passes signature verification, select **Install and restart**.
+2. Select **Updates → Download and install**. On 0.2.14 and earlier, choose **Check for updates**.
+3. If you are updating **from 0.2.14 or earlier**, select **Install and restart** after verification. Starting with 0.2.15, the game handles this step automatically.
 4. The game restarts at the main menu. Choose **Load game** for a solo world, or load your group save as the host.
 
 ### From version 0.1.0
@@ -266,7 +280,7 @@ These are the default bindings during play. Open panels use the number keys for 
 
 **Resume a multiplayer world.** Choose **Steam P2P → Create private lobby** or **IP → Host session**, then **Load game**. Select **Live Save**, the host’s quick save or a numbered slot. Guests can [rejoin with Auto](wiki/multiplayer.md#returning-players). For an older save, pick the right character by player number, level and free points.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.14 reads older saves and writes v38. The live files are `live.ecl` for solo and `lan-live.ecl` for co-op. Keep your own `options.cfg` when moving an IP profile to a new PC. Existing barracks keep their original squad size when you load an older world. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Keep a backup in the original format if you plan to return to an older version.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.15 reads older saves through v38 and writes v39, including rifts, patrols and Void resources. The live files are `live.ecl` for solo and `lan-live.ecl` for co-op. Keep your own `options.cfg` when moving an IP profile to a new PC. Existing barracks keep their original squad size when you load an older world. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Keep a backup in the original format if you plan to return to an older version.
 
 Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. In 0.2.8, **Voice Chat** here and **Voice Volume** under **Settings → Voice** control the same saved level. For [individual volume](wiki/multiplayer.md#speaker-volume-and-reception), open **Settings → Team** during co-op. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute sound and pause microphone transmission.
 

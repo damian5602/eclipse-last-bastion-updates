@@ -11,6 +11,8 @@
 
 Open **J** at a workbench to learn plans between waves. Press **B** outside to build. Click any category in either menu or press **Tab** to cycle through them. A red resource count shows how much you still need. XP thresholds unlock lessons without spending your XP.
 
+See [Void structures](void.md#workbench-plans) for the Purifying Obelisk, Extractor, Watchtower, Void Altar and Hunter Guild.
+
 **Leave one tile between buildings**, even diagonally. The preview outlines a nearby building in red if it blocks your plan. This also applies while construction is in progress. Palisades, stone walls, gates and spikes can touch. You can still repair and upgrade closely spaced buildings from older saves.
 
 [![A blocked tower placement and four warehouse resource icons](images/warehouse-spacing.png)](images/warehouse-spacing.png)
@@ -26,7 +28,7 @@ Open **J** at a workbench to learn plans between waves. Press **B** outside to b
 
 Construction jobs run in sequence. Work continues during a wave, but unfinished defenses cannot attack. Each plan has its own discovery, construction and upgrade effects. Learn a building's second tier at the workbench to upgrade older copies in place.
 
-### All 21 plans
+### All 26 plans
 
 Hover over a plan in **Research** to read its purpose and operating requirements below the list. You can inspect locked plans. The card initially shows the first plan in the selected tab.
 
@@ -55,6 +57,13 @@ The cost columns list **wood / stone / crystals**. Times are base values at norm
 | Ballista | 16 / 12 / 3 | 130 | 18 s | 108 | 20 s | 15 | Wave 10 and archery range plan |
 | Builder’s house | 14 / 8 / 1 | 140 | 15 s | 60 | 15 s | 8 | Wave 5 · one per camp |
 | Waygate | 10 / 8 / 3 | 100 | 13 s | 84 | 18 s | 12 | Wave 6 and Warehouse II research · two per world |
+| Purifying Obelisk | 6 / 9 / 2 | 120 | 11 s | 24 | 12 s | 5 | Blocks new rifts |
+| Extractor | 7 / 8 / 2 | 90 | 10 s | 30 | 15 s | 8 | Build on an active rift |
+| Watchtower | 9 / 4 / 1 | 80 | 8 s | 12 | 10 s | 5 | Reveals rift sites |
+| Void Altar | 6 / 8 / 3 | 100 | 13 s | 48 | 16 s | 10 | Relics, enhancements and potions |
+| Hunter Guild | 12 / 8 / 2 | 150 | 15 s | 60 | 18 s | 10 | One guild per world |
+
+The five [Void plans](void.md#workbench-plans) also require one Void Core per lesson and three Tainted Wood per new building.
 
 See [technologies](industry.md#technology-tree) for the research branches. One drill, herb farm, laboratory, factory and one of each garrison building are allowed per settlement.
 

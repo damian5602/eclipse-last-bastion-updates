@@ -5,6 +5,8 @@
 | [![World creation](images/world-setup.png)](#world-creation)<br>**[World creation](#world-creation)** | [![Weather and ice](images/ice.png)](#weather-and-ice)<br>**[Weather and ice](#weather-and-ice)** | [![Exploration](images/fog.png)](#exploration)<br>**[Exploration](#exploration)** |
 | :---: | :---: | :---: |
 
+[Daylight hunts and corruption](void.md#daylight-hunts) · [Void research](void.md#workbench-plans)
+
 ## World creation
 
 [![Map size, difficulty, seed and randomization controls](images/world-setup.png)](images/world-setup.png)
