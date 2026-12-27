@@ -15,7 +15,7 @@ Watch an enemy’s stance as the warning circle fills. Melee attackers draw back
 
 **Double-click an enemy** to run into weapon range. Your hero follows a moving target, stops and attacks. Use **WASD** to interrupt the approach. A single click selects a target without starting a chase.
 
-**Space** selects the nearest visible enemy within ten tiles or your weapon’s reach, whichever is greater. If there is no nearby enemy, Space selects a visible resource within ten tiles and equips the right tool. This works on the surface and in caves. On a controller, click the right stick.
+**Space** selects the nearest visible enemy within ten tiles or your weapon’s reach, whichever is greater. If there is no nearby enemy, Space selects a visible resource within ten tiles and equips the right tool. Hold **Space** or the right stick button to keep gathering. Once the first job finishes, the hero checks for nearby enemies, then selects the next reachable resource. On the surface the search stays within ten tiles. In a dungeon or on an island it covers the current area without crossing a portal. Release to finish the current job. Move manually to stop immediately.
 
 A red outline shows the reach of an incoming strike. The hit lands when the bright ring reaches the edge. Arrows, bolts and staff shots take time to reach their targets. A dodge costs 20 stamina. If sprinting exhausts you, release **Shift** or **LT** to start recovering.
 

@@ -6,13 +6,13 @@
 | --- | --- |
 | [Stop a raid](#stop-a-raid-before-it-starts) | [Outcasts and their camps](#fight-the-group) |
 
-**New in 0.2.16.** Everyone in a co-op session needs the same build. Keep a backup before loading an older world. Version 0.2.16 writes v40 saves.
+**New in 0.2.16.** Everyone in a co-op session needs the same build. Keep a backup before loading an older world. Version 0.2.17 writes v41 saves.
 
 ## What's New
 
 [![The Outcasts release highlights](images/outcasts-news.png)](images/outcasts-news.png)
 
-The three scenes animate on the first launch of 0.2.16. Select **What's New** from the main menu to replay them. **Enter** or **Esc** returns to the menu.
+These scenes appeared in 0.2.16. Select **What's New** from the main menu to see [Wild Passages](dungeons.md#whats-new). **Enter** or **Esc** returns to the menu.
 
 ## Stop a raid before it starts
 

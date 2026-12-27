@@ -9,7 +9,7 @@
 
 [![Eight workshop technologies with a recipe and the production queue](images/production.png)](images/production.png)
 
-Select **J → Technologies** or press **J → G** at a workbench between waves. Your team starts with one research point and earns another for each wave cleared and dungeon boss defeated. Select a technology to see its prerequisites and material cost. Press **Enter** to research it. For the first six branches, press Enter again to order a batch. **Backspace** cancels the last manual order.
+Select **J → Technologies** or press **J → G** at a workbench between waves. Your team starts with one research point and earns another for each wave cleared, dungeon boss defeated and [astralium deposit mined](dungeons.md#ancient-portals). Select a technology to see its prerequisites and material cost. Press **Enter** to research it. For the first six branches, press Enter again to order a batch. **Backspace** cancels the last manual order.
 
 | Branch | Product | When it helps |
 | --- | --- | --- |

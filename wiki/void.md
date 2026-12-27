@@ -2,7 +2,7 @@
 
 [Player wiki](../README.md#player-wiki) · [Construction](buildings.md) · [Night waves](waves.md) · [Outcast intelligence](outcasts.md#turn-loot-into-intelligence)
 
-| [![Daytime rift](images/rift.png)](#daylight-hunts)<br>**[Daylight hunts](#daylight-hunts)** | [![Void plans](images/void-study.png)](#workbench-plans)<br>**[Workbench plans](#workbench-plans)** | [![Update window](images/news.png)](#whats-new)<br>**[What's New](#whats-new)** |
+| [![Daytime rift](images/rift.png)](#daylight-hunts)<br>**[Daylight hunts](#daylight-hunts)** | [![Void plans](images/unlock.png)](#workbench-plans)<br>**[Workbench plans](#workbench-plans)** | [![Update window](images/news.png)](#whats-new)<br>**[What's New](#whats-new)** |
 | :---: | :---: | :---: |
 
 ## Daylight hunts
@@ -40,25 +40,25 @@ Uncontained rifts can grow by one tier every three days, up to the tier unlocked
 
 ## Workbench plans
 
-[![Void plans and the shared stockpile at the workbench](images/void-study.png)](images/void-study.png)
+[![Void plans and the shared stockpile at the workbench](images/unlock.png)](images/unlock.png)
 
-At a workbench, press **J → Void**. Each lesson spends one Void Core. **B → Void** shows the construction costs, including three Tainted Wood per new structure. The first three structures can be built beyond the camp boundary within four tiles of your character.
+At a workbench, press **J → Void**. Learn the Void Watchtower first. It unlocks the Purifying Obelisk, Extractor and, with the Barracks plan, the Hunter Guild. Learn the Extractor before the Void Altar. Each lesson spends one Void Core. **B → Void** shows the construction costs, including three Tainted Wood per new structure. The first three structures can be built beyond the camp boundary within four tiles of your character.
 
 | Building | How to use it |
 | --- | --- |
+| Void Watchtower | Reveals rifts across the entire map at either tier and sounds a [team alarm](#watchtower-alarm). |
 | Purifying Obelisk | Prevents new rifts within 25 tiles, or 30 at tier II. |
 | Extractor | Produces one essence per minute at tier I, two at tier II. |
-| Watchtower | Reveals rifts within 45 tiles at tier I or 60 at tier II and sounds a [team alarm](#watchtower-alarm). |
 | Void Altar | Stand nearby and right-click. Enhance an equipped weapon for two shards plus its current level. With a lab, turn one essence into a health potion. Forge a legendary or mythic relic for your selected weapon for three cores and ten shards. |
 | Hunter Guild | Right-click to hire one hunter for two essence. The hunter seeks creatures at known sites and leaves the portal for you. With a completed barracks, enable the escort in the guild menu. |
 
-The team shares sites, rewards, buildings and the hunter. Weapon improvements go to the player using the altar. All players need the same game version. Save format v39 introduced active patrols and partially damaged rifts. Version 0.2.16 keeps them in v40 together with Outcast camps.
+The team shares sites, rewards, buildings and the hunter. Weapon improvements go to the player using the altar. All players need the same game version. Save format v39 introduced active patrols and partially damaged rifts. The current v41 format keeps them together with Outcast camps and expedition progress.
 
 ### Watchtower alarm
 
 [![A Watchtower flashes beside the campfire while the alert points to a new rift 22 metres away](images/watchtower-alarm.png)](images/watchtower-alarm.png)
 
-A completed tower detects new rifts in range immediately, even on explored ground. It also checks for hidden sites every two seconds. The tower crystal flashes and the team hears a bell. Adjust the bell with the effects volume slider.
+A completed tower immediately detects new rifts anywhere on the surface, even on explored ground. The tower also checks for hidden sites every two seconds. Outcast patrols and raids still follow the usual intelligence rules. The tower crystal flashes and the team hears a bell. Adjust the bell with the effects volume slider.
 
 On the surface, follow the arrow below the wave timer or press **M**. The map and minimap mark the detected site with a pulse. The alert lasts six seconds even at 8× speed. The rift stays on the map after the alert ends.
 
@@ -66,4 +66,4 @@ On the surface, follow the arrow below the wave timer or press **M**. The map an
 
 [![Illustrated release highlights in English](images/news.png)](images/news.png)
 
-The image above shows the 0.2.15 highlights. The current [What's New](outcasts.md#whats-new) window introduces the Outcasts. Select **Continue**, press **Enter** or **Esc**, or reopen it from the main menu.
+The image above shows the 0.2.15 highlights. The current [What's New](dungeons.md#whats-new) window introduces Wild Passages. Select **Continue**, press **Enter** or **Esc**, or reopen it from the main menu.

@@ -32,6 +32,35 @@ Follow the rails through lit sections and check the underground minimap before c
 
 Both bosses become faster below half health. Defeat them for loot, research points and access to their portals. To learn the drill plan, defeat the Iron Guardian and build a forge. Underground areas have their own minimap and enemies. Players inside disappear from the surface view. The world clock keeps running, and the next attack brings you back to camp.
 
+## Wild passages
+
+| [![Orange passage in the mine](images/descent.png)](images/descent.png) | [![Lava around the walkable paths](images/magma.png)](images/magma.png) |
+| --- | --- |
+| **Find the orange marker** | **Stay on the rock** |
+
+At a workbench, learn **Warehouse → Forge**. Defeat the local boss in either gallery. Find the orange marker on its minimap, stand by the glowing opening and press **E**. Each gallery has its own magma chamber. **H** takes you to the stairs and **E** returns you to the passage you entered.
+
+Lava blocks movement. Follow the rock paths to mine two obsidian deposits per chamber. Defeat the stronger boss to reveal a personal epic chest. Each player can claim that chest once. The team shares mined deposits.
+
+## Ancient portals
+
+| [![Ancient portal over a surface anomaly](images/ancient.png)](images/ancient.png) | [![Astral island above a planet](images/island.png)](images/island.png) |
+| --- | --- |
+| **Collect the landmark reward first** | **Mine astralium for research points** |
+
+1. Mine two obsidian in total. The portals check your team’s discoveries without consuming the ore.
+2. Research **Crafting → Engineering** and **Alchemy → Magic**, then **Technomagic** in [Technologies](industry.md#technology-tree). You do not need to craft an emergency core.
+3. Explore the surface for two purple rings around landmarks on **M**. Collect the landmark reward with **E**, then press **E** again to travel. These portals are separate from the turquoise shortcuts to the original boss rooms.
+4. Each island has two astralium deposits. Each grants one shared research point. Defeat the boss for a personal legendary chest. **H** and **E** take you back to the same surface portal.
+
+The world clock keeps running. Players in separate areas see their own enemies and teammates. The host saves each zone and each player’s chest claims in format v41.
+
+## What's New
+
+[![The Wild Passages update in the main menu](images/passages-news.png)](images/passages-news.png)
+
+The illustrated guide opens the first time you start 0.2.17. Press **Enter** or **Esc** to continue. Select **What's New** in the main menu to see it again.
+
 ---
 
 ← [World and weather](world.md) · [Wiki home](../README.md#player-wiki) · [Multiplayer](multiplayer.md) →

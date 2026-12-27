@@ -45,6 +45,10 @@ When the campfire leaves the screen, follow the gold arrow back to camp. Blue ar
 
 [![Campfire on the left and two off-screen teammates on the right](images/directions.png)](images/directions.png)
 
+On the surface, open **M** and hover over a green icon to see the worker’s role and distance from you. An axe marks a gatherer, a pickaxe a miner, a compass a scout, a hammer a working builder and a bow a hunter. The green dot marks the exact position. On the minimap, arrows point toward distant workers. Tracking workers keeps the surrounding fog intact until someone explores the area.
+
+![World map with a gatherer, miner, builder and scout](images/worker-map.png)
+
 Look for blue names and markers on the **M** map and minimap. An arrow on the minimap edge points toward a distant teammate. Each cave minimap shows players in that cave. Hold **Tab** during play to [see everyone online](multiplayer.md#team-list).
 
 | [![Teammate on the world map](images/map.png)](images/map.png) | [![Teammate on the rotating minimap](images/minimap.png)](images/minimap.png) |

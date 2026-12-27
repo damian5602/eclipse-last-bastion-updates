@@ -4,6 +4,18 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.17 — 2026-12-27
+
+**Wild Passages** · [Expedition guide](wiki/dungeons.md#wild-passages) · [Research requirements](wiki/buildings.md#plan-catalogue)
+
+- Added two magma chambers and two astral islands with separate enemies, mineral deposits and personal chests. Save format v41 tracks all four areas.
+- Added first-lesson prerequisites, a workbench requirements panel and consistent Military and Void plan ordering in both menus.
+- Hold Space or the right stick button to gather successive resources.
+- Scouts can explore the entire reachable surface. Training expands their sight radius.
+- Both Watchtower tiers detect Void rifts anywhere on the map. Outcast detection is unchanged.
+- The world map shows worker roles and distances. The minimap tracks nearby workers and points toward distant ones.
+- Back up your world before loading it. Older builds cannot read v41 saves. Everyone in co-op needs 0.2.17.
+
 ## 0.2.16 — 2026-12-27
 
 - Add [the Outcasts](wiki/outcasts.md), ten animated human roles, growing camps, scout interception, daylight raids and Watchtower intelligence upgrades. Set raid frequency when creating a world.

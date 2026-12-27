@@ -6,13 +6,13 @@ Your campfire has 100 HP. Every night at 20:00, monsters try to put it out. You 
 
 There is no final wave. Every fifth night brings the Eclipse Lord, and every victory over him makes the next waves tougher. **The run ends when the fire goes out.**
 
-[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.16/Eclipse-Last-Bastion-0.2.16-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
+[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.17/Eclipse-Last-Bastion-0.2.17-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
 
 | Public release | Platform | Players | Interface languages |
 | --- | --- | --- | --- |
-| 0.2.16 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
+| 0.2.17 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-**What's new** · [0.2.16 — The Outcasts](#new-in-0216) · [0.2.15 — Rifts of the Void](#new-in-0215) · [0.2.14 — Live saves and returning players](#new-in-0214) · [0.2.13 — Barracks recruitment](#new-in-0213) · [0.2.12 — Combat, workers and co-op](#new-in-0212) · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
+**What's new** · [0.2.17 — Wild Passages](#new-in-0217) · [0.2.16 — The Outcasts](#new-in-0216) · [0.2.15 — Rifts of the Void](#new-in-0215) · [0.2.14 — Live saves and returning players](#new-in-0214) · [0.2.13 — Barracks recruitment](#new-in-0213) · [0.2.12 — Combat, workers and co-op](#new-in-0212) · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
 
 ## Player wiki
 
@@ -37,6 +37,20 @@ Select **Settings → General → Language** to switch between English and Polis
 - Watch [cloud shadows](wiki/world.md#weather-and-ice) move across the terrain. Each of the 16 seasonal soundscapes has its own melody for dawn, day, dusk or night. Listen for spring birds at dawn, summer insects at dusk, autumn leaves and winter wind. During waves, Outcast raids and close encounters in caves, *Hold the Eastern Gate* takes over. The game loads its sounds directly from the executable.
 
 ## What's new
+
+### New in 0.2.17
+
+| [![Plan requirements](wiki/images/unlock.png)](wiki/buildings.md#plan-catalogue) | [![Magma chamber](wiki/images/magma.png)](wiki/dungeons.md#wild-passages) | [![Astral island](wiki/images/island.png)](wiki/dungeons.md#ancient-portals) |
+| --- | --- | --- |
+| **Research paths** | **Magma chambers** | **Astral islands** |
+
+- The workbench shows requirements and follow-up plans. The Military and Void tabs use the same order in **J** and **B**.
+- Learn Warehouse and Forge, defeat a gallery boss and explore its [magma chamber](wiki/dungeons.md#wild-passages). Mine two obsidian and research Technomagic to open two [ancient portals](wiki/dungeons.md#ancient-portals).
+- Hold **Space** or the right stick button to keep gathering. Release to finish the current target without selecting another.
+- [Scouts](wiki/buildings.md#warehouses-and-workers) can explore anywhere they can reach on the surface. Training widens the area they reveal as they walk.
+- Either [Watchtower](wiki/void.md#watchtower-alarm) tier alerts the team to new Void rifts anywhere on the map. Outcast detection still follows the existing intelligence rules.
+- Press **M** and hover over a [green worker icon](wiki/images/worker-map.png) to see the worker’s role and distance. Green arrows on the minimap point to workers beyond its edge.
+- **Back up your world before loading it in 0.2.17.** Older versions cannot open v41 saves. Everyone in co-op needs 0.2.17.
 
 ### New in 0.2.16
 
@@ -100,7 +114,7 @@ All players need the same build to connect. Existing v36 world saves still work.
 | [Hold Tab for the team](wiki/multiplayer.md#team-list) | [Compare stats with K or I](wiki/combat.md#weapon-stats) | [Find teammates with M](wiki/world.md#exploration) |
 
 - **Double-click an enemy** to sprint into weapon range and start attacking. Press **Space** to target the nearest visible enemy within ten tiles or your weapon’s reach, whichever is greater. If there’s no enemy nearby, you’ll run to a nearby resource and start gathering. Both actions work in caves.
-- [Gatherers and miners](wiki/buildings.md#warehouses-and-workers) search the entire reachable map, work around mountains and use linked waygates. Scouts still gain range through training.
+- [Gatherers and miners](wiki/buildings.md#warehouses-and-workers) search the entire reachable map, work around mountains and use linked waygates. In 0.2.13, training extended a scout’s travel range.
 - **Gathering XP** goes to the player who finishes the job. The team shares materials and combat XP.
 - [Push to Talk](wiki/images/voice-settings.png) accepts mouse buttons. Select the talk binding in **Settings → Voice** and press **Mouse4**, **Mouse5** or another button.
 - Steam compresses world updates. The cave camera and guards move smoothly between updates. The minimap shows teammates in your area and points toward distant players.
@@ -197,7 +211,7 @@ Use the same build for co-op. **Back up your world before saving in v36.** Versi
 
 ### New in 0.2.3
 
-- After wave 5, use the fourth plan on page six to build a [builder’s house](wiki/buildings.md#builder). Your builder speeds up construction and restores damaged buildings between attacks.
+- After wave 5, learn the warehouse plan and select **Military → 2** to build a [builder’s house](wiki/buildings.md#builder). Your builder speeds up construction and restores damaged buildings between attacks.
 - The main menu checks for a newer release on startup. A notification in the bottom right lets you begin the update or dismiss it.
 
 ### New in 0.2.2
@@ -212,7 +226,7 @@ The menu can now start the updater when you launch the game from Windows Explore
 
 ## Updating the game
 
-**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.16/Eclipse-Last-Bastion-0.2.16-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
+**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.17/Eclipse-Last-Bastion-0.2.17-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
 
 **Already installed?** Use the in-game update menu or download the updater and its signed game package from the [latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest).
 
@@ -272,7 +286,7 @@ These are the default bindings during play. Open panels use the number keys for 
 | Hold Tab in co-op | Show connected players, ping to the host and voice activity |
 | Y / Tab in chat / Enter / Esc | Open global chat / cycle whisper recipients / send / cancel |
 | Hold Z or L3 | Push to Talk. You can bind a mouse button in Settings → Voice |
-| Space | Follow your hero and approach the nearest enemy or resource nearby |
+| Space | Follow your hero and approach the nearest enemy or resource. Hold to keep gathering |
 | Home / G | Reset camera and zoom / view campfire |
 | Enter / F8 | Toggle 8× time / toggle sound |
 | F5 / F9 | Quick save / quick load |
@@ -299,7 +313,7 @@ These are the default bindings during play. Open panels use the number keys for 
 
 **Resume a multiplayer world.** Choose **Steam P2P → Create private lobby** or **IP → Host session**, then **Load game**. Select **Live Save**, the host’s quick save or a numbered slot. Guests can [rejoin with Auto](wiki/multiplayer.md#returning-players). For an older save, pick the right character by player number, level and free points.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.16 reads older saves through v39 and writes v40, including Outcast camps, raids, Watchtower intelligence, base alerts and Void resources. Existing worlds start with **Normal** raid frequency. The live files are `live.ecl` for solo and `lan-live.ecl` for co-op. Keep your own `options.cfg` when moving an IP profile to a new PC. Existing barracks keep their original squad size when you load an older world. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Keep a backup in the original format if you plan to return to an older version.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.17 reads older saves through v40 and writes v41. It records expedition enemies, deposits, personal chest claims, Outcast camps, raids, Watchtower intelligence, base alerts and Void resources. Worlds from before 0.2.16 start with **Normal** raid frequency. The live files are `live.ecl` for solo and `lan-live.ecl` for co-op. Keep your own `options.cfg` when moving an IP profile to a new PC. Existing barracks keep their original squad size when you load an older world. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Keep a backup in the original format if you plan to return to an older version.
 
 Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. In 0.2.8, **Voice Chat** here and **Voice Volume** under **Settings → Voice** control the same saved level. For [individual volume](wiki/multiplayer.md#speaker-volume-and-reception), open **Settings → Team** during co-op. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute sound and pause microphone transmission.
 
