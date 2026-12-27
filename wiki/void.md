@@ -1,6 +1,6 @@
 # Rifts of the Void
 
-[Player wiki](../README.md#player-wiki) · [Construction](buildings.md) · [Night waves](waves.md)
+[Player wiki](../README.md#player-wiki) · [Construction](buildings.md) · [Night waves](waves.md) · [Outcast intelligence](outcasts.md#turn-loot-into-intelligence)
 
 | [![Daytime rift](images/rift.png)](#daylight-hunts)<br>**[Daylight hunts](#daylight-hunts)** | [![Void plans](images/void-study.png)](#workbench-plans)<br>**[Workbench plans](#workbench-plans)** | [![Update window](images/news.png)](#whats-new)<br>**[What's New](#whats-new)** |
 | :---: | :---: | :---: |
@@ -11,7 +11,9 @@
 
 From day two, explore forests, marshes and the mountains. In older worlds without biomes, look among the trees. A low wind grows louder nearby. Scouts and players reveal the purple icons on the minimap and **M** map. The dotted perimeter marks the corruption. Gatherers avoid it, so clearing a rift can reopen a route to resources.
 
-The world can open one new rift each day, up to five sites. They appear at least 20 tiles from the campfire and 12 from buildings. Patrols stay within 11 tiles of home. You can leave them alone and keep building. At night, patrols withdraw and the usual wave takes over. Open rifts keep their remaining health.
+From day two, the world tries to open a rift at dawn. Each day also has a 50% chance of an extra attempt at a random time between 08:00 and 18:00. The world seed and day determine the time, so reloading keeps the schedule. An extra rift must be more than 11 tiles from every player on the surface.
+
+The world holds up to five sites. A destroyed site frees its slot once you open its chest and the ground recovers. Rifts appear at least 20 tiles from the campfire and 12 from buildings. Patrols stay within 11 tiles of home. You can leave them alone and keep building. At night, patrols withdraw and the usual wave takes over. Open rifts keep their remaining health.
 
 | Tier | Earliest appearance | Rift HP | Patrol limit |
 | --- | --- | ---: | ---: |
@@ -46,14 +48,22 @@ At a workbench, press **J → Void**. Each lesson spends one Void Core. **B → 
 | --- | --- |
 | Purifying Obelisk | Prevents new rifts within 25 tiles, or 30 at tier II. |
 | Extractor | Produces one essence per minute at tier I, two at tier II. |
-| Watchtower | Reveals rift sites within 45 or 60 tiles. |
+| Watchtower | Reveals rifts within 45 tiles at tier I or 60 at tier II and sounds a [team alarm](#watchtower-alarm). |
 | Void Altar | Stand nearby and right-click. Enhance an equipped weapon for two shards plus its current level. With a lab, turn one essence into a health potion. Forge a legendary or mythic relic for your selected weapon for three cores and ten shards. |
 | Hunter Guild | Right-click to hire one hunter for two essence. The hunter seeks creatures at known sites and leaves the portal for you. With a completed barracks, enable the escort in the guild menu. |
 
-The team shares sites, rewards, buildings and the hunter. Weapon improvements go to the player using the altar. All players need the same game version. Save format v39 includes active patrols and partially damaged rifts.
+The team shares sites, rewards, buildings and the hunter. Weapon improvements go to the player using the altar. All players need the same game version. Save format v39 introduced active patrols and partially damaged rifts. Version 0.2.16 keeps them in v40 together with Outcast camps.
+
+### Watchtower alarm
+
+[![A Watchtower flashes beside the campfire while the alert points to a new rift 22 metres away](images/watchtower-alarm.png)](images/watchtower-alarm.png)
+
+A completed tower detects new rifts in range immediately, even on explored ground. It also checks for hidden sites every two seconds. The tower crystal flashes and the team hears a bell. Adjust the bell with the effects volume slider.
+
+On the surface, follow the arrow below the wave timer or press **M**. The map and minimap mark the detected site with a pulse. The alert lasts six seconds even at 8× speed. The rift stays on the map after the alert ends.
 
 ## What's New
 
 [![Illustrated release highlights in English](images/news.png)](images/news.png)
 
-The English highlights open the first time you enter the main menu for this version. Select **Continue**, press **Enter** or **Esc**, or reopen **What's New** from the main menu.
+The image above shows the 0.2.15 highlights. The current [What's New](outcasts.md#whats-new) window introduces the Outcasts. Select **Continue**, press **Enter** or **Esc**, or reopen it from the main menu.

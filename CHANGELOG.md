@@ -4,6 +4,17 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.16 — 2026-12-27
+
+- Add [the Outcasts](wiki/outcasts.md), ten animated human roles, growing camps, scout interception, daylight raids and Watchtower intelligence upgrades. Set raid frequency when creating a world.
+- Warn the whole team when enemies damage the base. Show the affected structure and its HP, pulse both maps and stop accelerated time.
+- Use save format v40 for campaigns and alerts. Back up v39 worlds first. Multiplayer requires matching builds.
+- From day two, an extra Void Rift may open during daylight. The five-site limit still applies.
+- Watchtowers flash and ring a bell for the team. A six-second alert shows the direction and distance, and both maps highlight the site.
+- Keep campfire and teammate directions clear of the wave panel and action bar.
+- Warehouse workers walk out and return between jobs, use waygates on the way home and resume their trip after loading a save.
+- Enemy animations use 24 frames with distinct strides, wingbeats, attack windups, spell recovery and hit reactions. Health bars sit above flying enemies.
+
 ## 0.2.15 — 2026-12-27
 
 - Discover [Void Rifts](wiki/void.md) from day two. Fight six new creatures, recover a shared chest or contain a rift for a supply of Shadow Essence.

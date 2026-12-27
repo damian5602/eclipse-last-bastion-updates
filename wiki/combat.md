@@ -11,6 +11,8 @@
 
 *Hold the Eastern Gate* replaces the seasonal melody during a wave. Underground, the battle theme plays only when an enemy is within five tiles and in sight. Once the danger passes, you hear the cave water again.
 
+Watch an enemy’s stance as the warning circle fills. Melee attackers draw back and lunge as the hit lands. A caster lowers its arms after the spell goes off. The same timing cues apply in caves and on the surface.
+
 **Double-click an enemy** to run into weapon range. Your hero follows a moving target, stops and attacks. Use **WASD** to interrupt the approach. A single click selects a target without starting a chase.
 
 **Space** selects the nearest visible enemy within ten tiles or your weapon’s reach, whichever is greater. If there is no nearby enemy, Space selects a visible resource within ten tiles and equips the right tool. This works on the surface and in caves. On a controller, click the right stick.

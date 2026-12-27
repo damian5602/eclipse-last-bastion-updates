@@ -75,7 +75,7 @@ See [technologies](industry.md#technology-tree) for the research branches. One d
 
 Between waves, select a finished building and choose one of these actions. Right-click or press Esc to cancel.
 
-- **8 — Move**. Left-click a valid destination. Moving is free and preserves HP, tier, upgrades and orientation. Warehouse workers move with their warehouse.
+- **8 — Move**. Left-click a valid destination. Moving is free and preserves HP, tier, upgrades and orientation. Workers walk to the new warehouse location.
 - **9 — Dismantle**. Press **9** again or click **Confirm** to recover all construction and building upgrade materials. Repairs and worker training are excluded. Workers keep their skills.
 
 Each improvement has **five ranks**. The first costs **4 wood and 3 stone**, the second **8 wood, 6 stone and 1 crystal**, and the third **12 wood, 9 stone and 2 crystals**. Upgrade the building to tier II for the last two ranks. Rank four costs **16 wood, 12 stone and 3 copper**. Rank five costs **20 wood, 15 stone and 2 sapphires**.
@@ -94,9 +94,11 @@ Look for the builder’s yellow helmet and hammer. The gatherers wear a feathere
 
 A finished warehouse expands your building radius from 7 to 9 tiles, or 11 at tier II. Each warehouse supports **one worker**. Three warehouses can employ three workers.
 
-Stand within three tiles of a finished warehouse between waves. Right-click it and choose **Hire**, or point at it and press **N**. Hiring costs four wood and two stone. Gatherers and miners search outward across the whole map along routes they can walk, including detours around mountains and shortcuts through waygates. They leave player targets alone and hide at night or during combat.
+Stand within three tiles of a finished warehouse between waves. Right-click it and choose **Hire**, or point at it and press **N**. Hiring costs four wood and two stone. Gatherers and miners search outward across the whole map along routes they can walk, including detours around mountains and shortcuts through waygates. They leave player targets alone.
 
-**Choose a resource.** Between waves, right-click a staffed warehouse and click **Change resource** or press **4**. Each press cycles through **All → Wood → Stone → Crystals**. The worker keeps a matching job or drops it and searches for the new resource. If no unclaimed target is reachable, the worker keeps searching. Hover over the warehouse to see whether the worker is searching, travelling or gathering. Look above a staffed warehouse for a log, a rock or a crystal. A gold `*` means **All**.
+Workers leave through the warehouse doors and return after each assignment. Gathered materials enter the shared stockpile immediately. The worker must get home before taking the next job. If there is too little daylight left to finish gathering, the worker turns back. Workers caught outside when a wave starts keep walking to shelter and do not fight. Loading a save resumes the return trip.
+
+**Choose a resource.** Between waves, right-click a staffed warehouse and click **Change resource** or press **4**. Each press cycles through **All → Wood → Stone → Crystals**. The worker keeps a matching job or heads home before searching for the new resource. If no unclaimed target is reachable, the worker keeps searching. Hover over the warehouse to see whether the worker is searching, travelling, gathering or returning home. Look above a staffed warehouse for a log, a rock or a crystal. A gold `*` means **All**.
 
 Each speed rank adds 0.5 tiles per second. Each strength rank cuts three seconds from gathering. A worker who loses a warehouse can move to a vacant one and keep their training.
 

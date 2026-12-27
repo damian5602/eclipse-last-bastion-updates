@@ -6,13 +6,13 @@ Your campfire has 100 HP. Every night at 20:00, monsters try to put it out. You 
 
 There is no final wave. Every fifth night brings the Eclipse Lord, and every victory over him makes the next waves tougher. **The run ends when the fire goes out.**
 
-[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.15/Eclipse-Last-Bastion-0.2.15-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
+[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.16/Eclipse-Last-Bastion-0.2.16-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
 
 | Public release | Platform | Players | Interface languages |
 | --- | --- | --- | --- |
-| 0.2.15 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
+| 0.2.16 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-**What's new** · [0.2.15 — Rifts of the Void](#new-in-0215) · [0.2.14 — Live saves and returning players](#new-in-0214) · [0.2.13 — Barracks recruitment](#new-in-0213) · [0.2.12 — Combat, workers and co-op](#new-in-0212) · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
+**What's new** · [0.2.16 — The Outcasts](#new-in-0216) · [0.2.15 — Rifts of the Void](#new-in-0215) · [0.2.14 — Live saves and returning players](#new-in-0214) · [0.2.13 — Barracks recruitment](#new-in-0213) · [0.2.12 — Combat, workers and co-op](#new-in-0212) · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
 
 ## Player wiki
 
@@ -23,6 +23,8 @@ Select a picture to open a chapter. Each chapter has an illustrated menu. Click 
 | [![Research and production](wiki/images/production.png)](wiki/industry.md)<br>**[Research and production](wiki/industry.md)** | [![Combat and abilities](wiki/images/skills.png)](wiki/combat.md)<br>**[Combat and abilities](wiki/combat.md)** | [![Equipment and runes](wiki/images/compare.png)](wiki/equipment.md)<br>**[Equipment and runes](wiki/equipment.md)** |
 | [![World and weather](wiki/images/ice.png)](wiki/world.md)<br>**[World and weather](wiki/world.md)** | [![Cottage and dungeons](wiki/images/depths.png)](wiki/dungeons.md)<br>**[Cottage and dungeons](wiki/dungeons.md)** | [![Multiplayer](wiki/images/marker.png)](wiki/multiplayer.md)<br>**[Multiplayer](wiki/multiplayer.md)** |
 
+**Daylight threats** · [Rifts of the Void](wiki/void.md) · [The Outcasts](wiki/outcasts.md)
+
 **Quick reference** · [All 26 building plans](wiki/buildings.md#all-26-plans) · [Technology costs](wiki/industry.md#costs-and-prerequisites) · [18 abilities](wiki/combat.md#active-abilities) · [30 runes](wiki/equipment.md#runes) · [Boss portals](wiki/dungeons.md#boss-portals)
 
 ### Language and navigation
@@ -32,9 +34,26 @@ Select **Settings → General → Language** to switch between English and Polis
 - Click a tab to switch sections. In **Settings** and **Multiplayer**, use **Tab** to move forward or **Shift + Tab** to move back.
 - Press **I** for [Pack, Basics and Runes](wiki/images/backpack.png). Press **K** for Talents and Abilities.
 - Press **B** for construction or **J** at a workbench for research. Both show the same seven categories, including **Void**. Choose **Technologies** at the workbench to manage production.
-- Watch [cloud shadows](wiki/world.md#weather-and-ice) move across the terrain. Each of the 16 seasonal soundscapes has its own melody for dawn, day, dusk or night. Listen for spring birds at dawn, summer insects at dusk, autumn leaves and winter wind. During waves and close encounters in caves, *Hold the Eastern Gate* takes over. The game loads its sounds directly from the executable.
+- Watch [cloud shadows](wiki/world.md#weather-and-ice) move across the terrain. Each of the 16 seasonal soundscapes has its own melody for dawn, day, dusk or night. Listen for spring birds at dawn, summer insects at dusk, autumn leaves and winter wind. During waves, Outcast raids and close encounters in caves, *Hold the Eastern Gate* takes over. The game loads its sounds directly from the executable.
 
 ## What's new
+
+### New in 0.2.16
+
+**The Outcasts** hunt in daylight. Intercept a returning scout to prevent a raid, or follow it to a camp and destroy the tent for supplies. [Watch the animated highlights](wiki/outcasts.md#whats-new) from the main menu.
+
+| [![Base defense](wiki/images/outcasts.png)](wiki/outcasts.md#stop-a-raid-before-it-starts) | [![Outcast stronghold](wiki/images/outcast-camp.png)](wiki/outcasts.md#fight-the-group) |
+| --- | --- |
+| [Intercept scouts and defend your base](wiki/outcasts.md#stop-a-raid-before-it-starts) | [Fight ten Outcast roles and raid their camps](wiki/outcasts.md#fight-the-group) |
+
+- **[The Outcasts](wiki/outcasts.md)** send patrols after wave 3, build camps after wave 5 and can raid after wave 7. Choose raid frequency or disable the faction when creating a world. Right-click a Watchtower to spend coins on intelligence.
+- A horn, red warning panel and map markers tell your team when a building or campfire takes damage. Attacks interrupt time acceleration.
+- **Back up your world before loading it in 0.2.16.** The game reads saves through v39 and writes v40. Older versions cannot open v40 saves. Use 0.2.16 for everyone in co-op.
+
+- From day two, there is a 50% chance of an extra [Void Rift](wiki/void.md#daylight-hunts) attempt between 08:00 and 18:00. A [Watchtower alarm](wiki/images/watchtower-alarm.png) rings when a tower detects a rift. Follow the arrow or open **M** to see the pulsing marker.
+- [Warehouse workers](wiki/buildings.md#warehouses-and-workers) walk out through the doors and return between jobs. Hover over the warehouse to see when someone is on the way back. Resources enter the shared stockpile at the gathering site.
+- Campfire and teammate arrows stay clear of the wave panel and action bar.
+- Enemies use 24 frames per animation. Watch the windup before a strike and the recovery after a spell in [combat](wiki/combat.md).
 
 ### New in 0.2.15
 
@@ -46,7 +65,7 @@ Select **Settings → General → Language** to switch between English and Polis
 
 **What's New** opens once per version with animated scenes and English text. You can reopen it from the main menu. Starting with 0.2.15, [verified updates](#updating-the-game) install and restart the game automatically after you start the download.
 
-**Use 0.2.15 for everyone in co-op.** The game reads older worlds and writes v39 saves. Back up your original saves before loading them if you plan to return to 0.2.14.
+Version 0.2.15 introduced v39 saves for Void Rifts and patrols.
 
 ### New in 0.2.14
 
@@ -193,7 +212,7 @@ The menu can now start the updater when you launch the game from Windows Explore
 
 ## Updating the game
 
-**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.15/Eclipse-Last-Bastion-0.2.15-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
+**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.16/Eclipse-Last-Bastion-0.2.16-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
 
 **Already installed?** Use the in-game update menu or download the updater and its signed game package from the [latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest).
 
@@ -280,7 +299,7 @@ These are the default bindings during play. Open panels use the number keys for 
 
 **Resume a multiplayer world.** Choose **Steam P2P → Create private lobby** or **IP → Host session**, then **Load game**. Select **Live Save**, the host’s quick save or a numbered slot. Guests can [rejoin with Auto](wiki/multiplayer.md#returning-players). For an older save, pick the right character by player number, level and free points.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.15 reads older saves through v38 and writes v39, including rifts, patrols and Void resources. The live files are `live.ecl` for solo and `lan-live.ecl` for co-op. Keep your own `options.cfg` when moving an IP profile to a new PC. Existing barracks keep their original squad size when you load an older world. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Keep a backup in the original format if you plan to return to an older version.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.16 reads older saves through v39 and writes v40, including Outcast camps, raids, Watchtower intelligence, base alerts and Void resources. Existing worlds start with **Normal** raid frequency. The live files are `live.ecl` for solo and `lan-live.ecl` for co-op. Keep your own `options.cfg` when moving an IP profile to a new PC. Existing barracks keep their original squad size when you load an older world. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Keep a backup in the original format if you plan to return to an older version.
 
 Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. In 0.2.8, **Voice Chat** here and **Voice Volume** under **Settings → Voice** control the same saved level. For [individual volume](wiki/multiplayer.md#speaker-volume-and-reception), open **Settings → Team** during co-op. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute sound and pause microphone transmission.
 
