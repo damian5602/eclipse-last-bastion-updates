@@ -66,4 +66,4 @@ On the surface, follow the arrow below the wave timer or press **M**. The map an
 
 [![Illustrated release highlights in English](images/news.png)](images/news.png)
 
-The image above shows the 0.2.15 highlights. The current [What's New](dungeons.md#whats-new) window introduces Wild Passages. Select **Continue**, press **Enter** or **Esc**, or reopen it from the main menu.
+The image above shows the 0.2.15 highlights. The current [What's New](dungeons.md#whats-new) window covers expedition combat and portal hints. Select **Continue**, press **Enter** or **Esc**, or reopen it from the main menu.

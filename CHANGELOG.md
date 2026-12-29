@@ -4,6 +4,14 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.18 — 2026-12-29
+
+**Expedition Fixes** · [Portal requirements](wiki/dungeons.md#ancient-portals) · [Technology tree](wiki/industry.md#technology-tree)
+
+- Fixed attacks that never landed in magma chambers and on astral islands. Melee strikes, projectiles and poison now resolve in each expedition, even when the host is elsewhere.
+- Locked expedition entrances show the missing requirement. The ancient portal points to the workbench and shows the full Technomagic shortcut. The entry prompt appears when the passage opens.
+- Existing 0.2.17 worlds continue in save format v41. Update the host and guests together.
+
 ## 0.2.17 — 2026-12-27
 
 **Wild Passages** · [Expedition guide](wiki/dungeons.md#wild-passages) · [Research requirements](wiki/buildings.md#plan-catalogue)

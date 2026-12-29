@@ -49,7 +49,7 @@ Lava blocks movement. Follow the rock paths to mine two obsidian deposits per ch
 | **Collect the landmark reward first** | **Mine astralium for research points** |
 
 1. Mine two obsidian in total. The portals check your team’s discoveries without consuming the ore.
-2. Research **Crafting → Engineering** and **Alchemy → Magic**, then **Technomagic** in [Technologies](industry.md#technology-tree). You do not need to craft an emergency core.
+2. Between waves, stand by a workbench and press **J → G** to open [Technologies](industry.md#technology-tree). Research **Crafting → Engineering** and **Alchemy → Magic**. Select **6 → Enter** to research **Technomagic** for 2 research points, 2 iron and 2 crystals. You do not need to craft an emergency core.
 3. Explore the surface for two purple rings around landmarks on **M**. Collect the landmark reward with **E**, then press **E** again to travel. These portals are separate from the turquoise shortcuts to the original boss rooms.
 4. Each island has two astralium deposits. Each grants one shared research point. Defeat the boss for a personal legendary chest. **H** and **E** take you back to the same surface portal.
 
@@ -57,9 +57,9 @@ The world clock keeps running. Players in separate areas see their own enemies a
 
 ## What's New
 
-[![The Wild Passages update in the main menu](images/passages-news.png)](images/passages-news.png)
+[![Expedition combat and portal hints in 0.2.18](images/expedition-fixes.png)](images/expedition-fixes.png)
 
-The illustrated guide opens the first time you start 0.2.17. Press **Enter** or **Esc** to continue. Select **What's New** in the main menu to see it again.
+The illustrated guide opens the first time you start 0.2.18. Press **Enter** or **Esc** to continue. Select **What's New** in the main menu to see it again. The [0.2.17 guide](images/passages-news.png) shows how to start your first expedition.
 
 ---
 
