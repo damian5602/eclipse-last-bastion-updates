@@ -6,13 +6,13 @@ Your campfire has 100 HP. Every night at 20:00, monsters try to put it out. You 
 
 There is no final wave. Every fifth night brings the Eclipse Lord, and every victory over him makes the next waves tougher. **The run ends when the fire goes out.**
 
-[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.18/Eclipse-Last-Bastion-0.2.18-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
+[**Download for Windows x64**](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.19/Eclipse-Last-Bastion-0.2.19-win64-Setup.exe) · [Latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest) · [Changelog](CHANGELOG.md) · [Update an existing installation](#updating-the-game) · [First day](wiki/first-day.md) · [Controls](#controls) · [Multiplayer](wiki/multiplayer.md) · [Saves](#saves-and-settings)
 
 | Public release | Platform | Players | Interface languages |
 | --- | --- | --- | --- |
-| 0.2.18 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
+| 0.2.19 | Windows 10 or 11, 64-bit, Vulkan 1.3 | Solo or 2–8 in co-op | English and Polish |
 
-**What's new** · [0.2.18 — Expedition Fixes](#new-in-0218) · [0.2.17 — Wild Passages](#new-in-0217) · [0.2.16 — The Outcasts](#new-in-0216) · [0.2.15 — Rifts of the Void](#new-in-0215) · [0.2.14 — Live saves and returning players](#new-in-0214) · [0.2.13 — Barracks recruitment](#new-in-0213) · [0.2.12 — Combat, workers and co-op](#new-in-0212) · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
+**What's new** · [0.2.19 — Waygates and Workers](#new-in-0219) · [0.2.18 — Expedition Fixes](#new-in-0218) · [0.2.17 — Wild Passages](#new-in-0217) · [0.2.16 — The Outcasts](#new-in-0216) · [0.2.15 — Rifts of the Void](#new-in-0215) · [0.2.14 — Live saves and returning players](#new-in-0214) · [0.2.13 — Barracks recruitment](#new-in-0213) · [0.2.12 — Combat, workers and co-op](#new-in-0212) · [0.2.11 — Steam movement and building controls](#new-in-0211) · [0.2.10 — Clearer player names and progress bars](#new-in-0210) · [0.2.9 — Multiplayer saves and Steam names](#new-in-029) · [0.2.8 — Voice volume and Steam profiles](#new-in-028) · [0.2.7 — Stereo voice chat and whispers](#new-in-027) · [0.2.6 — Player names and Steam testing](#new-in-026) · [0.2.5 — Waygates, scouts and miners](#new-in-025) · [0.2.4 — Bilingual menus and seasonal music](#new-in-024) · [Full history](CHANGELOG.md)
 
 ## Player wiki
 
@@ -37,6 +37,16 @@ Select **Settings → General → Language** to switch between English and Polis
 - Watch [cloud shadows](wiki/world.md#weather-and-ice) move across the terrain. Each of the 16 seasonal soundscapes has its own melody for dawn, day, dusk or night. Listen for spring birds at dawn, summer insects at dusk, autumn leaves and winter wind. During waves, Outcast raids and close encounters in caves, *Hold the Eastern Gate* takes over. The game loads its sounds directly from the executable.
 
 ## What's new
+
+### New in 0.2.19
+
+| [![Choosing a waygate](wiki/images/waygate-map.png)](wiki/buildings.md#waygates) | [![Worker cargo and coal mining](wiki/images/coal-worker.png)](wiki/buildings.md#warehouses-and-workers) |
+| --- | --- |
+| **Waygate network** | **Worker capacity and coal** |
+
+- Stand at a finished waygate between waves. Press **E** and click a blue destination. Preparation takes one second, travel takes two and each traveller has a ten-second cooldown. Moving or taking damage cancels the trip before payment.
+- Workers deliver five harvests per trip. Right-click a warehouse and press **3** to train Strength for up to ten harvests. Press **4** repeatedly to select Coal. You can also use a pickaxe on black veins. Drills and crafting use personal coal first, then team supplies.
+- Live saves retry brief file locks in the background. **Back up your world before loading it in 0.2.19.** This release reads older saves and writes v42, including cargo, coal and waygate timers. Versions through 0.2.18 cannot load v42. Update the host and all guests together.
 
 ### New in 0.2.18
 
@@ -236,7 +246,7 @@ The menu can now start the updater when you launch the game from Windows Explore
 
 ## Updating the game
 
-**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.18/Eclipse-Last-Bastion-0.2.18-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
+**First installation** · [Download the Windows x64 installer](https://github.com/damian5602/eclipse-last-bastion-updates/releases/download/v0.2.19/Eclipse-Last-Bastion-0.2.19-win64-Setup.exe) and run it. Setup includes the game, Steam support and the updater. Launch **Eclipse - Last Bastion** from the Start menu.
 
 **Already installed?** Use the in-game update menu or download the updater and its signed game package from the [latest release](https://github.com/damian5602/eclipse-last-bastion-updates/releases/latest).
 
@@ -323,7 +333,7 @@ These are the default bindings during play. Open panels use the number keys for 
 
 **Resume a multiplayer world.** Choose **Steam P2P → Create private lobby** or **IP → Host session**, then **Load game**. Select **Live Save**, the host’s quick save or a numbered slot. Guests can [rejoin with Auto](wiki/multiplayer.md#returning-players). For an older save, pick the right character by player number, level and free points.
 
-Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.18 uses the same v41 format as 0.2.17 and reads earlier saves. It records expedition enemies, deposits, personal chest claims, Outcast camps, raids, Watchtower intelligence, base alerts and Void resources. Worlds from before 0.2.16 start with **Normal** raid frequency. The live files are `live.ecl` for solo and `lan-live.ecl` for co-op. Keep your own `options.cfg` when moving an IP profile to a new PC. Existing barracks keep their original squad size when you load an older world. Saves through v34 start with **All**. The v35 format keeps each worker’s filter. Keep a backup in the original format if you plan to return to an older version.
+Your saves and preferences live in `%APPDATA%\EclipseEngine\LastBastion\`. Version 0.2.19 reads older saves and writes v42. Keep a backup before opening a world if you plan to return to an earlier version. The save records worker cargo, coal, waygate timers, expedition enemies, deposits, personal chest claims, Outcast camps, raids, Watchtower intelligence, base alerts and Void resources. Worlds from before 0.2.16 start with **Normal** raid frequency. The live files are `live.ecl` for solo and `lan-live.ecl` for co-op. Keep your own `options.cfg` when moving an IP profile to a new PC. Existing barracks keep their original squad size when you load an older world. Saves through v34 start with **All**. The v35 format keeps each worker’s filter.
 
 Open **Settings → Audio** to adjust master volume, ambience, effects and music separately. In 0.2.8, **Voice Chat** here and **Voice Volume** under **Settings → Voice** control the same saved level. For [individual volume](wiki/multiplayer.md#speaker-volume-and-reception), open **Settings → Team** during co-op. Music starts at 60%. Set it to zero to keep nature sounds and combat cues, or press **F8** to mute sound and pause microphone transmission.
 

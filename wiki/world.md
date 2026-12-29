@@ -60,7 +60,7 @@ Look for blue names and markers on the **M** map and minimap. An arrow on the mi
 
 Open the surface map with **M**. Drag with the left mouse button to pan. Click explored ground to travel there. Right-click a discovered location to add a marker, enter a name, select its icon with **Tab** and confirm with **Enter**. Click a marker to track it. **F7** toggles the minimap. Time keeps passing while you look at the map.
 
-Search herbalist clearings for healing herbs, anomalies for mana essence, coal pits for fuel and ruined watchtowers for parts. At a finished drill, press **E** to load coal. One unit produces two iron and three stone.
+Search herbalist clearings for healing herbs, anomalies for mana essence, coal pits for fuel and ruined watchtowers for parts. Mine black deposits in rocks with a pickaxe or assign a [warehouse miner](buildings.md#warehouses-and-workers). Mined coal goes into team storage. The HUD shows the amount you can use. At a finished drill, press **E** to load coal. The drill and forge use your personal supply first, then the team stock. One unit produces two iron and three stone.
 
 ---
 

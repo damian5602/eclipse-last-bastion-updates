@@ -53,13 +53,13 @@ Lava blocks movement. Follow the rock paths to mine two obsidian deposits per ch
 3. Explore the surface for two purple rings around landmarks on **M**. Collect the landmark reward with **E**, then press **E** again to travel. These portals are separate from the turquoise shortcuts to the original boss rooms.
 4. Each island has two astralium deposits. Each grants one shared research point. Defeat the boss for a personal legendary chest. **H** and **E** take you back to the same surface portal.
 
-The world clock keeps running. Players in separate areas see their own enemies and teammates. The host saves each zone and each player’s chest claims in format v41.
+The world clock keeps running. Players in separate areas see their own enemies and teammates. The host saves each zone and each player’s chest claims in the world save.
 
 ## What's New
 
 [![Expedition combat and portal hints in 0.2.18](images/expedition-fixes.png)](images/expedition-fixes.png)
 
-The illustrated guide opens the first time you start 0.2.18. Press **Enter** or **Esc** to continue. Select **What's New** in the main menu to see it again. The [0.2.17 guide](images/passages-news.png) shows how to start your first expedition.
+The image above shows the 0.2.18 expedition tips. The current [What's New panel](images/waygates-news.png) opens on the first launch of 0.2.19. Press **Enter** or **Esc** to continue. Select **What's New** in the main menu to reopen it. The [0.2.17 guide](images/passages-news.png) shows how to start your first expedition.
 
 ---
 

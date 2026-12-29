@@ -52,7 +52,7 @@ At a workbench, press **J → Void**. Learn the Void Watchtower first. It unlock
 | Void Altar | Stand nearby and right-click. Enhance an equipped weapon for two shards plus its current level. With a lab, turn one essence into a health potion. Forge a legendary or mythic relic for your selected weapon for three cores and ten shards. |
 | Hunter Guild | Right-click to hire one hunter for two essence. The hunter seeks creatures at known sites and leaves the portal for you. With a completed barracks, enable the escort in the guild menu. |
 
-The team shares sites, rewards, buildings and the hunter. Weapon improvements go to the player using the altar. All players need the same game version. Save format v39 introduced active patrols and partially damaged rifts. The current v41 format keeps them together with Outcast camps and expedition progress.
+The team shares sites, rewards, buildings and the hunter. Weapon improvements go to the player using the altar. All players need the same game version. Save format v39 introduced active patrols and partially damaged rifts. The current save format keeps them together with Outcast camps and expedition progress.
 
 ### Watchtower alarm
 

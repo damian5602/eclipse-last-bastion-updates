@@ -41,7 +41,7 @@ You start at 09:00 with **5 minutes and 30 seconds** until the first attack at n
 | Crystals | Crystal deposits and rewards | Runes, rerolls and advanced defenses |
 | Copper and sapphires | Orange veins in rocks and blue gems in crystal deposits | Ranks four and five of building and worker upgrades. A tier I [waygate](buildings.md#waygates) consumes one sapphire per player trip. |
 | Herbs and essence | Clearings and anomalies | Use from the backpack for up to 35 HP or 45 mana respectively |
-| Coal | Coal pits | Load the drill, or turn coal into two parts at a bench with a forge |
+| Coal | Black deposits in rocks, coal pits and warehouse miners | Load the drill, or turn coal into two parts at a bench with a forge |
 | Parts | Ruins, chests and [salvage](equipment.md#salvage-and-crafting) | Craft and upgrade your own gear |
 
 If time is short, defend the exposed side first. A workbench and two palisade sections cost **8 wood and 2 stone** together. Leave room for a gate and keep another 3 wood and 1 stone for [campfire repairs](waves.md#repairs-and-rewards).

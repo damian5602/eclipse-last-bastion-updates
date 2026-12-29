@@ -6,7 +6,7 @@
 | --- | --- |
 | [Stop a raid](#stop-a-raid-before-it-starts) | [Outcasts and their camps](#fight-the-group) |
 
-**New in 0.2.16.** Everyone in a co-op session needs the same build. Keep a backup before loading an older world. Version 0.2.18 writes v41 saves.
+**New in 0.2.16.** Everyone in a co-op session needs the same build. Keep a backup before loading an older world. Check [save compatibility](../README.md#saves-and-settings) before switching versions.
 
 ## What's New
 

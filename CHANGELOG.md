@@ -4,6 +4,14 @@
 
 The latest Windows release includes a full installer and the files for updating an existing installation. This page keeps the changes and save compatibility information for earlier releases.
 
+## 0.2.19 — 2026-12-29
+
+**Waygates and Workers** · [Travel](wiki/buildings.md#waygates) · [Worker training and coal](wiki/buildings.md#warehouses-and-workers)
+
+- Connect more than two waygates and choose a destination on the map. Travel has a preparation phase, a visible timer and an individual cooldown.
+- Workers deliver batches of five to ten harvests. Strength upgrades increase capacity. Mine coal from black veins or assign a warehouse miner.
+- Live saves retry temporary Windows file locks. Save format v42 preserves cargo, mined coal, trips and cooldowns. Back up older worlds first and use matching co-op builds.
+
 ## 0.2.18 — 2026-12-29
 
 **Expedition Fixes** · [Portal requirements](wiki/dungeons.md#ancient-portals) · [Technology tree](wiki/industry.md#technology-tree)

@@ -63,7 +63,7 @@ The cost columns list **wood / stone / crystals**. Times are base values at norm
 | Factory | 10 / 8 / 2 | 120 | 15 s | 72 | 18 s | 3 | Generator and forge plans |
 | Barracks | 14 / 8 / 1 | 160 | 15 s | 60 | 15 s | 8 | Wave 5 and Watchtower plan |
 | Builder’s house | 14 / 8 / 1 | 140 | 15 s | 60 | 15 s | 8 | Wave 5 and Warehouse plan · one per camp |
-| Waygate | 10 / 8 / 3 | 100 | 13 s | 84 | 18 s | 12 | Wave 6 and Warehouse II research · two per world |
+| Waygate | 10 / 8 / 3 | 100 | 13 s | 84 | 18 s | 12 | Wave 6 and Warehouse II research |
 | Archery range | 12 / 10 / 2 | 115 | 16 s | 90 | 18 s | 12 | Wave 8 and barracks plan |
 | Ballista | 16 / 12 / 3 | 130 | 18 s | 108 | 20 s | 15 | Wave 10, Archery Range and Forge plans |
 | Void Watchtower | 9 / 4 / 1 | 80 | 8 s | 12 | 10 s | 5 | Reveals rift sites |
@@ -105,18 +105,19 @@ A finished warehouse expands your building radius from 7 to 9 tiles, or 11 at ti
 
 Stand within three tiles of a finished warehouse between waves. Right-click it and choose **Hire**, or point at it and press **N**. Hiring costs four wood and two stone. Gatherers and miners search outward across the whole map along routes they can walk, including detours around mountains and shortcuts through waygates. They leave player targets alone.
 
-Workers leave through the warehouse doors and return after each assignment. Gathered materials enter the shared stockpile immediately. The worker must get home before taking the next job. If there is too little daylight left to finish gathering, the worker turns back. Workers caught outside when a wave starts keep walking to shelter and do not fight. Loading a save resumes the return trip.
+Gatherers and miners collect **five deposits per trip**. Each tree, rock or crystal fills one slot, including bonus ore. The warehouse receives the materials when the worker returns. Changing the assignment, running out of reachable targets, approaching nightfall or a raid can bring a partial load home. Workers shelter during attacks. Saves preserve their cargo.
 
-**Choose a resource.** Between waves, right-click a staffed warehouse and click **Change resource** or press **4**. Each press cycles through **All → Wood → Stone → Crystals**. The worker keeps a matching job or heads home before searching for the new resource. If no unclaimed target is reachable, the worker keeps searching. Hover over the warehouse to see whether the worker is searching, travelling, gathering or returning home. Look above a staffed warehouse for a log, a rock or a crystal. A gold `*` means **All**.
+**Choose a resource.** Between waves, right-click a staffed warehouse and press **4** to cycle through **All → Wood → Stone → Crystals → Coal**. Each warehouse has its own setting. Look for the resource icon above it. A gold `*` means **All**. Hover over the warehouse to see the current task and load.
 
-Each speed rank adds 0.5 tiles per second. Each strength rank cuts three seconds from gathering. A worker who loses a warehouse can move to a vacant one and keep their training.
+Each speed rank adds 0.5 tiles per second. Press **3** in the warehouse panel to train Strength. Each rank cuts three seconds from gathering and adds one cargo slot, up to ten. Ranks four and five require a tier II warehouse. Workers keep their training when switching jobs or moving to a vacant warehouse.
 
 ### Scouts and miners
 
-[![Warehouse II with a copper miner and advanced training costs](images/specialists.png)](images/specialists.png)
+[![Warehouse worker carrying four of nine loads of coal](images/coal-worker.png)](images/coal-worker.png)
 
-Research **Warehouse II** after wave 2. At any staffed warehouse press **4** to cycle past Crystals to **Miner · Copper**, **Miner · Sapphire** or **Scout**. Changing jobs keeps the worker’s training. Each warehouse has one position, so use separate warehouses for simultaneous jobs.
+Research **Warehouse II** after wave 2. At any staffed warehouse press **4** to cycle past Crystals to **Miner · Copper**, **Miner · Sapphire** or **Scout** before Coal. Changing jobs keeps the worker’s training. Each warehouse has one position, so use separate warehouses for simultaneous jobs.
 
+- Black veins yield one coal alongside stone. A pickaxe, **All**, **Stone** or **Miner · Coal** can harvest them. [Coal use](world.md) includes drill fuel and crafting parts.
 - Orange veins in rocks yield one copper alongside stone. Blue crystals give one sapphire alongside the normal crystal. You can mine them yourself or assign a miner. The **All** setting also collects these bonuses.
 - A scout carries a compass and searches the entire reachable surface for unexplored ground. The scout reveals terrain for the team while walking. Each training rank adds two tiles to the sight radius, from 10 to 20 tiles. Switch the scout to mining once the area is mapped.
 
@@ -125,9 +126,12 @@ Research **Warehouse II** after wave 2. At any staffed warehouse press **4** to 
 [![Scout, miner and active waygate in a settlement](images/waygate.png)](images/waygate.png)
 
 1. Clear **wave 6**, reach **84 XP** and research **Warehouse II**. At the workbench select **J → Military → 3**.
-2. Select **B → Military → 3** and build a gate within seven tiles of a staffed warehouse. Walk to the destination and place the second gate there. Both sites must be within four tiles of your hero when placing them. The second gate can be outside the usual building radius.
-3. Between waves, stand by a finished gate and press **E** or use **right-click → 4**. Each trip costs one shared sapphire. Research tier II after wave 12 and upgrade the departure gate for free travel.
-4. Gatherers and miners can reach deposits far beyond either gate. Scouts can explore beyond both the warehouse and the linked exit. They use the shortcut in either direction when it reduces travel distance. Worker trips are free. Check the warehouse panel for access and the map for gate locations.
+2. Select **B → Military → 3**. Build at least two gates, each within four tiles of your character. Gates can stand outside the usual building radius. Every completed gate joins the same network.
+3. Between waves, stand by a finished gate and press **E** or **right-click → 4**. Click a blue destination on the map. Gold marks the departure gate. Allow one second to prepare and two seconds to travel. Moving or taking damage interrupts the trip. A completed trip costs one shared sapphire and starts a ten-second cooldown. Research tier II after wave 12 and upgrade the departure gate for free travel.
+4. Build a gate within seven tiles of a warehouse to give its workers free access. They can use the network in both directions. Each traveller has a separate cooldown.
+
+[![Choosing a waygate destination on the world map](images/waygate-map.png)](images/waygate-map.png)
+
 
 ## Garrison
 
